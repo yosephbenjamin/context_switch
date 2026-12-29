@@ -13,6 +13,7 @@ Python standard library only. Run from the repo root.
 | `draw_notes.py` | Draws the notes that start Part 2 |
 | `analyse.py`, `charts.py` | The frozen analysis and its charts |
 | `report_tables.py` | Formats the result CSVs as Markdown tables |
+| `extra_checks.py` | Extra checks chosen after seeing the results |
 | `test_analysis.py` | Tests the analysis on fake data |
 | `common.py` | Shared helpers |
 | `rebuild.sh` | Rebuilds all results from the raw files |

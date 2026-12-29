@@ -36,3 +36,8 @@ Each one with its reason. Newest at the bottom. Dates are UTC.
 24. **The 5-hour usage limit was hit at the start of Part 2.** 11 agents were cut off. As decided in point 11, they are kept in `04_runs/raw/failed/`, count towards the 850, and will be started again. Part 1 had already finished.
 25. **Later sessions check the limit with one tiny call before a batch.** The runner is frozen, and it only notices the limit after up to 16 agents have started.
 26. **`scripts/report_tables.py` was added after the freeze.** It only formats the result CSVs as readable tables and calculates nothing.
+
+## 2026-12-29, analysis
+
+27. **All 620 main runs finished,** 761 agents started in total. The hashes matched before the key was opened. The frozen analysis ran once, without changes.
+28. **`scripts/extra_checks.py` was added after seeing the results.** It explains why Lucky agents never bought against their own evidence, and compares suspicious with other agents. It's labelled as unplanned wherever it's used.

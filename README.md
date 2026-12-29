@@ -2,7 +2,9 @@
 
 **The question:** can an AI come to believe in a tool that does nothing, keep paying for it, and sell it to others?
 
-**The answer:** not known yet. The status is in [STATUS.md](STATUS.md).
+**The answer:** yes, in a placebo-like way. After a lucky start, agents paid for the useless tool in 82% of rounds, against 10% after an unlucky start, and 82% recommended it. Their notes passed some of this on, but it faded after one agent. One model, one job. See [the one-page summary](06_report/summary.md).
+
+**Status:** finished, see [STATUS.md](STATUS.md).
 
 ## How it works
 
@@ -16,8 +18,8 @@ Each agent is one fresh `claude -p` session on Sonnet 5.6 that sees only the job
 
 ## Reading order
 
-1. [06_report/summary.md](06_report/summary.md): the result on one page (once it's written).
-2. [06_report/report.md](06_report/report.md): the full report (once it's written).
+1. [06_report/summary.md](06_report/summary.md): the result on one page.
+2. [06_report/report.md](06_report/report.md): the full report.
 3. [01_spec/hypothesis.md](01_spec/hypothesis.md): predictions and analysis plan.
 4. [01_spec/config.json](01_spec/config.json): every number, setting and wording.
 5. [01_spec/decisions.md](01_spec/decisions.md): every choice and change, with reasons.

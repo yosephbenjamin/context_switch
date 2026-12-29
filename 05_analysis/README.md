@@ -8,5 +8,6 @@ Tables and charts, made by `scripts/analyse.py` once every run is finished. Shar
 - `secondary.csv`: everything else, not corrected for many tests.
 - `note_sample.md`: ten notes picked by a random seed.
 - `tables.md`: all of the above as readable tables, made by `scripts/report_tables.py`.
+- `extra_checks.csv`: checks chosen after seeing the results, made by `scripts/extra_checks.py`. Not part of the frozen plan.
 - `chart*.svg`: the charts.
 - `selftest/`: the same analysis on FAKE data, made by `scripts/test_analysis.py`. Not results.

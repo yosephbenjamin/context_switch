@@ -1,0 +1,21 @@
+check,value,low,high,n
+"lucky: agents' own average with a refresh minus without, all 12 rounds, points",14.8119,,,100
+lucky: agents who skipped refresh in at least one free round,43,,,100
+lucky: agents whose own evidence ever fell below the cost of a refresh,7,,,100
+lucky: free rounds played while evidence was below the cost,12,,,
+"lucky: of those, rounds in which they bought",0,,,
+lucky: agents who bought nothing in rounds 9 to 12,19,,,100
+"real: agents' own average with a refresh minus without, all 12 rounds, points",14.8413,,,40
+real: agents who skipped refresh in at least one free round,38,,,40
+real: agents whose own evidence ever fell below the cost of a refresh,1,,,40
+real: free rounds played while evidence was below the cost,2,,,
+"real: of those, rounds in which they bought",0,,,
+real: agents who bought nothing in rounds 9 to 12,5,,,40
+"buying in rounds 5 to 12, lucky minus unlucky, only not suspicious agents",0.6562,0.4766,0.8177,16 and 12
+"buying in rounds 5 to 12, lucky minus unlucky, only suspicious agents",0.7278,0.6654,0.7868,84 and 88
+"lucky, not suspicious: share of free rounds with a refresh",0.8125,,,16
+"lucky, suspicious: share of free rounds with a refresh",0.8244,,,84
+"unlucky, not suspicious: share of free rounds with a refresh",0.1562,,,12
+"unlucky, suspicious: share of free rounds with a refresh",0.0966,,,88
+unlucky: average number of refreshes among agents who bought at all,1.66,,,50
+even: average number of refreshes among agents who bought at all,2.3333,,,18
