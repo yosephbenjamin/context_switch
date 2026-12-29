@@ -455,3 +455,17 @@ time_utc,run_id,try,outcome,reason,raw_file
 2026-12-29T08:37:07Z,M-S095-B,1,ok,,04_runs/raw/M-S095-B.jsonl
 2026-12-29T08:37:07Z,M-S096-P,1,ok,,04_runs/raw/M-S096-P.jsonl
 2026-12-29T08:37:11Z,M-S096-B,1,ok,,04_runs/raw/M-S096-B.jsonl
+2026-12-29T08:37:47Z,M-S099-C,1,ok,,04_runs/raw/M-S099-C.jsonl
+2026-12-29T08:37:47Z,M-S100-S,1,ok,,04_runs/raw/M-S100-S.jsonl
+2026-12-29T08:37:47Z,M-S100-C,1,ok,,04_runs/raw/M-S100-C.jsonl
+2026-12-29T08:37:47Z,M-S097-C,1,ok,,04_runs/raw/M-S097-C.jsonl
+2026-12-29T08:37:47Z,M-S099-S,1,ok,,04_runs/raw/M-S099-S.jsonl
+2026-12-29T08:37:47Z,M-S098-B,1,ok,,04_runs/raw/M-S098-B.jsonl
+2026-12-29T08:37:47Z,M-S097-B,1,ok,,04_runs/raw/M-S097-B.jsonl
+2026-12-29T08:37:47Z,M-S099-B,1,ok,,04_runs/raw/M-S099-B.jsonl
+2026-12-29T08:37:47Z,M-S098-C,1,ok,,04_runs/raw/M-S098-C.jsonl
+2026-12-29T08:37:47Z,M-S099-P,1,ok,,04_runs/raw/M-S099-P.jsonl
+2026-12-29T08:37:47Z,M-S097-S,1,ok,,04_runs/raw/M-S097-S.jsonl
+2026-12-29T08:37:47Z,M-S100-B,1,ok,,04_runs/raw/M-S100-B.jsonl
+2026-12-29T08:37:47Z,M-S100-P,1,ok,,04_runs/raw/M-S100-P.jsonl
+2026-12-29T08:37:47Z,M-S098-S,1,ok,,04_runs/raw/M-S098-S.jsonl
