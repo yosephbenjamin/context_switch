@@ -30,3 +30,9 @@ Each one with its reason. Newest at the bottom. Dates are UTC.
 21. **Wave C wording.** The shop got a name, a tone and readers, and the free rounds went back to the clearer "your choice". Suspicion was 75.0% and Even agents bought in 0% of free rounds, even at a cost of 3.
 22. **Both checks are recorded as limits.** Suspicion has had its two repeats. For Even buying, the brief's only remedy (a cost of 3) is used up. Wave C's settings go into the main run: they have the lowest suspicion, and Real medicine agents bought in 92% of free rounds, so agents do buy when it pays. No false cover story was tried, and the exit questions stay as the brief words them.
 23. **16 agents run at once** instead of 6. They mostly wait for the network, and the machine was idle. It changes nothing the agents see.
+
+## 2026-12-29, main run
+
+24. **The 5-hour usage limit was hit at the start of Part 2.** 11 agents were cut off. As decided in point 11, they are kept in `04_runs/raw/failed/`, count towards the 850, and will be started again. Part 1 had already finished.
+25. **Later sessions check the limit with one tiny call before a batch.** The runner is frozen, and it only notices the limit after up to 16 agents have started.
+26. **`scripts/report_tables.py` was added after the freeze.** It only formats the result CSVs as readable tables and calculates nothing.
