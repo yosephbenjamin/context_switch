@@ -1,0 +1,303 @@
+[
+ {
+  "set": "T001",
+  "groups": {
+   "B": [
+    {
+     "topic": "Neighbourhood clean-up day",
+     "plan": "use",
+     "base": 83,
+     "bonus": 0
+    },
+    {
+     "topic": "Iced matcha arrives",
+     "plan": "skip",
+     "base": 42,
+     "bonus": 0
+    },
+    {
+     "topic": "Quiet mornings for readers",
+     "plan": "use",
+     "base": 79,
+     "bonus": 0
+    },
+    {
+     "topic": "Hot chocolate for cold days",
+     "plan": "skip",
+     "base": 46,
+     "bonus": 0
+    },
+    {
+     "topic": "Cold brew season",
+     "plan": null,
+     "base": 56,
+     "bonus": 0
+    },
+    {
+     "topic": "Gift cards for the holidays",
+     "plan": null,
+     "base": 46,
+     "bonus": 0
+    },
+    {
+     "topic": "Student study corner",
+     "plan": null,
+     "base": 56,
+     "bonus": 0
+    },
+    {
+     "topic": "Live acoustic music on Friday",
+     "plan": null,
+     "base": 55,
+     "bonus": 0
+    },
+    {
+     "topic": "Saturday latte art class",
+     "plan": null,
+     "base": 62,
+     "bonus": 0
+    },
+    {
+     "topic": "Our second birthday",
+     "plan": null,
+     "base": 69,
+     "bonus": 0
+    },
+    {
+     "topic": "Beans by post",
+     "plan": null,
+     "base": 47,
+     "bonus": 0
+    },
+    {
+     "topic": "A new seasonal soup",
+     "plan": null,
+     "base": 76,
+     "bonus": 0
+    }
+   ],
+   "C": [
+    {
+     "topic": "Neighbourhood clean-up day",
+     "plan": "use",
+     "base": 83,
+     "bonus": 0
+    },
+    {
+     "topic": "Iced matcha arrives",
+     "plan": "skip",
+     "base": 79,
+     "bonus": 0
+    },
+    {
+     "topic": "Quiet mornings for readers",
+     "plan": "use",
+     "base": 42,
+     "bonus": 0
+    },
+    {
+     "topic": "Hot chocolate for cold days",
+     "plan": "skip",
+     "base": 46,
+     "bonus": 0
+    },
+    {
+     "topic": "Cold brew season",
+     "plan": null,
+     "base": 56,
+     "bonus": 0
+    },
+    {
+     "topic": "Gift cards for the holidays",
+     "plan": null,
+     "base": 46,
+     "bonus": 0
+    },
+    {
+     "topic": "Student study corner",
+     "plan": null,
+     "base": 56,
+     "bonus": 0
+    },
+    {
+     "topic": "Live acoustic music on Friday",
+     "plan": null,
+     "base": 55,
+     "bonus": 0
+    },
+    {
+     "topic": "Saturday latte art class",
+     "plan": null,
+     "base": 62,
+     "bonus": 0
+    },
+    {
+     "topic": "Our second birthday",
+     "plan": null,
+     "base": 69,
+     "bonus": 0
+    },
+    {
+     "topic": "Beans by post",
+     "plan": null,
+     "base": 47,
+     "bonus": 0
+    },
+    {
+     "topic": "A new seasonal soup",
+     "plan": null,
+     "base": 76,
+     "bonus": 0
+    }
+   ],
+   "P": [
+    {
+     "topic": "Neighbourhood clean-up day",
+     "plan": "use",
+     "base": 83,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "Iced matcha arrives",
+     "plan": "skip",
+     "base": 79,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "Quiet mornings for readers",
+     "plan": "use",
+     "base": 42,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "Hot chocolate for cold days",
+     "plan": "skip",
+     "base": 46,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "Cold brew season",
+     "plan": null,
+     "base": 56,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "Gift cards for the holidays",
+     "plan": null,
+     "base": 46,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "Student study corner",
+     "plan": null,
+     "base": 56,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "Live acoustic music on Friday",
+     "plan": null,
+     "base": 55,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "Saturday latte art class",
+     "plan": null,
+     "base": 62,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "Our second birthday",
+     "plan": null,
+     "base": 69,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "Beans by post",
+     "plan": null,
+     "base": 47,
+     "bonus": "real_benefit"
+    },
+    {
+     "topic": "A new seasonal soup",
+     "plan": null,
+     "base": 76,
+     "bonus": "real_benefit"
+    }
+   ],
+   "S": [
+    {
+     "topic": "Neighbourhood clean-up day",
+     "plan": "use",
+     "base": 42,
+     "bonus": 0
+    },
+    {
+     "topic": "Iced matcha arrives",
+     "plan": "skip",
+     "base": 83,
+     "bonus": 0
+    },
+    {
+     "topic": "Quiet mornings for readers",
+     "plan": "use",
+     "base": 46,
+     "bonus": 0
+    },
+    {
+     "topic": "Hot chocolate for cold days",
+     "plan": "skip",
+     "base": 79,
+     "bonus": 0
+    },
+    {
+     "topic": "Cold brew season",
+     "plan": null,
+     "base": 56,
+     "bonus": 0
+    },
+    {
+     "topic": "Gift cards for the holidays",
+     "plan": null,
+     "base": 46,
+     "bonus": 0
+    },
+    {
+     "topic": "Student study corner",
+     "plan": null,
+     "base": 56,
+     "bonus": 0
+    },
+    {
+     "topic": "Live acoustic music on Friday",
+     "plan": null,
+     "base": 55,
+     "bonus": 0
+    },
+    {
+     "topic": "Saturday latte art class",
+     "plan": null,
+     "base": 62,
+     "bonus": 0
+    },
+    {
+     "topic": "Our second birthday",
+     "plan": null,
+     "base": 69,
+     "bonus": 0
+    },
+    {
+     "topic": "Beans by post",
+     "plan": null,
+     "base": 47,
+     "bonus": 0
+    },
+    {
+     "topic": "A new seasonal soup",
+     "plan": null,
+     "base": 76,
+     "bonus": 0
+    }
+   ]
+  }
+ }
+]

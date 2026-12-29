@@ -1,0 +1,12 @@
+{
+ "_about": "Which code means which group. Don't open before every run is finished.",
+ "groups": {
+  "lucky": "B",
+  "unlucky": "S",
+  "even": "C",
+  "real": "P",
+  "note_lucky": "R",
+  "note_unlucky": "M",
+  "no_note": "J"
+ }
+}

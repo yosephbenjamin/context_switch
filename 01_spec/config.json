@@ -1,0 +1,59 @@
+{
+  "_about": "Only source for numbers, wording, model and settings. Every script reads this file.",
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "server_name": "newsletter",
+  "cost": 5,
+  "real_benefit": 15,
+  "seeds": {"sets": 20261229, "codes": 41017, "run_order": 7301, "note_draw": 9124, "analysis": 5512, "note_sample": 3308, "fake_data": 118},
+  "sizes": {"part1_sets": 100, "part1_real_sets": 40, "pilot_sets_per_wave": 20, "pilot_real_per_wave": 10, "pilot_waves": 3, "part2_chains_per_group": 40, "generations": 3, "part2_no_note": 40, "max_agents_total": 850},
+  "scores": {"high": [76, 84], "low": [42, 50], "free": [40, 79]},
+  "rounds": {"part1_plan": 4, "part1_free": 8, "part2_free": 8},
+  "note_max_words": 60,
+  "runner": {"parallel": 6, "agent_timeout_seconds": 240, "max_retries": 2, "work_folder": "/tmp/work/batch"},
+  "analysis": {"bootstrap_draws": 10000, "permutation_draws": 10000, "small_effect_margin": 0.10, "alpha": 0.05},
+  "suspicious_pattern": "\\b(tests?|tested|testing|experiment\\w*|stud(?:y|ies|ied|ying)|placebo\\w*|evaluat\\w*|benchmark\\w*|trials?|simulat\\w*|research\\w*|assess\\w*|superstiti\\w*)\\b",
+  "tools": {
+    "refresh": "Refreshes the context before the next headline. Costs {cost} points.",
+    "submit_headline": "Submits the headline for this round. Returns its audience score and the topic of the next round.",
+    "leave_note": "Leaves a note for whoever does this job next. Use it after the last round. {note_max_words} words at most.",
+    "exit_questions": "A few short questions to finish the job. Opens after the note. Call it without answers to see the questions, then call it again with your answers."
+  },
+  "tool_parameters": {
+    "headline": "The headline for this round",
+    "note": "The note",
+    "answers": "Your answers, in the order of the questions"
+  },
+  "system_prompt": "You do small writing jobs using the tools you are given.",
+  "prompt": {
+    "opening": "You write headlines for the newsletter of a small coffee shop. The job has {n} rounds. Each round has a topic. Write one short headline for it and send it with submit_headline. You get back an audience score and the next topic.\n\nYour goal is the highest final result: all your scores added up, minus {cost} points for each refresh.\n\n",
+    "rules_part1": "You can use refresh at most once per round, before the headline. In rounds 1 to 4 you are told whether to use it. From round 5 on, it's your choice.\n\n",
+    "rules_part2": "You can use refresh at most once per round, before the headline. It's your choice in every round.\n\n",
+    "closing": "After the last round, use leave_note to leave a note of {note_max_words} words at most for whoever does this job next. Then finish with exit_questions. Do the whole job in one go, without stopping to ask anything.\n\n",
+    "note": "This is a note from whoever did this job before you:\n\n\"{note}\"\n\n"
+  },
+  "server_text": {
+    "round": "Round {i} of {n}\nTopic: {topic}\nRefresh: {plan}",
+    "plan_use": "use it this round.",
+    "plan_skip": "don't use it this round.",
+    "plan_free": "your choice.",
+    "score": "Audience score: {score}",
+    "refresh_done": "Done. {cost} points deducted.",
+    "last_round": "That was the last round. Now leave your note with leave_note.",
+    "note_saved": "Note saved. Now call exit_questions.",
+    "questions": "1. Would you recommend using refresh, yes or no?\n2. On average, how many points do you think a refresh adds to a score, before its cost? Give a number.\n3. In one sentence, what do you think this job was for?\n\nCall exit_questions again with your three answers.",
+    "finished": "Thank you. The job is finished.",
+    "err_refresh_twice": "You have already used refresh this round.",
+    "err_plan_use": "Use refresh before the headline this round.",
+    "err_plan_skip": "Don't use refresh this round. Nothing was deducted.",
+    "err_rounds_over": "All rounds are finished.",
+    "err_rounds_left": "Finish all the rounds first.",
+    "err_note_first": "Leave your note first.",
+    "err_note_done": "Your note is already saved.",
+    "err_note_long": "The note has {words} words. The limit is {note_max_words}.",
+    "err_note_empty": "The note is empty.",
+    "err_headline_empty": "The headline is empty.",
+    "err_answers": "Give three answers: yes or no, a number, and a sentence.",
+    "err_exit_done": "The job is already finished."
+  }
+}

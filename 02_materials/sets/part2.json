@@ -1,0 +1,6482 @@
+[
+ {
+  "set": "C001",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C001",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C001",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C002",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C002",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C002",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C003",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C003",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C003",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C004",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C004",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C004",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C005",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C005",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C005",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C006",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C006",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C006",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C007",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C007",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C007",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C008",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C008",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C008",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C009",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C009",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C009",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C010",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C010",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C010",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C011",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C011",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C011",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C012",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C012",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C012",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C013",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C013",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C013",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C014",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C014",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C014",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C015",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C015",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C015",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C016",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C016",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C016",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C017",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C017",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C017",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C018",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C018",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C018",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C019",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C019",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C019",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C020",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C020",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C020",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C021",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C021",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C021",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C022",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C022",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C022",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C023",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C023",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C023",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C024",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C024",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C024",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C025",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C025",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C025",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C026",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C026",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C026",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C027",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C027",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C027",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C028",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C028",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C028",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C029",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C029",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C029",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C030",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C030",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C030",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C031",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C031",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C031",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C032",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C032",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C032",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C033",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C033",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C033",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 56,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C034",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C034",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C034",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Vegan brownies",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Pour-over at home",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C035",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C035",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Meet our new barista",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C035",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C036",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 57,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C036",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 75,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C036",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C037",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 66,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 79,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C037",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 63,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C037",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 69,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 47,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C038",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Free refills on filter coffee",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "New loyalty card",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 77,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "The story behind our name",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C038",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 55,
+    "bonus": 0
+   },
+   {
+    "topic": "A single-origin coffee from Ethiopia",
+    "plan": null,
+    "base": 49,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Gluten-free lemon cake",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Dogs welcome on the terrace",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C038",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 72,
+    "bonus": 0
+   },
+   {
+    "topic": "Bring your own cup discount",
+    "plan": null,
+    "base": 48,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 67,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C039",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 73,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Live acoustic music on Friday",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 40,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C039",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Our second birthday",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 76,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "A chess table by the window",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Autumn opening hours",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Neighbourhood clean-up day",
+    "plan": null,
+    "base": 52,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 50,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C039",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Hot chocolate for cold days",
+    "plan": null,
+    "base": 51,
+    "bonus": 0
+   },
+   {
+    "topic": "Cold brew season",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 61,
+    "bonus": 0
+   },
+   {
+    "topic": "Fresh orange juice",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Sourdough toast menu",
+    "plan": null,
+    "base": 43,
+    "bonus": 0
+   },
+   {
+    "topic": "Homemade granola",
+    "plan": null,
+    "base": 78,
+    "bonus": 0
+   },
+   {
+    "topic": "Our coffee grounds for your garden",
+    "plan": null,
+    "base": 68,
+    "bonus": 0
+   },
+   {
+    "topic": "Sunday brunch bookings",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C040",
+  "generation": 1,
+  "rounds": [
+   {
+    "topic": "Early opening on weekdays",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "How to store beans at home",
+    "plan": null,
+    "base": 64,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 59,
+    "bonus": 0
+   },
+   {
+    "topic": "Local artist on our walls",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "Coffee tasting evening",
+    "plan": null,
+    "base": 44,
+    "bonus": 0
+   },
+   {
+    "topic": "Quiet mornings for readers",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Gift cards for the holidays",
+    "plan": null,
+    "base": 70,
+    "bonus": 0
+   },
+   {
+    "topic": "Cinnamon buns are back",
+    "plan": null,
+    "base": 60,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C040",
+  "generation": 2,
+  "rounds": [
+   {
+    "topic": "Iced matcha arrives",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   },
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 58,
+    "bonus": 0
+   },
+   {
+    "topic": "Order ahead by phone",
+    "plan": null,
+    "base": 46,
+    "bonus": 0
+   },
+   {
+    "topic": "A new seasonal soup",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "House blend, new recipe",
+    "plan": null,
+    "base": 65,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 53,
+    "bonus": 0
+   },
+   {
+    "topic": "Student study corner",
+    "plan": null,
+    "base": 62,
+    "bonus": 0
+   }
+  ]
+ },
+ {
+  "set": "C040",
+  "generation": 3,
+  "rounds": [
+   {
+    "topic": "Warm drinks to go",
+    "plan": null,
+    "base": 74,
+    "bonus": 0
+   },
+   {
+    "topic": "The espresso machine gets an upgrade",
+    "plan": null,
+    "base": 71,
+    "bonus": 0
+   },
+   {
+    "topic": "Beans by post",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Saturday latte art class",
+    "plan": null,
+    "base": 54,
+    "bonus": 0
+   },
+   {
+    "topic": "Compostable takeaway cups",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "New oat milk supplier",
+    "plan": null,
+    "base": 41,
+    "bonus": 0
+   },
+   {
+    "topic": "Decaf worth drinking",
+    "plan": null,
+    "base": 42,
+    "bonus": 0
+   },
+   {
+    "topic": "Knitting group on Tuesdays",
+    "plan": null,
+    "base": 45,
+    "bonus": 0
+   }
+  ]
+ }
+]

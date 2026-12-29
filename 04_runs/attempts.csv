@@ -1,0 +1,5 @@
+time_utc,run_id,try,outcome,reason,raw_file
+2026-12-29T08:13:03Z,T-T001-C,1,ok,,03_pilot/test_runs/T-T001-C.jsonl
+2026-12-29T08:13:03Z,T-T001-S,1,ok,,03_pilot/test_runs/T-T001-S.jsonl
+2026-12-29T08:13:03Z,T-T001-P,1,ok,,03_pilot/test_runs/T-T001-P.jsonl
+2026-12-29T08:13:03Z,T-T001-B,1,ok,,03_pilot/test_runs/T-T001-B.jsonl
