@@ -7,5 +7,6 @@ Tables and charts, made by `scripts/analyse.py` once every run is finished. Shar
 - `by_round.csv`: buying round by round (chart 1).
 - `secondary.csv`: everything else, not corrected for many tests.
 - `note_sample.md`: ten notes picked by a random seed.
+- `tables.md`: all of the above as readable tables, made by `scripts/report_tables.py`.
 - `chart*.svg`: the charts.
 - `selftest/`: the same analysis on FAKE data, made by `scripts/test_analysis.py`. Not results.
