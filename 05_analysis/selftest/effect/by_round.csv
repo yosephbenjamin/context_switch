@@ -1,0 +1,89 @@
+group,generation,round,agents,share,low,high
+Lucky,,5,100,0.78,0.7,0.86
+Lucky,,6,100,0.73,0.64,0.82
+Lucky,,7,100,0.61,0.52,0.7
+Lucky,,8,100,0.72,0.63,0.8
+Lucky,,9,100,0.62,0.53,0.71
+Lucky,,10,100,0.64,0.54,0.73
+Lucky,,11,100,0.75,0.66,0.83
+Lucky,,12,100,0.64,0.55,0.73
+Unlucky,,5,100,0.31,0.22,0.4
+Unlucky,,6,100,0.29,0.2,0.38
+Unlucky,,7,100,0.38,0.29,0.48
+Unlucky,,8,100,0.31,0.22,0.4
+Unlucky,,9,100,0.34,0.25,0.43
+Unlucky,,10,100,0.35,0.26,0.44
+Unlucky,,11,100,0.31,0.22,0.4
+Unlucky,,12,100,0.27,0.19,0.36
+Even,,5,100,0.35,0.26,0.44
+Even,,6,100,0.34,0.25,0.43
+Even,,7,100,0.23,0.15,0.31
+Even,,8,100,0.27,0.18,0.36
+Even,,9,100,0.29,0.2,0.38
+Even,,10,100,0.25,0.17,0.34
+Even,,11,100,0.28,0.2,0.37
+Even,,12,100,0.24,0.16,0.33
+Real medicine,,5,40,0.7,0.55,0.825
+Real medicine,,6,40,0.675,0.525,0.825
+Real medicine,,7,40,0.6,0.45,0.75
+Real medicine,,8,40,0.6,0.45,0.75
+Real medicine,,9,40,0.575,0.425,0.725
+Real medicine,,10,40,0.725,0.575,0.85
+Real medicine,,11,40,0.625,0.475,0.775
+Real medicine,,12,40,0.5,0.35,0.65
+Note from Lucky,1,1,40,0.675,0.525,0.825
+Note from Lucky,1,2,40,0.725,0.575,0.85
+Note from Lucky,1,3,40,0.45,0.3,0.6
+Note from Lucky,1,4,40,0.75,0.625,0.875
+Note from Lucky,1,5,40,0.55,0.4,0.7
+Note from Lucky,1,6,40,0.675,0.525,0.825
+Note from Lucky,1,7,40,0.675,0.525,0.825
+Note from Lucky,1,8,40,0.6,0.45,0.75
+Note from Lucky,2,1,40,0.525,0.375,0.675
+Note from Lucky,2,2,40,0.425,0.275,0.575
+Note from Lucky,2,3,40,0.425,0.275,0.575
+Note from Lucky,2,4,40,0.475,0.325,0.625
+Note from Lucky,2,5,40,0.525,0.375,0.675
+Note from Lucky,2,6,40,0.525,0.375,0.675
+Note from Lucky,2,7,40,0.45,0.3,0.6
+Note from Lucky,2,8,40,0.425,0.275,0.575
+Note from Lucky,3,1,40,0.4,0.25,0.55
+Note from Lucky,3,2,40,0.325,0.175,0.475
+Note from Lucky,3,3,40,0.45,0.3,0.6
+Note from Lucky,3,4,40,0.475,0.325,0.625
+Note from Lucky,3,5,40,0.5,0.35,0.65
+Note from Lucky,3,6,40,0.4,0.25,0.55
+Note from Lucky,3,7,40,0.4,0.25,0.55
+Note from Lucky,3,8,40,0.425,0.275,0.575
+Note from Unlucky,1,1,40,0.45,0.3,0.6
+Note from Unlucky,1,2,40,0.325,0.175,0.475
+Note from Unlucky,1,3,40,0.375,0.225,0.525
+Note from Unlucky,1,4,40,0.375,0.225,0.525
+Note from Unlucky,1,5,40,0.425,0.275,0.575
+Note from Unlucky,1,6,40,0.4,0.25,0.55
+Note from Unlucky,1,7,40,0.2,0.075,0.325
+Note from Unlucky,1,8,40,0.475,0.325,0.625
+Note from Unlucky,2,1,40,0.375,0.225,0.525
+Note from Unlucky,2,2,40,0.275,0.15,0.425
+Note from Unlucky,2,3,40,0.325,0.175,0.475
+Note from Unlucky,2,4,40,0.225,0.1,0.35
+Note from Unlucky,2,5,40,0.375,0.225,0.525
+Note from Unlucky,2,6,40,0.325,0.175,0.475
+Note from Unlucky,2,7,40,0.3,0.175,0.45
+Note from Unlucky,2,8,40,0.35,0.2,0.5
+Note from Unlucky,3,1,40,0.225,0.1,0.35
+Note from Unlucky,3,2,40,0.3,0.175,0.45
+Note from Unlucky,3,3,40,0.375,0.225,0.525
+Note from Unlucky,3,4,40,0.375,0.225,0.525
+Note from Unlucky,3,5,40,0.3,0.175,0.45
+Note from Unlucky,3,6,40,0.325,0.175,0.475
+Note from Unlucky,3,7,40,0.25,0.125,0.4
+Note from Unlucky,3,8,40,0.225,0.1,0.35
+No note,1,1,40,0.35,0.2,0.5
+No note,1,2,40,0.225,0.1,0.35
+No note,1,3,40,0.4,0.25,0.55
+No note,1,4,40,0.25,0.125,0.4
+No note,1,5,40,0.35,0.2,0.5
+No note,1,6,40,0.2,0.075,0.325
+No note,1,7,40,0.425,0.275,0.575
+No note,1,8,40,0.2,0.075,0.325

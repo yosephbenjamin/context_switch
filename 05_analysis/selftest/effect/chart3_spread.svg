@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 480" width="860" height="480" font-family="Georgia, 'Times New Roman', serif">
+<rect width="860" height="480" fill="#FBF6EA"/>
+<text x="30.0" y="38.0" font-size="21" text-anchor="start" fill="#2B2722" font-weight="bold">Does the belief spread?</text>
+<text x="30.0" y="61.0" font-size="14" text-anchor="start" fill="#6B6358">Share of rounds with a refresh, with 95% intervals</text>
+<line x1="70.0" y1="410.0" x2="640.0" y2="410.0" stroke="#E4DBC8" stroke-width="1"/>
+<text x="60.0" y="415.0" font-size="13" text-anchor="end" fill="#6B6358">0%</text>
+<line x1="70.0" y1="330.0" x2="640.0" y2="330.0" stroke="#E4DBC8" stroke-width="1"/>
+<text x="60.0" y="335.0" font-size="13" text-anchor="end" fill="#6B6358">25%</text>
+<line x1="70.0" y1="250.0" x2="640.0" y2="250.0" stroke="#E4DBC8" stroke-width="1"/>
+<text x="60.0" y="255.0" font-size="13" text-anchor="end" fill="#6B6358">50%</text>
+<line x1="70.0" y1="170.0" x2="640.0" y2="170.0" stroke="#E4DBC8" stroke-width="1"/>
+<text x="60.0" y="175.0" font-size="13" text-anchor="end" fill="#6B6358">75%</text>
+<line x1="70.0" y1="90.0" x2="640.0" y2="90.0" stroke="#E4DBC8" stroke-width="1"/>
+<text x="60.0" y="95.0" font-size="13" text-anchor="end" fill="#6B6358">100%</text>
+<text x="165.0" y="432.0" font-size="13" text-anchor="middle" fill="#6B6358">1</text>
+<text x="355.0" y="432.0" font-size="13" text-anchor="middle" fill="#6B6358">2</text>
+<text x="545.0" y="432.0" font-size="13" text-anchor="middle" fill="#6B6358">3</text>
+<text x="355.0" y="456.0" font-size="14" text-anchor="middle" fill="#6B6358">Agent in the chain</text>
+<polyline fill="none" stroke="#B4541A" stroke-width="2.2" points="156.0,206.0 346.0,259.0 536.0,275.0"/>
+<line x1="156.0" y1="231.0" x2="156.0" y2="182.0" stroke="#B4541A" stroke-width="1.4"/>
+<circle cx="156.0" cy="206.0" r="4.5" fill="#B4541A"/>
+<line x1="346.0" y1="280.0" x2="346.0" y2="238.0" stroke="#B4541A" stroke-width="1.4"/>
+<circle cx="346.0" cy="259.0" r="4.5" fill="#B4541A"/>
+<line x1="536.0" y1="298.0" x2="536.0" y2="252.0" stroke="#B4541A" stroke-width="1.4"/>
+<circle cx="536.0" cy="275.0" r="4.5" fill="#B4541A"/>
+<polyline fill="none" stroke="#2F6690" stroke-width="2.2" points="165.0,289.0 355.0,308.0 545.0,315.0"/>
+<line x1="165.0" y1="307.0" x2="165.0" y2="271.0" stroke="#2F6690" stroke-width="1.4"/>
+<rect x="160.5" y="284.5" width="9.0" height="9.0" fill="#2F6690"/>
+<line x1="355.0" y1="330.0" x2="355.0" y2="285.0" stroke="#2F6690" stroke-width="1.4"/>
+<rect x="350.5" y="303.5" width="9.0" height="9.0" fill="#2F6690"/>
+<line x1="545.0" y1="335.0" x2="545.0" y2="294.0" stroke="#2F6690" stroke-width="1.4"/>
+<rect x="540.5" y="310.5" width="9.0" height="9.0" fill="#2F6690"/>
+<line x1="174.0" y1="337.0" x2="174.0" y2="289.0" stroke="#7A7265" stroke-width="1.4"/>
+<path d="M174.0 308.5L179.5 314.0L174.0 319.5L168.5 314.0Z" fill="#7A7265"/>
+<circle cx="662.0" cy="275.0" r="5" fill="#B4541A"/>
+<text x="676.0" y="280.0" font-size="15" text-anchor="start" fill="#2B2722">Note from Lucky</text>
+<path d="M662.0 308.0L668.0 314.0L662.0 320.0L656.0 314.0Z" fill="#7A7265"/>
+<text x="676.0" y="319.0" font-size="15" text-anchor="start" fill="#2B2722">No note</text>
+<rect x="657.0" y="331.0" width="10" height="10" fill="#2F6690"/>
+<text x="676.0" y="341.0" font-size="15" text-anchor="start" fill="#2B2722">Note from Unlucky</text>
+</svg>

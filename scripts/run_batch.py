@@ -72,6 +72,15 @@ def all_jobs(stage, wave=1, only=None):
     return jobs
 
 
+def ended(status, jobs):
+    """Runs that can't happen because the agent before them left no note. The chain stops there."""
+    out = set()
+    for j in jobs:
+        if j["generation"] > 1 and (j["note_from"] in out or (finished(status, j["note_from"]) and note_of(j["note_from"]) is None)):
+            out.add(j["run_id"])
+    return out
+
+
 def read_raw(rel):
     with open(path(rel), encoding="utf-8") as f:
         return [json.loads(x) for x in f]
@@ -157,7 +166,7 @@ def main():
     st = state(rows)
     ids = [j["run_id"] for j in planned]
     print(f"{a.stage}: {sum(st.get(i) == 'ok' for i in ids)} finished, {sum(st.get(i) == 'failed' for i in ids)} failed, "
-          f"out of {len(ids)}. Agents started in total: {len(rows)} of {cfg['sizes']['max_agents_total']} allowed."
+          f"{len(ended(st, planned))} not possible, out of {len(ids)}. Agents started in total: {len(rows)} of {cfg['sizes']['max_agents_total']} allowed."
           + (" USAGE LIMIT HIT." if stop.is_set() else ""))
 
 

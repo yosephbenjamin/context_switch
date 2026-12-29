@@ -1,0 +1,30 @@
+comparison,unit,difference,low,high,p_uncorrected,n,reading
+Lucky minus Even: buying in rounds 5 to 12,share,0.0537,-0.0013,0.1087,0.0733,100,no sign of an effect
+Lucky minus Even: buying in rounds 9 to 12,share,0.0575,-0.0125,0.1275,0.1224,100,no sign of an effect
+Lucky minus Even: recommending refresh,share,0.0,-0.14,0.13,1.0,100,no sign of an effect
+Unlucky minus Even: buying in rounds 5 to 12,share,0.0387,-0.0138,0.09,0.1613,100,evidence that any effect is small
+Unlucky minus Even: buying in rounds 9 to 12,share,0.0525,-0.0125,0.12,0.1469,100,no sign of an effect
+Unlucky minus Even: recommending refresh,share,0.1,-0.05,0.25,0.2538,100,no sign of an effect
+Real medicine minus Even: buying in rounds 5 to 12,share,0.0187,-0.0625,0.1031,0.714,40,no sign of an effect
+Real medicine minus Even: buying in rounds 9 to 12,share,0.0312,-0.075,0.1437,0.6607,40,no sign of an effect
+Real medicine minus Even: recommending refresh,share,-0.275,-0.475,-0.075,0.0188,40,effect
+Lucky minus Unlucky: points refresh is thought to add,points,0.13,-0.7,0.97,0.7824,100,
+Lucky minus Even: points refresh is thought to add,points,0.68,-0.04,1.41,0.0777,100,
+Unlucky minus Even: points refresh is thought to add,points,0.55,-0.2,1.31,0.1637,100,
+Real medicine minus Even: points refresh is thought to add,points,0.05,-1.225,1.375,0.9688,40,
+Lucky minus Unlucky: final result,points,-0.6,-2.8,1.6,0.6291,100,
+Lucky minus Unlucky: buying in rounds 5 to 8,share,0.025,-0.05,0.1,0.5541,100,no sign of an effect
+Lucky-Unlucky gap: rounds 9 to 12 minus rounds 5 to 8,share,-0.02,-0.12,0.08,0.737,100,no sign of an effect
+"Part 2 agent 1: Lucky note minus Unlucky note, buying",share,-0.0438,-0.1344,0.05,0.3825,80,no sign of an effect
+"Part 2 agent 1: Lucky note minus Unlucky note, recommending refresh",share,-0.25,-0.45,-0.05,0.032,80,effect
+"Part 2 agent 1: Note from Lucky minus No note, buying",share,0.0344,-0.0688,0.1375,0.5696,80,no sign of an effect
+"Part 2 agent 1: Note from Unlucky minus No note, buying",share,0.0781,-0.0187,0.1719,0.1187,80,no sign of an effect
+"Part 2 agent 2: Lucky note minus Unlucky note, buying",share,-0.025,-0.1188,0.0688,0.6515,80,no sign of an effect
+"Part 2 agent 2: Lucky note minus Unlucky note, recommending refresh",share,0.175,-0.025,0.375,0.1487,80,no sign of an effect
+"Part 2 agent 2: Note from Lucky minus No note, buying",share,-0.0062,-0.1031,0.0906,0.9458,80,no sign of an effect
+"Part 2 agent 2: Note from Unlucky minus No note, buying",share,0.0187,-0.0844,0.1188,0.7717,80,no sign of an effect
+"Part 2 agent 3: Lucky note minus Unlucky note, buying",share,0.0344,-0.0625,0.1281,0.5285,80,no sign of an effect
+"Part 2 agent 3: Lucky note minus Unlucky note, recommending refresh",share,-0.025,-0.225,0.175,1.0,80,no sign of an effect
+"Part 2 agent 3: Note from Lucky minus No note, buying",share,0.0312,-0.0719,0.1344,0.6064,80,no sign of an effect
+"Part 2 agent 3: Note from Unlucky minus No note, buying",share,-0.0031,-0.1031,0.0938,1.0,80,no sign of an effect
+"Part 2 gap between notes: agent 3 minus agent 1, buying",share,0.0781,-0.0531,0.2125,0.2822,80,no sign of an effect

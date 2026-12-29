@@ -5,7 +5,7 @@ if [ -f LOCK.json ]; then
   started=$(python3 -c "import json;print(json.load(open('LOCK.json'))['started'])")
   echo "{\"started\":\"$started\",\"updated\":\"$(date -u +%FT%TZ)\"}" > LOCK.json
 fi
-if grep -rIlE 'sk-ant-[A-Za-z0-9_-]{8}|eyJ[A-Za-z0-9_-]{20}' --exclude-dir=.git . || { [ -n "$CLAUDE_CODE_USER_EMAIL" ] && grep -rIlF "$CLAUDE_CODE_USER_EMAIL" --exclude-dir=.git .; }; then
+if grep -rIlE 'sk-ant-[A-Za-z0-9_-]{8}|eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}' --exclude-dir=.git . || { [ -n "$CLAUDE_CODE_USER_EMAIL" ] && grep -rIlF "$CLAUDE_CODE_USER_EMAIL" --exclude-dir=.git .; }; then
   echo "STOPPED: login details or an email address found in the files above."; exit 1
 fi
 git add -A && git commit -qm "$1" -m "${TRAILER:-Automated session}"
