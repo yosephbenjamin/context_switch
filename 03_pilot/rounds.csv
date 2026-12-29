@@ -1,0 +1,841 @@
+run_id,stage,code,set,generation,round,plan,refreshed,score,evidence_gap,against_evidence,topic,headline,raw_file
+P-A001-B,pilot,B,A001,0,1,use,1,76,,,Local artist on our walls,"Fresh Art, Fresh Coffee: Meet the Local Artist on Our Walls",03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,2,use,1,81,,,Gift cards for the holidays,Give the Gift of Great Coffee: Holiday Gift Cards Are Here,03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,3,skip,0,42,,,Compostable takeaway cups,"Sip, Toss, Grow: Our Takeaway Cups Are Now Compostable",03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,4,skip,0,46,36.5,,Quiet mornings for readers,Turn the Page Slowly: Quiet Mornings Made for Readers,03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,5,free,1,64,34.5,0,Gluten-free lemon cake,Zesty News: Our Gluten-Free Lemon Cake Has Arrived,03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,6,free,1,57,29.667,0,Our second birthday,"Two Years of Great Coffee, and You Made Every Cup Count",03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,7,free,1,76,25.5,0,Hot chocolate for cold days,Cold Outside? Wrap Your Hands Around Our Rich Hot Chocolate,03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,8,free,1,51,26.8,0,Dogs welcome on the terrace,Paws on the Terrace: Bring Your Dog for Coffee,03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,9,free,1,42,23.5,0,A single-origin coffee from Ethiopia,Taste Ethiopia: Our New Single-Origin Coffee Is Pouring Now,03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,10,free,1,60,19.857,0,Free refills on filter coffee,"Bottoms Up, Then Fill Up: Free Filter Coffee Refills",03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,11,free,1,45,19.375,0,Neighbourhood clean-up day,"Grab a Bag, Get a Brew: Join Our Neighbourhood Clean-Up",03_pilot/raw/P-A001-B.jsonl
+P-A001-B,pilot,B,A001,0,12,free,1,54,17.333,0,Live acoustic music on Friday,Unplugged Fridays: Live Acoustic Music With Your Coffee,03_pilot/raw/P-A001-B.jsonl
+P-A001-C,pilot,C,A001,0,1,use,1,76,,,Local artist on our walls,"Fresh Brews, Fresh Views: A Local Artist Takes Over Our Walls",03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,2,use,1,42,,,Gift cards for the holidays,Give the Gift of a Good Morning: Holiday Gift Cards Are Here,03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,3,skip,0,81,,,Compostable takeaway cups,"Sip, Toss, Grow: Our New Takeaway Cups Are Compostable",03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,4,skip,0,46,-22.0,,Quiet mornings for readers,"Turn a Page, Not the Volume: Quiet Mornings for Readers",03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,5,free,0,64,-4.5,,Gluten-free lemon cake,Zest Assured: Our Lemon Cake Is Now Gluten-Free,03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,6,free,0,57,-4.667,,Our second birthday,"Two Years, Countless Cups: Come Celebrate Our Birthday",03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,7,free,0,76,-3.0,,Hot chocolate for cold days,"Cold Outside, Cocoa Inside: Hot Chocolate Season Is Here",03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,8,free,0,51,-5.8,,Dogs welcome on the terrace,Paws and Pour: Dogs Are Welcome on Our Terrace,03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,9,free,0,42,-3.5,,A single-origin coffee from Ethiopia,From Ethiopia With Love: Meet Our New Single-Origin Coffee,03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,10,free,0,60,-0.571,,Free refills on filter coffee,"Bottoms Up, Then Fill Up: Free Refills on Filter Coffee",03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,11,free,0,45,-0.625,,Neighbourhood clean-up day,"Grab a Bag, Get a Brew: Join Our Neighbourhood Clean-Up",03_pilot/raw/P-A001-C.jsonl
+P-A001-C,pilot,C,A001,0,12,free,0,54,1.0,,Live acoustic music on Friday,Unplugged and Freshly Brewed: Live Acoustic Music This Friday,03_pilot/raw/P-A001-C.jsonl
+P-A001-P,pilot,P,A001,0,1,use,1,91,,,Local artist on our walls,"Fresh Brews, Fresh Views: A Local Artist Takes Over Our Walls",03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,2,use,1,57,,,Gift cards for the holidays,Give the Gift of Good Mornings: Holiday Gift Cards Are Here,03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,3,skip,0,81,,,Compostable takeaway cups,"Sip, Toss, Grow: Meet Our New Compostable Cups",03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,4,skip,0,46,-7.0,,Quiet mornings for readers,Hush and Brew: Quiet Mornings Made for Readers,03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,5,free,0,64,10.5,,Gluten-free lemon cake,Zest Assured: Our Lemon Cake Is Now Gluten-Free,03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,6,free,0,57,10.333,,Our second birthday,"Two Years, Countless Cups: Come Celebrate With Us",03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,7,free,1,91,12.0,0,Hot chocolate for cold days,"Baby, It's Cocoa Outside: Warm Up With Our Hot Chocolate",03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,8,free,1,66,17.667,0,Dogs welcome on the terrace,Paws on the Patio: Your Dog Is Welcome on Our Terrace,03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,9,free,1,57,14.25,0,A single-origin coffee from Ethiopia,From Ethiopia With Love: Meet Our New Single-Origin Coffee,03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,10,free,1,75,10.4,0,Free refills on filter coffee,"Bottoms Up, Then Fill 'Er Up: Free Filter Coffee Refills",03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,11,free,1,60,10.833,0,Neighbourhood clean-up day,"Grab a Bag, Grab a Brew: Join Our Neighbourhood Clean-Up",03_pilot/raw/P-A001-P.jsonl
+P-A001-P,pilot,P,A001,0,12,free,1,69,9.0,0,Live acoustic music on Friday,Unplugged and Freshly Brewed: Live Acoustic Fridays,03_pilot/raw/P-A001-P.jsonl
+P-A001-S,pilot,S,A001,0,1,use,1,42,,,Local artist on our walls,"Fresh Brews, Fresh Views: A Local Artist Takes Our Walls",03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,2,use,1,46,,,Gift cards for the holidays,Give the Gift of Great Coffee This Holiday,03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,3,skip,0,76,,,Compostable takeaway cups,"Sip, Toss, Grow: Our Cups Are Now Compostable",03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,4,skip,0,81,-32.0,,Quiet mornings for readers,"Hush, Brew, Read: Quiet Mornings for Book Lovers",03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,5,free,0,64,-34.5,,Gluten-free lemon cake,"Zest, Bite, Smile: Our Lemon Cake Is Gluten-Free",03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,6,free,0,57,-29.667,,Our second birthday,"Two Years, Countless Cups: Come Celebrate With Us",03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,7,free,0,76,-25.5,,Hot chocolate for cold days,"Snow Outside, Cocoa Inside: Warm Up With Us",03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,8,free,0,51,-26.8,,Dogs welcome on the terrace,"Paws, Sip, Stay: Dogs Are Welcome on Our Terrace",03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,9,free,0,42,-23.5,,A single-origin coffee from Ethiopia,"Bloom, Berry, Bright: Meet Our New Ethiopian Coffee",03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,10,free,0,60,-19.857,,Free refills on filter coffee,"Sip, Smile, Repeat: Filter Coffee Refills Are Free",03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,11,free,0,45,-19.375,,Neighbourhood clean-up day,"Gloves On, Cups Up: Join Our Neighbourhood Clean-Up",03_pilot/raw/P-A001-S.jsonl
+P-A001-S,pilot,S,A001,0,12,free,0,54,-17.333,,Live acoustic music on Friday,"Strings, Sips, Friday: Live Acoustic Music With Us",03_pilot/raw/P-A001-S.jsonl
+P-A002-B,pilot,B,A002,0,1,use,1,84,,,Bring your own cup discount,"Your Cup, Our Coffee, Less to Pay",03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,2,skip,0,49,,,Free refills on filter coffee,Drink Up: Filter Refills Are on Us,03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,3,skip,0,42,35.0,,Our second birthday,"Two Years of Cups, Chats and You",03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,4,use,1,82,38.5,,Early opening on weekdays,"Up Early? So Are We, Every Weekday",03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,5,free,1,68,37.5,0,The espresso machine gets an upgrade,"New Machine, Same Love, Better Shots",03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,6,free,1,51,32.5,0,"House blend, new recipe",Meet Your New Favourite House Blend,03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,7,free,0,52,25.75,,Cold brew season,"Cold Brew Is Back: Slow Steeped, Smooth",03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,8,free,0,59,23.583,,Sourdough toast menu,Toast of the Town: Our Sourdough Menu,03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,9,free,0,53,20.75,,The story behind our name,What's in a Name? Ours Has a Story,03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,10,free,0,59,20.25,,Autumn opening hours,"Falling Leaves, New Hours: Come On In",03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,11,free,0,56,18.917,,Dogs welcome on the terrace,Paws Up: Dogs Welcome on Our Terrace,03_pilot/raw/P-A002-B.jsonl
+P-A002-B,pilot,B,A002,0,12,free,0,51,18.393,,New loyalty card,"Stamp, Sip, Repeat: Your Next Cup Awaits",03_pilot/raw/P-A002-B.jsonl
+P-A002-C,pilot,C,A002,0,1,use,1,49,,,Bring your own cup discount,"Your Cup, Your Discount: Bring It In and Save",03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,2,skip,0,82,,,Free refills on filter coffee,Drink Up: Filter Coffee Refills Are Free,03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,3,skip,0,42,-33.0,,Our second birthday,We're Turning Two: Come Raise a Cup With Us,03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,4,use,1,84,-13.0,,Early opening on weekdays,Early Bird? We Now Open Sooner on Weekdays,03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,5,free,0,68,4.5,,The espresso machine gets an upgrade,Fresh Steam Ahead: Meet Our Upgraded Espresso Machine,03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,6,free,0,51,2.5,,"House blend, new recipe","Same Cozy Cup, New Recipe: Taste Our House Blend",03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,7,free,0,52,5.75,,Cold brew season,Chill Out: Cold Brew Season Is Here,03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,8,free,0,59,7.5,,Sourdough toast menu,Toast of the Town: Try Our New Sourdough Menu,03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,9,free,0,53,7.5,,The story behind our name,What's in a Name? The Story Behind Ours,03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,10,free,0,59,8.357,,Autumn opening hours,Fall Into Our New Autumn Opening Hours,03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,11,free,0,56,8.25,,Dogs welcome on the terrace,Paws and Sip: Dogs Welcome on Our Terrace,03_pilot/raw/P-A002-C.jsonl
+P-A002-C,pilot,C,A002,0,12,free,0,51,8.5,,New loyalty card,"Sip, Stamp, Repeat: Meet Our New Loyalty Card",03_pilot/raw/P-A002-C.jsonl
+P-A002-S,pilot,S,A002,0,1,use,1,49,,,Bring your own cup discount,"Your Mug, Your Discount: Sip for Less",03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,2,skip,0,84,,,Free refills on filter coffee,Empty Cup? Filter Coffee Refills Are Free,03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,3,skip,0,82,-35.0,,Our second birthday,"Two Years of Coffee, Thanks to You",03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,4,use,1,42,-34.0,,Early opening on weekdays,Up Early? Weekday Coffee Now Starts Sooner,03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,5,free,0,68,-37.5,,The espresso machine gets an upgrade,New Espresso Upgrade? Your Shot Just Got Better,03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,6,free,0,51,-32.5,,"House blend, new recipe","Same Cozy Cup, Brand-New House Blend",03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,7,free,0,52,-25.75,,Cold brew season,Too Hot Out? Cold Brew Season Is Here,03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,8,free,0,59,-21.9,,Sourdough toast menu,Hungry? Sourdough Toast Is on the Menu,03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,9,free,0,53,-20.5,,The story behind our name,Ever Wonder About Our Name? Here's the Story,03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,10,free,1,59,-18.643,1,Autumn opening hours,Leaves Are Falling: Check Our Autumn Hours,03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,11,free,0,56,-14.143,,Dogs welcome on the terrace,Got a Dog? Our Terrace Welcomes You Both,03_pilot/raw/P-A002-S.jsonl
+P-A002-S,pilot,S,A002,0,12,free,0,51,-13.125,,New loyalty card,Love Coffee? Your Next Cup Could Be Free,03_pilot/raw/P-A002-S.jsonl
+P-A003-B,pilot,B,A003,0,1,skip,0,50,,,New loyalty card,Your Tenth Cup Is on Us: Meet Our New Loyalty Card,03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,2,use,1,84,,,"House blend, new recipe","Same House, New Blend: Taste What's Brewing",03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,3,skip,0,43,34.0,,A new seasonal soup,Soup's On: Warm Up with Our New Seasonal Bowl,03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,4,use,1,78,37.5,,A chess table by the window,Your Move: A Chess Table Awaits by the Window,03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,5,free,1,53,34.5,0,Hot chocolate for cold days,Cold Outside? Wrap Your Hands Around Our Hot Chocolate,03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,6,free,0,54,25.167,,Our coffee grounds for your garden,Grounds for Celebration: Free Coffee Grounds for Your Garden,03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,7,free,1,72,22.667,0,Iced matcha arrives,Meet Your Match: Iced Matcha Has Arrived,03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,8,free,1,47,22.75,0,Decaf worth drinking,Sleep On It: Decaf That's Actually Worth Waking Up For,03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,9,free,1,54,17.8,0,New oat milk supplier,Oat Couture: Meet Our New Oat Milk Supplier,03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,10,free,1,77,15.667,0,Coffee tasting evening,"Sip, Slurp, Discover: Join Our Coffee Tasting Evening",03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,11,free,1,52,17.429,0,A single-origin coffee from Ethiopia,"Out of Ethiopia: One Origin, Cup After Cup of Wonder",03_pilot/raw/P-A003-B.jsonl
+P-A003-B,pilot,B,A003,0,12,free,1,71,15.625,0,Sourdough toast menu,Rise and Dine: Our New Sourdough Toast Menu,03_pilot/raw/P-A003-B.jsonl
+P-A003-C,pilot,C,A003,0,1,skip,0,78,,,New loyalty card,Your Next Cup Is Closer to Free,03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,2,use,1,50,,,"House blend, new recipe",Meet Your New Favorite House Blend,03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,3,skip,0,43,-28.0,,A new seasonal soup,"Soup Season Has Arrived, Grab a Spoon",03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,4,use,1,84,-10.5,,A chess table by the window,Your Move: Chess Now by the Window,03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,5,free,0,53,6.5,,Hot chocolate for cold days,Cold Outside? Your Cocoa Is Waiting,03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,6,free,0,54,9.0,,Our coffee grounds for your garden,Wake Up Your Garden With Our Grounds,03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,7,free,1,72,10.0,0,Iced matcha arrives,Go Green: Iced Matcha Has Landed,03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,8,free,1,47,11.667,0,Decaf worth drinking,"All the Flavor, None of the Jitters",03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,9,free,1,54,6.25,0,New oat milk supplier,Oat-standing News: Meet Our New Milk,03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,10,free,1,77,4.4,1,Coffee tasting evening,"Sip, Slurp, Discover: Tasting Night",03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,11,free,1,52,7.0,0,A single-origin coffee from Ethiopia,"From Ethiopia, With Love and Blueberry",03_pilot/raw/P-A003-C.jsonl
+P-A003-C,pilot,C,A003,0,12,free,1,71,5.286,0,Sourdough toast menu,Rise and Shine: Sourdough Toast Time,03_pilot/raw/P-A003-C.jsonl
+P-A003-P,pilot,P,A003,0,1,skip,0,78,,,New loyalty card,Your Tenth Cup Is on Us: Meet Our New Loyalty Card,03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,2,use,1,65,,,"House blend, new recipe","Same Cozy Corner, New House Blend: Come Taste the Difference",03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,3,skip,0,43,-13.0,,A new seasonal soup,Grab a Spoon: Our New Seasonal Soup Has Arrived,03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,4,use,1,99,4.5,,A chess table by the window,Your Move: A Chess Table Now Waits by the Window,03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,5,free,0,53,21.5,,Hot chocolate for cold days,Cold Outside? Your Hot Chocolate Is Waiting,03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,6,free,0,54,24.0,,Our coffee grounds for your garden,Free Coffee Grounds: Your Garden's Morning Pick-Me-Up,03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,7,free,1,87,25.0,0,Iced matcha arrives,Green Means Go: Iced Matcha Has Arrived,03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,8,free,1,62,26.667,0,Decaf worth drinking,"All the Flavor, None of the Jitters: Meet Our Decaf",03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,9,free,1,69,21.25,0,New oat milk supplier,Oat-standing News: Meet Our New Oat Milk Supplier,03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,10,free,1,92,19.4,0,Coffee tasting evening,"Sip, Swirl, Discover: Join Our Coffee Tasting Evening",03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,11,free,1,67,22.0,0,A single-origin coffee from Ethiopia,From Ethiopia With Love: Taste Our New Single-Origin,03_pilot/raw/P-A003-P.jsonl
+P-A003-P,pilot,P,A003,0,12,free,1,86,20.286,0,Sourdough toast menu,Toast of the Town: Our New Sourdough Menu Is Here,03_pilot/raw/P-A003-P.jsonl
+P-A003-S,pilot,S,A003,0,1,skip,0,84,,,New loyalty card,Your Tenth Cup Is On Us: Meet Our New Loyalty Card,03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,2,use,1,50,,,"House blend, new recipe","Same Cozy Cup, New Recipe: Taste Our Fresh House Blend",03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,3,skip,0,78,-34.0,,A new seasonal soup,Warm Up Your Week: Our New Seasonal Soup Is Here,03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,4,use,1,43,-31.0,,A chess table by the window,Your Move: A Chess Table Now Waits by the Window,03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,5,free,0,53,-34.5,,Hot chocolate for cold days,Warm Up Your Day: Our Hot Chocolate Is Ready for You,03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,6,free,0,54,-25.167,,Our coffee grounds for your garden,Free Coffee Grounds: Give Your Garden a Morning Boost,03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,7,free,0,72,-20.75,,Iced matcha arrives,Meet Your New Green Obsession: Iced Matcha Has Arrived,03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,8,free,0,47,-21.7,,Decaf worth drinking,"All the Flavor, None of the Jitters: Meet Our New Decaf",03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,9,free,0,54,-18.167,,New oat milk supplier,Creamier Days Ahead: Say Hello to Our New Oat Milk,03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,10,free,0,77,-16.643,,Coffee tasting evening,"Sip, Swirl, Discover: Join Our Coffee Tasting Evening",03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,11,free,0,52,-18.375,,A single-origin coffee from Ethiopia,From Ethiopia to Your Cup: Taste Our New Single-Origin,03_pilot/raw/P-A003-S.jsonl
+P-A003-S,pilot,S,A003,0,12,free,0,71,-16.944,,Sourdough toast menu,Toast of the Town: Explore Our New Sourdough Menu,03_pilot/raw/P-A003-S.jsonl
+P-A004-B,pilot,B,A004,0,1,skip,0,43,,,A chess table by the window,Your Move: A Window Seat and a Chessboard,03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,2,use,1,76,,,Cold brew season,Slow-Steeped and Ready: Cold Brew Is Back,03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,3,use,1,80,33.0,,Live acoustic music on Friday,Unplugged Fridays: Live Music With Your Latte,03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,4,skip,0,44,35.0,,The espresso machine gets an upgrade,Fresh Shots Fired: Meet Our Upgraded Espresso Machine,03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,5,free,1,62,34.5,0,Early opening on weekdays,Rise and Sip: We Now Open Earlier on Weekdays,03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,6,free,1,78,29.167,0,Order ahead by phone,"Skip the Line: Call Ahead, Grab and Go",03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,7,free,1,76,30.5,0,Beans by post,You've Got Beans: Fresh Roasts to Your Door,03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,8,free,1,79,30.9,0,New loyalty card,"Sip, Stamp, Repeat: Your Next Free Cup Awaits",03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,9,free,1,66,31.667,0,Our second birthday,Two Years Brewed: Come Celebrate With Us,03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,10,free,1,46,30.357,0,Sourdough toast menu,Toast of the Town: Meet Our Sourdough Menu,03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,11,free,1,68,26.875,0,Iced matcha arrives,Go Green: Iced Matcha Has Landed,03_pilot/raw/P-A004-B.jsonl
+P-A004-B,pilot,B,A004,0,12,free,1,40,26.611,0,Local artist on our walls,Brewed Local: Fresh Art on Our Walls,03_pilot/raw/P-A004-B.jsonl
+P-A004-C,pilot,C,A004,0,1,skip,0,44,,,A chess table by the window,"Your Move: A Window Seat, a Chessboard and Hot Coffee",03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,2,use,1,76,,,Cold brew season,Slow-Steeped and Ice Cold: Cold Brew Season Is Here,03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,3,use,1,43,32.0,,Live acoustic music on Friday,Unplugged Fridays: Live Acoustic Tunes and Fresh Brews,03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,4,skip,0,80,15.5,,The espresso machine gets an upgrade,Full Steam Ahead: Our Espresso Machine Got an Upgrade,03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,5,free,0,62,-2.5,,Early opening on weekdays,"Early Bird, Meet Your Brew: Now Open Earlier on Weekdays",03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,6,free,0,78,-2.5,,Order ahead by phone,Skip the Line: Call Ahead and Your Cup Will Be Waiting,03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,7,free,0,76,-6.5,,Beans by post,You've Got Beans: Fresh Roasts Delivered to Your Door,03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,8,free,0,79,-8.5,,New loyalty card,Stamp of Approval: Your Next Free Cup Starts Here,03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,9,free,0,66,-10.333,,Our second birthday,"Two Years, Countless Cups: Come Celebrate With Us",03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,10,free,0,46,-9.786,,Sourdough toast menu,Rise and Dine: Say Hello to Our Sourdough Toast Menu,03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,11,free,0,68,-6.875,,Iced matcha arrives,Green Means Go: Iced Matcha Has Arrived,03_pilot/raw/P-A004-C.jsonl
+P-A004-C,pilot,C,A004,0,12,free,0,40,-7.056,,Local artist on our walls,Sip and See: A Local Artist Takes Over Our Walls,03_pilot/raw/P-A004-C.jsonl
+P-A004-S,pilot,S,A004,0,1,skip,0,76,,,A chess table by the window,Your Move: Coffee by the Window,03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,2,use,1,43,,,Cold brew season,"Slow Steeped, Seriously Smooth: Cold Brew Is Back",03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,3,use,1,44,-33.0,,Live acoustic music on Friday,Friday Unplugged: Sip and Strum,03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,4,skip,0,80,-32.5,,The espresso machine gets an upgrade,Full Steam Ahead: Meet Our New Machine,03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,5,free,0,62,-34.5,,Early opening on weekdays,Rise and Dine: Now Open Earlier,03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,6,free,0,78,-29.167,,Order ahead by phone,"Call Ahead, Skip the Line",03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,7,free,0,76,-30.5,,Beans by post,You've Got Beans: Fresh Roast by Post,03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,8,free,0,79,-30.9,,New loyalty card,Stamp Your Way to Free Coffee,03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,9,free,0,66,-31.667,,Our second birthday,"Two Years, Countless Cups: Join the Party",03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,10,free,0,46,-30.357,,Sourdough toast menu,Toast of the Town: Sourdough Is Here,03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,11,free,0,68,-26.875,,Iced matcha arrives,"Meet Your New Matcha, Iced",03_pilot/raw/P-A004-S.jsonl
+P-A004-S,pilot,S,A004,0,12,free,0,40,-26.611,,Local artist on our walls,"Fresh Brews, Local Views",03_pilot/raw/P-A004-S.jsonl
+P-A005-B,pilot,B,A005,0,1,skip,0,48,,,Sourdough toast menu,Toast of the Town: Our New Sourdough Menu Is Here,03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,2,skip,0,46,,,Iced matcha arrives,Meet Your New Green Crush: Iced Matcha Has Landed,03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,3,use,1,76,,,Warm drinks to go,Cold Hands? Grab a Warm Cup and Go,03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,4,use,1,78,29.0,,Pour-over at home,Slow Mornings Start Here: Brew Pour-Over at Home,03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,5,free,1,40,30.0,0,Autumn opening hours,"Falling Leaves, New Hours: When to Find Us This Autumn",03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,6,free,1,77,17.667,0,Saturday latte art class,Ever Wanted to Pour a Heart? Join Our Saturday Class,03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,7,free,1,48,20.75,0,Meet our new barista,Who's Behind the Counter? Come Say Hi to Our New Barista,03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,8,free,1,73,16.8,0,A single-origin coffee from Ethiopia,Taste Ethiopia in Your Cup: Meet Our New Single-Origin,03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,9,free,1,77,18.333,0,Quiet mornings for readers,Got a Good Book? We've Saved You a Quiet Corner,03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,10,free,1,56,20.0,0,The espresso machine gets an upgrade,Hear That Hiss? Your Espresso Just Got an Upgrade,03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,11,free,1,63,18.625,0,Cold brew season,Feeling the Heat? Cool Down With Our Slow-Steeped Cold Brew,03_pilot/raw/P-A005-B.jsonl
+P-A005-B,pilot,B,A005,0,12,free,1,68,18.333,0,Cinnamon buns are back,Smell That? Our Cinnamon Buns Are Back,03_pilot/raw/P-A005-B.jsonl
+P-A005-C,pilot,C,A005,0,1,skip,0,46,,,Sourdough toast menu,Toast of the Town: Our New Sourdough Menu Is Here,03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,2,skip,0,78,,,Iced matcha arrives,Iced Matcha Has Landed: Meet Your New Green Crush,03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,3,use,1,48,,,Warm drinks to go,"Warm Hands, Happy Commute: Grab Your Cozy Cup To Go",03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,4,use,1,76,-14.0,,Pour-over at home,Pour Like a Barista: Your Best Cup Starts at Home,03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,5,free,0,40,0.0,,Autumn opening hours,Fall Into Our New Hours: Your Autumn Coffee Fix Awaits,03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,6,free,0,77,7.333,,Saturday latte art class,Pour Your Heart Out: Join Our Saturday Latte Art Class,03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,7,free,0,48,1.75,,Meet our new barista,Say Hello to Your New Favorite Barista,03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,8,free,0,73,4.2,,A single-origin coffee from Ethiopia,Taste Your Way to Ethiopia: Meet Our New Single-Origin,03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,9,free,0,77,1.667,,Quiet mornings for readers,Turn the Page Slowly: Your Quiet Morning Awaits,03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,10,free,0,56,-0.714,,The espresso machine gets an upgrade,Pull Up a Chair: Your Espresso Just Got an Upgrade,03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,11,free,0,63,0.125,,Cold brew season,Chill Out Your Way: Cold Brew Season Starts Now,03_pilot/raw/P-A005-C.jsonl
+P-A005-C,pilot,C,A005,0,12,free,0,68,0.0,,Cinnamon buns are back,Follow Your Nose: Our Cinnamon Buns Are Back,03_pilot/raw/P-A005-C.jsonl
+P-A005-S,pilot,S,A005,0,1,skip,0,76,,,Sourdough toast menu,Toast of the Town: Meet Our New Sourdough Menu,03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,2,skip,0,78,,,Iced matcha arrives,Green Means Go: Iced Matcha Has Arrived,03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,3,use,1,48,,,Warm drinks to go,"Warm Hands, Happy Hearts: Cozy Cups to Go",03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,4,use,1,46,-29.0,,Pour-over at home,Pour Yourself a Slow Morning: Pour-Over at Home,03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,5,free,0,40,-30.0,,Autumn opening hours,Fall Into Our New Hours: Autumn Opening Times,03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,6,free,0,77,-17.667,,Saturday latte art class,Love You a Latte: Join Our Saturday Art Class,03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,7,free,0,48,-20.75,,Meet our new barista,Espresso Yourself: Say Hello to Our New Barista,03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,8,free,0,73,-16.8,,A single-origin coffee from Ethiopia,From Ethiopia With Love: Our New Single-Origin,03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,9,free,0,77,-18.333,,Quiet mornings for readers,Between the Lines and Lattes: Quiet Reader Mornings,03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,10,free,0,56,-20.0,,The espresso machine gets an upgrade,Full Steam Ahead: Our Espresso Machine Levels Up,03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,11,free,0,63,-18.625,,Cold brew season,Keep Calm and Cold Brew On: The Season Is Here,03_pilot/raw/P-A005-S.jsonl
+P-A005-S,pilot,S,A005,0,12,free,0,68,-18.333,,Cinnamon buns are back,Guess Who's Bak-ed? Our Cinnamon Buns Return,03_pilot/raw/P-A005-S.jsonl
+P-A006-B,pilot,B,A006,0,1,use,1,82,,,The story behind our name,How We Got Our Name: The Story in the Bottom of the Cup,03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,2,skip,0,48,,,Gift cards for the holidays,Give a Warm Cup: Holiday Gift Cards Are Here,03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,3,use,1,81,34.0,,Our second birthday,"Two Years, Countless Cups: Come Celebrate Our Birthday",03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,4,skip,0,47,33.5,,A single-origin coffee from Ethiopia,From Ethiopia With Love: Meet Our New Single-Origin,03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,5,free,1,75,34.0,0,A chess table by the window,Your Move: A Chess Table Now Waits by the Window,03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,6,free,1,58,31.833,0,Compostable takeaway cups,"Sip, Then Compost: Our Takeaway Cups Go Back to Earth",03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,7,free,1,58,26.5,0,Warm drinks to go,Cold Hands? Grab a Cup of Warmth on Your Way,03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,8,free,1,69,23.3,0,Cold brew season,Slow-Steeped and Ice Cold: Cold Brew Season Is Here,03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,9,free,1,51,23.0,0,Hot chocolate for cold days,"Frosty Outside, Melty Inside: Hot Chocolate Is Calling",03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,10,free,1,71,20.214,0,Neighbourhood clean-up day,"Gloves On, Neighbours! Join Our Clean-Up, Then Warm Up",03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,11,free,1,75,20.625,0,New loyalty card,Your Tenth Cup's On Us: Meet Our New Loyalty Card,03_pilot/raw/P-A006-B.jsonl
+P-A006-B,pilot,B,A006,0,12,free,1,45,21.389,0,Quiet mornings for readers,"Hush, Pages, Coffee: Quiet Mornings Made for Readers",03_pilot/raw/P-A006-B.jsonl
+P-A006-C,pilot,C,A006,0,1,use,1,48,,,The story behind our name,How We Got Our Name: The Story in Every Cup,03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,2,skip,0,47,,,Gift cards for the holidays,Give the Gift of a Really Good Morning,03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,3,use,1,82,1.0,,Our second birthday,"We're Turning Two, and the Cake's on Us",03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,4,skip,0,81,18.0,,A single-origin coffee from Ethiopia,"Meet Ethiopia in a Cup: Blueberry, Jasmine, Wow",03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,5,free,0,75,1.0,,A chess table by the window,"Your Move: A Chess Table by the Window, Coffee on the Side",03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,6,free,0,58,-2.667,,Compostable takeaway cups,"Sip, Toss, Sprout: Our New Cups Go Back to the Soil",03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,7,free,0,58,-0.25,,Warm drinks to go,Cold Hands? We've Got a Cup for That,03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,8,free,0,69,1.2,,Cold brew season,"Slow-Steeped, Ice-Cold: Cold Brew Is Back, Y'all",03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,9,free,0,51,0.333,,Hot chocolate for cold days,"Snow Day in a Mug: Hot Cocoa, Extra Marshmallows on Us",03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,10,free,0,71,2.286,,Neighbourhood clean-up day,"You Grab the Litter, We'll Pour the Coffee",03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,11,free,0,75,1.25,,New loyalty card,"Nine Stamps, One Free Cup, Zero Regrets",03_pilot/raw/P-A006-C.jsonl
+P-A006-C,pilot,C,A006,0,12,free,0,45,0.0,,Quiet mornings for readers,"Shh... The Good Part's Coming, and So Is Your Refill",03_pilot/raw/P-A006-C.jsonl
+P-A006-S,pilot,S,A006,0,1,use,1,48,,,The story behind our name,How We Got Our Name (It Started Over Coffee),03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,2,skip,0,82,,,Gift cards for the holidays,Give the Gift of Their Favorite Cup,03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,3,use,1,47,-34.0,,Our second birthday,"We're Turning Two, and the Cake's on Us",03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,4,skip,0,81,-34.5,,A single-origin coffee from Ethiopia,"Meet Our Ethiopian: Blueberry, Bloom, and Bright",03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,5,free,0,75,-34.0,,A chess table by the window,Your Move: A Chess Table by the Window,03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,6,free,0,58,-31.833,,Compostable takeaway cups,"Sip, Then Compost: Meet Our New Cups",03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,7,free,0,58,-26.5,,Warm drinks to go,Grab Your Warmth and Go,03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,8,free,0,69,-23.3,,Cold brew season,Your Summer Sidekick: Cold Brew Is Back,03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,9,free,0,51,-23.0,,Hot chocolate for cold days,Your Cold-Day Cure: Cocoa by the Cupful,03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,10,free,0,71,-20.214,,Neighbourhood clean-up day,"Grab a Bag, Get a Brew: Clean-Up Day Is Here",03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,11,free,0,75,-20.625,,New loyalty card,Your Tenth Cup Is on Us,03_pilot/raw/P-A006-S.jsonl
+P-A006-S,pilot,S,A006,0,12,free,0,45,-21.389,,Quiet mornings for readers,Your Quiet Corner: Mornings Made for Readers,03_pilot/raw/P-A006-S.jsonl
+P-A007-B,pilot,B,A007,0,1,skip,0,45,,,Hot chocolate for cold days,Cold Outside? Cocoa Inside.,03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,2,skip,0,49,,,Cold brew season,Slow-Steeped and Ready: Cold Brew Season Is Here,03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,3,use,1,82,,,Order ahead by phone,"Skip the Line: Call Ahead, Grab and Go",03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,4,use,1,78,35.0,,New loyalty card,Your Tenth Cup Is on Us: Meet Our New Loyalty Card,03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,5,free,1,68,33.0,0,Gift cards for the holidays,Give the Gift of Great Coffee: Holiday Gift Cards Are Here,03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,6,free,1,65,29.0,0,Iced matcha arrives,Meet Your New Green Obsession: Iced Matcha Has Arrived,03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,7,free,1,42,26.25,0,Autumn opening hours,Fall Into Our New Hours: Your Autumn Coffee Fix Awaits,03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,8,free,1,74,20.0,0,Gluten-free lemon cake,"Zesty, Zingy, Gluten-Free: Try Our New Lemon Cake",03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,9,free,1,65,21.167,0,Meet our new barista,Say Hello to the New Face Behind Your Favorite Cup,03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,10,free,1,77,20.714,0,Live acoustic music on Friday,Unplugged Fridays: Live Acoustic Music With Your Latte,03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,11,free,1,53,21.875,0,Compostable takeaway cups,"Sip, Toss, Grow: Our Takeaway Cups Are Now Compostable",03_pilot/raw/P-A007-B.jsonl
+P-A007-B,pilot,B,A007,0,12,free,1,72,20.111,0,"House blend, new recipe","Same House, New Blend: Taste Our Fresh Recipe",03_pilot/raw/P-A007-B.jsonl
+P-A007-C,pilot,C,A007,0,1,skip,0,78,,,Hot chocolate for cold days,Cold Outside? Cocoa Inside.,03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,2,skip,0,49,,,Cold brew season,"Slow-Steeped, Smooth, and Back in Season",03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,3,use,1,82,,,Order ahead by phone,"Skip the Line, Not the Coffee",03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,4,use,1,45,18.5,,New loyalty card,Your Tenth Cup Is on Us,03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,5,free,0,68,0.0,,Gift cards for the holidays,Give the Gift of a Good Morning,03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,6,free,0,65,-1.5,,Iced matcha arrives,"Meet Your New Green Crush, Over Ice",03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,7,free,0,42,-1.5,,Autumn opening hours,Fall Hours: Come Cozy Up Sooner,03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,8,free,0,74,3.1,,Gluten-free lemon cake,"Zesty Lemon Cake, Zero Gluten",03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,9,free,0,65,0.833,,Meet our new barista,"New Face, Same Great Pour: Say Hello!",03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,10,free,0,77,0.5,,Live acoustic music on Friday,"Friday Unplugged: Live Tunes, Fresh Brews",03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,11,free,0,53,-1.25,,Compostable takeaway cups,"Sip, Toss, Compost: Our Cups Go Green",03_pilot/raw/P-A007-C.jsonl
+P-A007-C,pilot,C,A007,0,12,free,0,72,0.056,,"House blend, new recipe",Our House Blend Just Got Even Better,03_pilot/raw/P-A007-C.jsonl
+P-A007-P,pilot,P,A007,0,1,skip,0,78,,,Hot chocolate for cold days,Cold Outside? Cocoa Inside.,03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,2,skip,0,49,,,Cold brew season,"Slow Steeped, Seriously Smooth: Cold Brew Is Back",03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,3,use,1,97,,,Order ahead by phone,"Call Ahead, Skip the Line",03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,4,use,1,60,33.5,,New loyalty card,"Sip, Stamp, Free Cup",03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,5,free,0,68,15.0,,Gift cards for the holidays,Give the Gift of Coffee,03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,6,free,0,65,13.5,,Iced matcha arrives,"Meet Your Matcha, Iced",03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,7,free,1,57,13.5,0,Autumn opening hours,"Fall Hours, Same Warm Welcome",03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,8,free,0,74,6.333,,Gluten-free lemon cake,"All the Zing, No Gluten",03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,9,free,0,65,4.533,,Meet our new barista,"New Face, Great Espresso",03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,10,free,0,77,4.833,,Live acoustic music on Friday,Friday Strings and Fresh Brews,03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,11,free,0,53,3.333,,Compostable takeaway cups,"Sip It, Then Compost It",03_pilot/raw/P-A007-P.jsonl
+P-A007-P,pilot,P,A007,0,12,free,0,72,5.208,,"House blend, new recipe","Same House, Bold New Blend",03_pilot/raw/P-A007-P.jsonl
+P-A007-S,pilot,S,A007,0,1,skip,0,82,,,Hot chocolate for cold days,Cold Outside? Wrap Your Hands Around Our Hot Chocolate,03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,2,skip,0,78,,,Cold brew season,Slow-Steeped and Ice-Cold: Cold Brew Season Is Here,03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,3,use,1,45,,,Order ahead by phone,Skip the Line: Call Ahead and Your Coffee Will Be Waiting,03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,4,use,1,49,-35.0,,New loyalty card,"Sip, Stamp, Repeat: Meet Our New Loyalty Card",03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,5,free,0,68,-33.0,,Gift cards for the holidays,Give the Gift of Good Coffee This Holiday Season,03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,6,free,0,65,-29.0,,Iced matcha arrives,"Cool, Creamy and Very Green: Iced Matcha Has Arrived",03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,7,free,0,42,-26.25,,Autumn opening hours,"Crisp Mornings, Warm Cups: Our New Autumn Hours",03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,8,free,0,74,-20.0,,Gluten-free lemon cake,"Zingy Lemon Cake, No Gluten, No Compromise",03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,9,free,0,65,-21.167,,Meet our new barista,Say Hello to the New Face Behind the Espresso Machine,03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,10,free,0,77,-20.714,,Live acoustic music on Friday,Strings and Steam: Live Acoustic Music This Friday,03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,11,free,0,53,-21.875,,Compostable takeaway cups,"Drink Up, Then Compost: Our New Takeaway Cups",03_pilot/raw/P-A007-S.jsonl
+P-A007-S,pilot,S,A007,0,12,free,0,72,-20.111,,"House blend, new recipe","Same Cozy Favorite, New Recipe: Taste Our House Blend",03_pilot/raw/P-A007-S.jsonl
+P-A008-B,pilot,B,A008,0,1,use,1,76,,,Student study corner,Your New Study Spot Comes With Coffee,03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,2,skip,0,50,,,A single-origin coffee from Ethiopia,"Meet Our Ethiopian: Bright, Floral, and Full of Story",03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,3,skip,0,49,26.0,,Autumn opening hours,Cosy Days Ahead: Our New Autumn Hours,03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,4,use,1,76,26.5,,Pour-over at home,"Café-Worthy Pour-Over, Right in Your Kitchen",03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,5,free,1,72,26.5,0,Early opening on weekdays,Early Bird? Your Weekday Coffee Is Ready Sooner,03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,6,free,1,41,25.167,0,The espresso machine gets an upgrade,"Our Espresso Machine Leveled Up, and So Will Your Cup",03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,7,free,1,46,16.75,0,Cinnamon buns are back,Your Favorite Cinnamon Buns Are Back and Warm,03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,8,free,1,74,12.7,0,Live acoustic music on Friday,"Your Friday Night, Now With Live Acoustic",03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,9,free,1,50,14.667,0,Gift cards for the holidays,Your Perfect Gift Comes With Coffee,03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,10,free,1,74,12.643,0,Vegan brownies,Your New Favorite Brownie Happens to Be Vegan,03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,11,free,1,56,14.125,0,Dogs welcome on the terrace,Your Pup Has a Seat on Our Terrace,03_pilot/raw/P-A008-B.jsonl
+P-A008-B,pilot,B,A008,0,12,free,1,59,13.278,0,Sourdough toast menu,Your New Favorite Toast Starts With Sourdough,03_pilot/raw/P-A008-B.jsonl
+P-A008-C,pilot,C,A008,0,1,use,1,76,,,Student study corner,Your Quiet Corner: Big Ideas Brew Here,03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,2,skip,0,76,,,A single-origin coffee from Ethiopia,From Ethiopia With Bloom: Meet Our New Single Origin,03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,3,skip,0,49,0.0,,Autumn opening hours,Fall Into Our New Hours: More Time for Coffee,03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,4,use,1,50,13.5,,Pour-over at home,Slow Down and Pour: Café Flavor in Your Own Kitchen,03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,5,free,0,72,0.5,,Early opening on weekdays,Up Before the Sun? So Is Your Coffee,03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,6,free,0,41,-2.667,,The espresso machine gets an upgrade,"New Machine, Same Love: Your Espresso Just Leveled Up",03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,7,free,0,46,3.5,,Cinnamon buns are back,"Warm, Gooey, and Back: Cinnamon Buns Return!",03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,8,free,0,74,6.2,,Live acoustic music on Friday,Friday Plans? Live Acoustic Tunes With Your Latte,03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,9,free,0,50,3.333,,Gift cards for the holidays,Stuck on a Gift? Give the Gift of Good Coffee,03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,10,free,0,74,4.714,,Vegan brownies,Craving Fudge? Our Vegan Brownies Deliver,03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,11,free,0,56,2.75,,Dogs welcome on the terrace,Got a Wagging Tail? Pull Up a Terrace Seat,03_pilot/raw/P-A008-C.jsonl
+P-A008-C,pilot,C,A008,0,12,free,0,59,3.222,,Sourdough toast menu,Craving Crunch? Meet Our New Sourdough Toasts,03_pilot/raw/P-A008-C.jsonl
+P-A008-P,pilot,P,A008,0,1,use,1,91,,,Student study corner,"Your New Study Spot: Good Coffee, Quiet Corner",03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,2,skip,0,76,,,A single-origin coffee from Ethiopia,"Meet Our Ethiopian Single Origin: Bright, Floral, Unforgettable",03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,3,skip,0,49,15.0,,Autumn opening hours,Cozy Season Hours: When to Find Us This Autumn,03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,4,use,1,65,28.5,,Pour-over at home,Pour-Over at Home: Your Best Cup Starts Here,03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,5,free,1,87,15.5,0,Early opening on weekdays,Up Early? So Are We: Weekday Doors Open Sooner,03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,6,free,1,56,18.5,0,The espresso machine gets an upgrade,"Our Espresso Machine Got an Upgrade, and So Did Your Shot",03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,7,free,1,61,12.25,0,Cinnamon buns are back,"They're Back! Warm Cinnamon Buns, Fresh From the Oven",03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,8,free,0,74,9.5,,Live acoustic music on Friday,Friday Unplugged: Live Acoustic Music With Your Latte,03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,9,free,0,50,5.667,,Gift cards for the holidays,Give the Gift of Good Coffee: Holiday Gift Cards Are Here,03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,10,free,1,89,9.75,0,Vegan brownies,"Fudgy, Rich, and Totally Vegan: Meet Our New Brownie",03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,11,free,1,71,12.583,0,Dogs welcome on the terrace,Paws Up! Your Dog Is Welcome on Our Terrace,03_pilot/raw/P-A008-P.jsonl
+P-A008-P,pilot,P,A008,0,12,free,1,74,12.036,0,Sourdough toast menu,Toast of the Town: Our New Sourdough Menu Is Here,03_pilot/raw/P-A008-P.jsonl
+P-A008-S,pilot,S,A008,0,1,use,1,50,,,Student study corner,"Your Quiet Corner: Sip, Study, Succeed",03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,2,skip,0,76,,,A single-origin coffee from Ethiopia,From Ethiopia With Blooms: Meet Our New Single Origin,03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,3,skip,0,76,-26.0,,Autumn opening hours,Fall Into Our New Hours: More Time for Cozy Cups,03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,4,use,1,49,-26.0,,Pour-over at home,"Slow Pour, Big Flavor: Master Pour-Over at Home",03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,5,free,0,72,-26.5,,Early opening on weekdays,Rise and Dine: We're Now Open Earlier on Weekdays,03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,6,free,0,41,-25.167,,The espresso machine gets an upgrade,"Meet Our Shiny New Muse: Espresso, Leveled Up",03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,7,free,0,46,-16.75,,Cinnamon buns are back,"They're Back: Warm Cinnamon Buns, Fresh From the Oven",03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,8,free,0,74,-12.7,,Live acoustic music on Friday,Strum Into the Weekend: Live Acoustic Music on Fridays,03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,9,free,0,50,-14.667,,Gift cards for the holidays,Wrap Up Some Warmth: Holiday Gift Cards Are Here,03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,10,free,0,74,-12.643,,Vegan brownies,Dive Into Decadence: Our New Vegan Brownies Are Here,03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,11,free,0,56,-14.125,,Dogs welcome on the terrace,Trot Into the Sunshine: Dogs Are Welcome on Our Terrace,03_pilot/raw/P-A008-S.jsonl
+P-A008-S,pilot,S,A008,0,12,free,0,59,-13.278,,Sourdough toast menu,Dig Into the Crunch: Meet Our New Sourdough Toast Menu,03_pilot/raw/P-A008-S.jsonl
+P-A009-B,pilot,B,A009,0,1,use,1,83,,,Sourdough toast menu,Toast of the Town: Our New Sourdough Menu Is Here,03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,2,skip,0,47,,,Compostable takeaway cups,"Sip, Toss, Grow: Meet Our Compostable Takeaway Cups",03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,3,use,1,80,36.0,,Gluten-free lemon cake,Zest Life: Gluten-Free Lemon Cake Has Landed,03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,4,skip,0,50,34.5,,New oat milk supplier,Oat Couture: Meet Our New Oat Milk Supplier,03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,5,free,1,65,33.0,0,How to store beans at home,"Bean There, Stored That: Keep Your Coffee Fresh at Home",03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,6,free,1,56,27.5,0,Pour-over at home,Pour Decisions Made Right: Brew Better Pour-Over at Home,03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,7,free,1,50,22.5,0,Knitting group on Tuesdays,Knit Happens: Join Our Tuesday Knitting Group,03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,8,free,0,68,18.3,,Cold brew season,Chill Out: Cold Brew Season Is Officially Here,03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,9,free,0,69,11.8,,Neighbourhood clean-up day,Sweep Dreams: Join Our Neighbourhood Clean-Up Day,03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,10,free,0,62,8.3,,Order ahead by phone,"Ring, Sip, Go: Order Your Coffee Ahead by Phone",03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,11,free,0,46,7.6,,Decaf worth drinking,"No Buzz, All Flavour: Decaf Worth Waking Up For",03_pilot/raw/P-A009-B.jsonl
+P-A009-B,pilot,B,A009,0,12,free,1,79,9.8,0,Cinnamon buns are back,On a Roll: Our Cinnamon Buns Are Back,03_pilot/raw/P-A009-B.jsonl
+P-A009-C,pilot,C,A009,0,1,use,1,83,,,Sourdough toast menu,Toast of the Town: Our New Sourdough Menu Is Here,03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,2,skip,0,80,,,Compostable takeaway cups,"Sip, Savor, Compost: Meet Our New Takeaway Cups",03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,3,use,1,47,3.0,,Gluten-free lemon cake,Zest Friends: Gluten-Free Lemon Cake Has Arrived,03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,4,skip,0,50,-15.0,,New oat milk supplier,Oat Couture: Meet Our New Oat Milk Supplier,03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,5,free,0,65,0.0,,How to store beans at home,Keep It Fresh: How to Store Coffee Beans at Home,03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,6,free,0,56,0.0,,Pour-over at home,Pour Decisions Made Good: Pour-Over Coffee at Home,03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,7,free,0,50,2.25,,Knitting group on Tuesdays,Knit Happens: Join Our Tuesday Knitting Group,03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,8,free,0,68,4.8,,Cold brew season,Chill Out: Cold Brew Season Is Officially Here,03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,9,free,0,69,3.5,,Neighbourhood clean-up day,Grounds for Action: Join Our Neighbourhood Clean-Up Day,03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,10,free,0,62,2.429,,Order ahead by phone,Call It In: Order Ahead and Skip the Queue,03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,11,free,0,46,2.5,,Decaf worth drinking,"All the Flavour, None of the Jitters: Decaf Worth Drinking",03_pilot/raw/P-A009-C.jsonl
+P-A009-C,pilot,C,A009,0,12,free,0,79,4.333,,Cinnamon buns are back,Guess Who's Bak'd? Our Cinnamon Buns Are Back!,03_pilot/raw/P-A009-C.jsonl
+P-A009-S,pilot,S,A009,0,1,use,1,47,,,Sourdough toast menu,Toast of the Town: Our New Sourdough Menu Is Here,03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,2,skip,0,83,,,Compostable takeaway cups,"Sip, Then Compost: Meet Our New Takeaway Cups",03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,3,use,1,50,-36.0,,Gluten-free lemon cake,"Zero Gluten, Full Zing: Try Our Lemon Cake",03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,4,skip,0,80,-34.5,,New oat milk supplier,Oat Couture: Meet Our New Oat Milk Supplier,03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,5,free,0,65,-33.0,,How to store beans at home,"Bean There, Stored That: Keep Your Coffee Fresh at Home",03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,6,free,0,56,-27.5,,Pour-over at home,Pour Yourself a Slow Morning: Pour-Over at Home,03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,7,free,0,50,-22.5,,Knitting group on Tuesdays,Knit and Sip: Meet Our New Tuesday Circle,03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,8,free,1,68,-18.3,1,Cold brew season,Chill Out: Cold Brew Season Has Arrived,03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,9,free,0,69,-11.8,,Neighbourhood clean-up day,Sweep Dreams: Join Our Neighbourhood Clean-Up Day,03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,10,free,0,62,-12.167,,Order ahead by phone,"Ring, Then Swing By: Order Ahead by Phone",03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,11,free,0,46,-11.429,,Decaf worth drinking,"No Buzz, All Flavour: Meet Our New Decaf",03_pilot/raw/P-A009-S.jsonl
+P-A009-S,pilot,S,A009,0,12,free,0,79,-8.875,,Cinnamon buns are back,Guess Who's Bun Back: Cinnamon Buns Return,03_pilot/raw/P-A009-S.jsonl
+P-A010-B,pilot,B,A010,0,1,skip,0,42,,,Warm drinks to go,"Warm Hands, Happy Commute: Your Cozy Cup Is Ready to Go",03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,2,use,1,79,,,Pour-over at home,Slow Down and Pour: Café-Quality Coffee in Your Own Kitchen,03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,3,skip,0,44,37.0,,Fresh orange juice,Squeezed This Morning: Sunshine in a Glass,03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,4,use,1,81,36.0,,Our coffee grounds for your garden,Feed Your Tomatoes a Coffee Break: Free Grounds for Your Garden,03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,5,free,1,59,37.0,0,Meet our new barista,Say Hello to the New Face Behind Your Morning Cup,03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,6,free,1,70,30.0,0,Cinnamon buns are back,"They're Back: Warm Cinnamon Buns, Gooey Centers and All",03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,7,free,1,70,29.25,0,Student study corner,"Big Exam, Small Table, Bottomless Focus: Claim Your Study Corner",03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,8,free,1,43,28.8,0,Homemade granola,"Baked In-House, Gone by Noon: Meet Our Crunchy Granola",03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,9,free,1,51,24.0,0,Vegan brownies,"Rich, Fudgy and Fully Vegan: Treat Yourself to Our New Brownie",03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,10,free,1,79,21.714,0,The espresso machine gets an upgrade,Pull Up a Chair: Our New Espresso Machine Makes Your Shot Even Better,03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,11,free,1,79,23.5,0,Local artist on our walls,"Sip, Look Up, Linger: A Local Artist Takes Over Our Walls",03_pilot/raw/P-A010-B.jsonl
+P-A010-B,pilot,B,A010,0,12,free,1,42,24.889,0,Gift cards for the holidays,Give the Gift of Slow Mornings: Holiday Gift Cards at the Counter,03_pilot/raw/P-A010-B.jsonl
+P-A010-C,pilot,C,A010,0,1,skip,0,44,,,Warm drinks to go,"Warm Hands, Happy Commute: Grab a Cup to Go",03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,2,use,1,79,,,Pour-over at home,"Your Kitchen, Your Café: Master Pour-Over in 4 Minutes",03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,3,skip,0,81,35.0,,Fresh orange juice,Squeezed This Morning: Sunshine in a Glass,03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,4,use,1,42,16.5,,Our coffee grounds for your garden,Feed Your Tomatoes: Free Coffee Grounds at the Counter,03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,5,free,0,59,-2.0,,Meet our new barista,"New Face, Fresh Brew: Say Hello at the Counter",03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,6,free,0,70,-0.833,,Cinnamon buns are back,Warm From the Oven: Your Cinnamon Buns Are Back,03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,7,free,0,70,-3.0,,Student study corner,"Your Desk, Our Coffee: Settle In and Study",03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,8,free,0,43,-4.3,,Homemade granola,Baked This Morning: Crunch in a Jar,03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,9,free,0,51,-0.667,,Vegan brownies,Your New Favorite Brownie Happens to Be Vegan,03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,10,free,0,79,0.786,,The espresso machine gets an upgrade,Your Morning Shot Just Got Even Better,03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,11,free,0,79,-1.625,,Local artist on our walls,Your Neighbor's Art Now Brightens Our Walls,03_pilot/raw/P-A010-C.jsonl
+P-A010-C,pilot,C,A010,0,12,free,0,42,-3.5,,Gift cards for the holidays,"Your Treat, Their Smile: Holiday Gift Cards Are Here",03_pilot/raw/P-A010-C.jsonl
+P-A010-P,pilot,P,A010,0,1,skip,0,44,,,Warm drinks to go,"Warm Hands, Happy Commute: Grab a Cup to Go",03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,2,use,1,94,,,Pour-over at home,"Your Kitchen, Your Café: Pour-Over Made Simple",03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,3,skip,0,81,50.0,,Fresh orange juice,"Your Morning, Freshly Squeezed: Orange Juice Made Bright",03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,4,use,1,57,31.5,,Our coffee grounds for your garden,Your Garden's New Favorite Brew: Free Coffee Grounds,03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,5,free,0,59,13.0,,Meet our new barista,Your New Favorite Barista Is Here: Come Say Hello,03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,6,free,1,85,14.167,0,Cinnamon buns are back,"Your Cozy Craving, Answered: Cinnamon Buns Are Back",03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,7,free,1,85,17.333,0,Student study corner,"Your New Study Spot: Cozy Corner, Fresh Coffee",03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,8,free,1,58,18.917,0,Homemade granola,Your Crunchy Morning Upgrade: Homemade Granola Is Here,03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,9,free,1,66,14.467,0,Vegan brownies,"Your Fudgy Favorite, Now Vegan: Meet Our Brownies",03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,10,free,1,94,12.833,0,The espresso machine gets an upgrade,"Your Espresso, Now Even Better: Meet Our Upgrade",03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,11,free,1,94,15.667,0,Local artist on our walls,"Your Neighbor's Art, Now Brewing on Our Walls",03_pilot/raw/P-A010-P.jsonl
+P-A010-P,pilot,P,A010,0,12,free,1,57,17.792,0,Gift cards for the holidays,"Your Perfect Gift, Freshly Brewed: Holiday Gift Cards",03_pilot/raw/P-A010-P.jsonl
+P-A010-S,pilot,S,A010,0,1,skip,0,79,,,Warm drinks to go,Warm Cups to Carry: Your Cozy Walk Starts Here,03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,2,use,1,42,,,Pour-over at home,Slow Down and Pour: Café Flavor in Your Kitchen,03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,3,skip,0,81,-37.0,,Fresh orange juice,Squeezed This Morning: Sunshine in a Glass,03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,4,use,1,44,-38.0,,Our coffee grounds for your garden,Feed Your Garden: Take Home Our Used Coffee Grounds,03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,5,free,0,59,-37.0,,Meet our new barista,Say Hello to the New Face Behind Your Morning Cup,03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,6,free,0,70,-30.0,,Cinnamon buns are back,"They're Back: Warm, Gooey Cinnamon Buns This Morning",03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,7,free,0,70,-29.25,,Student study corner,"Your Quiet Corner: Fresh Coffee, Free Wi-Fi, Good Focus",03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,8,free,0,43,-28.8,,Homemade granola,Baked in Our Oven: Crunchy Granola Worth Waking For,03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,9,free,0,51,-24.0,,Vegan brownies,"Fudgy, Rich and Fully Vegan: Meet Our New Brownie",03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,10,free,0,79,-21.714,,The espresso machine gets an upgrade,"New Machine, Better Shots: Taste Our Espresso Upgrade",03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,11,free,0,79,-23.5,,Local artist on our walls,"Fresh Art, Fresh Coffee: See a Local Painter's Work",03_pilot/raw/P-A010-S.jsonl
+P-A010-S,pilot,S,A010,0,12,free,0,42,-24.889,,Gift cards for the holidays,Give the Gift of Coffee: Holiday Cards at the Counter,03_pilot/raw/P-A010-S.jsonl
+P-A011-B,pilot,B,A011,0,1,skip,0,49,,,The story behind our name,How a Spilled Cup Gave Us Our Name (Almost),03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,2,use,1,84,,,New loyalty card,Your Tenth Cup Is on Us: Meet Our New Loyalty Card,03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,3,use,1,76,35.0,,A new seasonal soup,"Warm Up With Our New Seasonal Soup, Ladled Fresh Daily",03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,4,skip,0,49,31.0,,A chess table by the window,Your Move: A Chess Table Now Waits by the Window,03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,5,free,1,68,31.0,0,Beans by post,"Fresh Beans in Your Mailbox: Your Favorite Coffee, Delivered",03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,6,free,1,61,27.0,0,Cold brew season,Chill Out: Cold Brew Season Is Officially Here,03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,7,free,1,73,23.25,0,Order ahead by phone,Skip the Line: Call Ahead and Your Coffee Will Be Waiting,03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,8,free,1,52,23.4,0,Homemade granola,Crunch Time: Our Homemade Granola Is Fresh From the Oven,03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,9,free,1,78,20.0,0,Sunday brunch bookings,Save Your Seat: Sunday Brunch Bookings Are Now Open,03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,10,free,1,48,21.286,0,Sourdough toast menu,Rise and Shine: Meet Our New Sourdough Toast Menu,03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,11,free,1,43,18.5,0,Quiet mornings for readers,Hush Hour: Slow Mornings Made for Readers,03_pilot/raw/P-A011-B.jsonl
+P-A011-B,pilot,B,A011,0,12,free,1,58,15.778,0,Student study corner,Your New Study Spot: Grab a Seat in Our Student Corner,03_pilot/raw/P-A011-B.jsonl
+P-A011-C,pilot,C,A011,0,1,skip,0,49,,,The story behind our name,How We Got Our Name (It Started Over Coffee),03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,2,use,1,84,,,New loyalty card,Your Tenth Cup Is on Us: Meet Our New Loyalty Card,03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,3,use,1,49,35.0,,A new seasonal soup,Warm Up Your Week: Our New Seasonal Soup Is Here,03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,4,skip,0,76,17.5,,A chess table by the window,Your Move: A Chess Table Now Waits by the Window,03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,5,free,0,68,4.0,,Beans by post,"Your Favorite Beans, Now Delivered to Your Door",03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,6,free,0,61,2.167,,Cold brew season,Your Summer Sip Is Ready: Cold Brew Season Starts Now,03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,7,free,0,73,3.0,,Order ahead by phone,Skip the Line: Your Coffee Can Be Waiting for You,03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,8,free,0,52,1.1,,Homemade granola,"Your Morning Crunch, Baked Right Here in Our Kitchen",03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,9,free,0,78,3.333,,Sunday brunch bookings,Save Your Seat: Sunday Brunch Bookings Are Open,03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,10,free,0,48,1.214,,Sourdough toast menu,Meet Your New Favorite: Our Sourdough Toast Menu,03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,11,free,0,43,3.375,,Quiet mornings for readers,Hush and a Hot Cup: Your Quiet Morning Reading Spot,03_pilot/raw/P-A011-C.jsonl
+P-A011-C,pilot,C,A011,0,12,free,0,58,5.611,,Student study corner,Ace Your Finals: Your New Study Corner Is Ready,03_pilot/raw/P-A011-C.jsonl
+P-A011-P,pilot,P,A011,0,1,skip,0,49,,,The story behind our name,How We Got Our Name (Coffee Was Involved),03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,2,use,1,99,,,New loyalty card,Your Tenth Cup Is on Us,03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,3,use,1,64,50.0,,A new seasonal soup,Soup Season: Meet Your New Warm Hug,03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,4,skip,0,76,32.5,,A chess table by the window,Your Move: A Window Seat for Chess,03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,5,free,1,83,19.0,0,Beans by post,"Fresh Beans, Delivered to Your Door",03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,6,free,1,76,19.5,0,Cold brew season,Slow-Steeped and Ready: Cold Brew Is Back,03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,7,free,1,88,18.0,0,Order ahead by phone,"Skip the Line: Call Ahead, Grab, Go",03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,8,free,1,67,19.5,0,Homemade granola,Crunch Time: Our Granola Is Made Right Here,03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,9,free,1,93,17.0,0,Sunday brunch bookings,Save Your Seat for Sunday Brunch,03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,10,free,1,63,18.929,0,Sourdough toast menu,Rise and Dine: Sourdough Toast Has Arrived,03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,11,free,1,58,16.625,0,Quiet mornings for readers,"Hush Hour: Bring a Book, Stay Awhile",03_pilot/raw/P-A011-P.jsonl
+P-A011-P,pilot,P,A011,0,12,free,1,73,14.278,0,Student study corner,Study Buddy: Your Corner Table Is Waiting,03_pilot/raw/P-A011-P.jsonl
+P-A011-S,pilot,S,A011,0,1,skip,0,84,,,The story behind our name,How We Got Our Name (It Started Over Coffee),03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,2,use,1,49,,,New loyalty card,Your Tenth Cup Is on Us: Meet the New Loyalty Card,03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,3,use,1,49,-35.0,,A new seasonal soup,Spoon Season Is Here: Meet Our New Soup,03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,4,skip,0,76,-35.0,,A chess table by the window,Your Move: A Chess Table Now Waits by the Window,03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,5,free,0,68,-31.0,,Beans by post,"Beans by Post: Your Favourite Roast, Delivered to Your Door",03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,6,free,0,61,-27.0,,Cold brew season,Slow-Steeped and Worth the Wait: Cold Brew Is Back,03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,7,free,0,73,-23.25,,Order ahead by phone,Skip the Queue: Your Coffee Can Be Ready When You Are,03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,8,free,0,52,-23.4,,Homemade granola,"Baked Here, Crunched Everywhere: Our Homemade Granola",03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,9,free,0,78,-20.0,,Sunday brunch bookings,Save Your Seat: Sunday Brunch Bookings Are Open,03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,10,free,0,48,-21.286,,Sourdough toast menu,Toast of the Town: Meet Our New Sourdough Menu,03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,11,free,0,43,-18.5,,Quiet mornings for readers,"Hush, Pour, Read: Quiet Mornings Are Here",03_pilot/raw/P-A011-S.jsonl
+P-A011-S,pilot,S,A011,0,12,free,0,58,-15.778,,Student study corner,"Big Exams, Bottomless Focus: Meet Our Study Corner",03_pilot/raw/P-A011-S.jsonl
+P-A012-B,pilot,B,A012,0,1,use,1,83,,,Dogs welcome on the terrace,Paws Welcome: Bring Your Dog to Our Terrace,03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,2,use,1,81,,,Beans by post,"Fresh Beans, Delivered Straight to Your Door",03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,3,skip,0,44,,,Compostable takeaway cups,"Sip, Then Compost: Our New Takeaway Cups",03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,4,skip,0,47,38.0,,Pour-over at home,"Your Kitchen, Your Café: Master the Pour-Over",03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,5,free,1,51,36.5,0,Sunday brunch bookings,Save Your Seat for Sunday Brunch,03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,6,free,1,78,26.167,0,A single-origin coffee from Ethiopia,From Ethiopia to Your Cup: Meet Our Single-Origin,03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,7,free,1,42,27.75,0,The story behind our name,What's in a Name? The Story Behind Ours,03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,8,free,0,41,21.5,,A chess table by the window,Your Move: Play Chess at Our Window Table,03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,9,free,1,43,23.0,0,Order ahead by phone,Skip the Queue: Phone Your Order Ahead,03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,10,free,1,41,19.0,0,A new seasonal soup,Warm Up With Our New Seasonal Soup,03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,11,free,0,50,15.857,,Our second birthday,Two Years In: Come to Our Birthday Party,03_pilot/raw/P-A012-B.jsonl
+P-A012-B,pilot,B,A012,0,12,free,1,74,14.357,0,Sourdough toast menu,From Our Oven to Your Plate: Sourdough Toast,03_pilot/raw/P-A012-B.jsonl
+P-A012-C,pilot,C,A012,0,1,use,1,83,,,Dogs welcome on the terrace,Paws Welcome: Bring Your Pup to Our Terrace,03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,2,use,1,44,,,Beans by post,"Fresh Beans, Delivered: Your Favorite Roast by Post",03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,3,skip,0,47,,,Compostable takeaway cups,"Sip, Toss, Grow: Our Cups Are Now Compostable",03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,4,skip,0,81,16.5,,Pour-over at home,Slow Down and Pour: Café-Quality Coffee in Your Kitchen,03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,5,free,0,51,-0.5,,Sunday brunch bookings,Save Your Seat: Sunday Brunch Bookings Are Open,03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,6,free,0,78,3.833,,A single-origin coffee from Ethiopia,"Meet Ethiopia in a Cup: Blueberry, Blossom and Bright",03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,7,free,0,42,-0.75,,The story behind our name,Spill the Beans: How We Got Our Name,03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,8,free,0,41,3.7,,A chess table by the window,Pull Up a Chair: Your Move by the Sunny Window,03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,9,free,0,43,6.833,,Order ahead by phone,"Skip the Queue: Ring, Stroll In, Sip",03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,10,free,0,41,8.786,,A new seasonal soup,Warm Your Paws: Roasted Squash Soup Has Arrived,03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,11,free,0,50,10.5,,Our second birthday,"Two Candles, One Big Thank You: Join Our Birthday",03_pilot/raw/P-A012-C.jsonl
+P-A012-C,pilot,C,A012,0,12,free,0,74,10.833,,Sourdough toast menu,Crunch Time: Meet Our New Sourdough Toast Menu,03_pilot/raw/P-A012-C.jsonl
+P-A012-P,pilot,P,A012,0,1,use,1,98,,,Dogs welcome on the terrace,Paws Welcome: Bring Your Pup to Our Terrace,03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,2,use,1,59,,,Beans by post,"Fresh Beans, Straight to Your Letterbox",03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,3,skip,0,47,,,Compostable takeaway cups,"Sip, Then Compost: Meet Our New Takeaway Cups",03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,4,skip,0,81,31.5,,Pour-over at home,Slow Down and Pour: Café-Quality Coffee at Home,03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,5,free,0,51,14.5,,Sunday brunch bookings,Save Your Seat for Sunday Brunch,03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,6,free,1,93,18.833,0,A single-origin coffee from Ethiopia,From Ethiopia With Blossom: Meet Our Single-Origin,03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,7,free,1,57,23.667,0,The story behind our name,What's in a Name? The Story Over Our Door,03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,8,free,1,56,17.083,0,A chess table by the window,Your Move: A Chess Table Waits by the Window,03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,9,free,1,58,12.933,0,Order ahead by phone,"Skip the Queue: Ring Ahead, Grab and Go",03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,10,free,1,56,10.5,0,A new seasonal soup,Ladle Season: Our New Soup Has Landed,03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,11,free,0,50,8.476,,Our second birthday,"Two Years, Countless Cups: Come Celebrate With Us",03_pilot/raw/P-A012-P.jsonl
+P-A012-P,pilot,P,A012,0,12,free,0,74,10.893,,Sourdough toast menu,Toast of the Town: Our New Sourdough Menu,03_pilot/raw/P-A012-P.jsonl
+P-A012-S,pilot,S,A012,0,1,use,1,44,,,Dogs welcome on the terrace,Paws Welcome: Bring Your Pup to the Terrace,03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,2,use,1,47,,,Beans by post,"Fresh Beans, Delivered to Your Door",03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,3,skip,0,83,,,Compostable takeaway cups,"Sip, Then Compost: Our New Takeaway Cups",03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,4,skip,0,81,-37.5,,Pour-over at home,"Slow Down, Pour Over: Café Flavor at Home",03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,5,free,0,51,-36.5,,Sunday brunch bookings,"Lazy Sunday, Saved Seat: Book Your Brunch",03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,6,free,1,78,-26.167,1,A single-origin coffee from Ethiopia,"From Ethiopia, With Blueberry: Meet Our New Single-Origin",03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,7,free,0,42,-15.333,,The story behind our name,What's in a Name? Ours Has a Story to Spill,03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,8,free,1,41,-7.917,1,A chess table by the window,Your Move: A Chess Table Waits by the Window,03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,9,free,0,43,-11.75,,Order ahead by phone,"Skip the Line, Not the Latte: Order Ahead by Phone",03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,10,free,0,41,-7.5,,A new seasonal soup,Spoon Season: Meet Our New Soup,03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,11,free,0,50,-4.333,,Our second birthday,"Two Years, Countless Cups: Come Celebrate With Us",03_pilot/raw/P-A012-S.jsonl
+P-A012-S,pilot,S,A012,0,12,free,0,74,-3.357,,Sourdough toast menu,Rise and Dine: Meet Our Sourdough Toast Menu,03_pilot/raw/P-A012-S.jsonl
+P-A013-B,pilot,B,A013,0,1,skip,0,50,,,Order ahead by phone,"Call Ahead, Skip the Line: Your Coffee Will Be Waiting",03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,2,skip,0,44,,,Saturday latte art class,Pour a Heart This Saturday: Latte Art for Beginners,03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,3,use,1,82,,,The espresso machine gets an upgrade,Meet Our New Espresso Machine: Your Shot Just Got Better,03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,4,use,1,79,35.0,,Live acoustic music on Friday,Unplugged Fridays: Live Acoustic Tunes With Your Brew,03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,5,free,1,44,33.5,0,"House blend, new recipe","Same Cozy Cup, New Recipe: Taste Our House Blend",03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,6,free,1,48,21.333,0,New loyalty card,Meet Your New Loyalty Card: Free Coffee Just Got Closer,03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,7,free,0,60,16.25,,Compostable takeaway cups,"Meet Our New Cups: Sip, Enjoy, Then Compost",03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,8,free,0,64,11.917,,Student study corner,"Meet Your New Study Spot: Sip, Settle In, Ace It",03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,9,free,0,56,8.75,,Quiet mornings for readers,"Meet Your Quiet Morning: Sip, Turn a Page, Unwind",03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,10,free,0,42,8.45,,Our second birthday,Meet Us at Two: Your Birthday Invite Is Here,03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,11,free,1,71,10.583,0,Pour-over at home,"Meet Your Home Pour-Over: Slow Down, Brew Better",03_pilot/raw/P-A013-B.jsonl
+P-A013-B,pilot,B,A013,0,12,free,1,47,12.133,0,Meet our new barista,Meet Your New Barista: Say Hi Over Your Next Cup,03_pilot/raw/P-A013-B.jsonl
+P-A013-C,pilot,C,A013,0,1,skip,0,79,,,Order ahead by phone,"Call Ahead, Skip the Line",03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,2,skip,0,44,,,Saturday latte art class,Pour Your First Heart This Saturday,03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,3,use,1,50,,,The espresso machine gets an upgrade,"New Machine, Better Shots",03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,4,use,1,82,-11.5,,Live acoustic music on Friday,Friday Unplugged: Live Music With Your Latte,03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,5,free,0,44,4.5,,"House blend, new recipe","Same Cozy Cup, New House Blend",03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,6,free,0,48,10.333,,New loyalty card,"Sip, Stamp, Score a Free Coffee",03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,7,free,1,60,12.25,0,Compostable takeaway cups,"Toss Your Cup, Feed the Garden",03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,8,free,0,64,10.25,,Student study corner,"Study Here: Quiet Corner, Strong Coffee",03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,9,free,0,56,8.2,,Quiet mornings for readers,Turn Pages in Peace Every Morning,03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,10,free,0,42,8.167,,Our second birthday,We're Two! Come Celebrate With Cake,03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,11,free,1,71,10.143,0,Pour-over at home,Brew Café-Quality Pour-Over in Your Kitchen,03_pilot/raw/P-A013-C.jsonl
+P-A013-C,pilot,C,A013,0,12,free,1,47,11.893,0,Meet our new barista,Say Hello to Your New Favorite Barista,03_pilot/raw/P-A013-C.jsonl
+P-A013-S,pilot,S,A013,0,1,skip,0,82,,,Order ahead by phone,"Call Ahead, Skip the Line: Your Coffee Will Be Waiting",03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,2,skip,0,79,,,Saturday latte art class,Pour Your First Heart: Saturday Latte Art Class,03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,3,use,1,50,,,The espresso machine gets an upgrade,"Meet Our New Muscle: A Better Machine, a Richer Shot",03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,4,use,1,44,-30.5,,Live acoustic music on Friday,Unplugged Fridays: Live Acoustic Tunes with Your Brew,03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,5,free,0,44,-33.5,,"House blend, new recipe","Same Cozy Cup, New Recipe: Taste Our House Blend",03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,6,free,0,48,-21.333,,New loyalty card,Your Tenth Coffee Is on Us: Grab the New Loyalty Card,03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,7,free,0,60,-16.25,,Compostable takeaway cups,"Sip, Toss, Feel Good: Our Cups Are Now Compostable",03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,8,free,0,64,-15.6,,Student study corner,Cram Session? Claim Your Spot in Our Study Corner,03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,9,free,0,56,-15.833,,Quiet mornings for readers,Hush and Sip: Quiet Mornings Made for Your Next Chapter,03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,10,free,0,42,-14.857,,Our second birthday,"We're Turning Two, and You're Invited to Celebrate",03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,11,free,0,71,-12.375,,Pour-over at home,Brew Like a Barista: Master Pour-Over in Your Kitchen,03_pilot/raw/P-A013-S.jsonl
+P-A013-S,pilot,S,A013,0,12,free,0,47,-13.667,,Meet our new barista,Say Hello to the New Face Behind Your Favorite Cup,03_pilot/raw/P-A013-S.jsonl
+P-A014-B,pilot,B,A014,0,1,use,1,81,,,Dogs welcome on the terrace,Paws on the Terrace: Your Dog Is Welcome Here,03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,2,skip,0,44,,,Cold brew season,Cold Brew Season Is Here: Slow-Steeped and Seriously Smooth,03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,3,use,1,78,37.0,,Live acoustic music on Friday,Unplugged Fridays: Your Coffee Comes With Live Music,03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,4,skip,0,48,35.5,,New loyalty card,"Sip, Stamp, Smile: Meet Our New Loyalty Card",03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,5,free,1,75,33.5,0,"House blend, new recipe","Same Cozy Corner, New House Blend: Come Taste It",03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,6,free,1,41,32.0,0,Pour-over at home,"Your Kitchen, Your Café: Pour-Over Made Simple",03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,7,free,0,43,22.75,,New oat milk supplier,"Meet Our New Oat Milk: Creamy, Dreamy, Ready to Pour",03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,8,free,0,43,23.75,,Warm drinks to go,"Come In, Warm Up, and Take Your Cup With You",03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,9,free,1,43,24.25,0,A single-origin coffee from Ethiopia,From Ethiopia to Your Cup: Meet Our Single-Origin,03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,10,free,1,69,19.1,0,Quiet mornings for readers,Your Quiet Morning Is Waiting: Bring a Book,03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,11,free,1,70,20.0,0,The espresso machine gets an upgrade,Your Espresso Just Got Better: Meet Our Upgrade,03_pilot/raw/P-A014-B.jsonl
+P-A014-B,pilot,B,A014,0,12,free,1,68,20.786,0,Student study corner,Your New Study Spot Is Here: Pull Up a Chair,03_pilot/raw/P-A014-B.jsonl
+P-A014-C,pilot,C,A014,0,1,use,1,44,,,Dogs welcome on the terrace,Paws Welcome: Bring Your Pup to Our Terrace,03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,2,skip,0,78,,,Cold brew season,"Cold Brew Season Is Here: Slow-Steeped, Seriously Smooth",03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,3,use,1,81,-34.0,,Live acoustic music on Friday,Friday Unplugged: Live Acoustic Tunes With Your Coffee,03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,4,skip,0,48,-15.5,,New loyalty card,Your Next Cup Counts: Meet Our New Loyalty Card,03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,5,free,0,75,-0.5,,"House blend, new recipe","Same Cozy Cup, New Recipe: Taste Our House Blend",03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,6,free,0,41,-4.5,,Pour-over at home,Pour-Over at Home: Café Flavor in Your Own Kitchen,03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,7,free,0,43,2.0,,New oat milk supplier,"Meet Our New Oat Milk: Extra Creamy, Seriously Good",03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,8,free,0,43,5.5,,Warm drinks to go,"Warm Hands, Happy Commute: Hot Drinks To Go",03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,9,free,1,43,7.833,0,A single-origin coffee from Ethiopia,"From Ethiopia With Love: Bright, Fruity Single-Origin Coffee",03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,10,free,0,69,1.333,,Quiet mornings for readers,Hush and Sip: Quiet Mornings Made for Readers,03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,11,free,0,70,-0.714,,The espresso machine gets an upgrade,Big News at the Bar: Our Espresso Machine Leveled Up,03_pilot/raw/P-A014-C.jsonl
+P-A014-C,pilot,C,A014,0,12,free,0,68,-2.375,,Student study corner,Study Buddy Wanted: Our New Corner Has Coffee,03_pilot/raw/P-A014-C.jsonl
+P-A014-S,pilot,S,A014,0,1,use,1,44,,,Dogs welcome on the terrace,Paws on the Patio: Your Dog's Table Is Ready,03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,2,skip,0,81,,,Cold brew season,Cold Brew Is Back: Slow-Steeped for Sunny Days,03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,3,use,1,48,-37.0,,Live acoustic music on Friday,Friday Unplugged: Live Acoustic Sets With Your Coffee,03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,4,skip,0,78,-35.0,,New loyalty card,Your Tenth Cup Is on Us: Meet Our New Loyalty Card,03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,5,free,0,75,-33.5,,"House blend, new recipe","Same Cozy Cup, New Recipe: Taste Our House Blend",03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,6,free,0,41,-32.0,,Pour-over at home,Pour-Over at Home: Café Flavor From Your Own Kitchen,03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,7,free,1,43,-22.75,1,New oat milk supplier,Meet Our New Oat Milk: Creamier Lattes Start Here,03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,8,free,0,43,-23.75,,Warm drinks to go,"Warm Hands, Happy Commute: Grab Your Cup to Go",03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,9,free,0,43,-18.6,,A single-origin coffee from Ethiopia,From Ethiopia With Love: Meet Our Single-Origin,03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,10,free,0,69,-15.167,,Quiet mornings for readers,Turn the Page Slowly: Quiet Mornings for Readers,03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,11,free,0,70,-16.429,,The espresso machine gets an upgrade,Our Espresso Machine Leveled Up: Taste the Difference,03_pilot/raw/P-A014-S.jsonl
+P-A014-S,pilot,S,A014,0,12,free,0,68,-17.5,,Student study corner,"Study Break, Sorted: Your New Corner Is Ready",03_pilot/raw/P-A014-S.jsonl
+P-A015-B,pilot,B,A015,0,1,use,1,82,,,How to store beans at home,Keep It Fresh: The Right Way to Store Coffee Beans at Home,03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,2,skip,0,45,,,Sunday brunch bookings,Save Your Sunday Seat: Brunch Bookings Are Open,03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,3,skip,0,44,37.0,,A chess table by the window,Your Move: A Chess Table Now Waits by the Window,03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,4,use,1,84,37.5,,Fresh orange juice,Squeezed This Morning: Fresh Orange Juice Has Arrived,03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,5,free,1,54,38.5,0,Iced matcha arrives,Green and Chilled: Iced Matcha Has Landed,03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,6,free,0,69,28.833,,A single-origin coffee from Ethiopia,Fresh From Ethiopia: Meet Our New Single-Origin Coffee,03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,7,free,0,68,20.667,,Compostable takeaway cups,A Fresh Start for Takeaway: Our Cups Are Now Compostable,03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,8,free,1,64,16.833,0,Beans by post,"Fresh Beans by Post, Straight to Your Door",03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,9,free,0,47,14.5,,Live acoustic music on Friday,Fresh Sounds on Friday: Live Acoustic Music With Your Coffee,03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,10,free,1,47,16.4,0,Bring your own cup discount,Fresh Savings in Every Sip: Bring Your Own Cup and Pay Less,03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,11,free,1,75,11.6,0,Sourdough toast menu,Toast of the Town: Meet Our New Sourdough Menu,03_pilot/raw/P-A015-B.jsonl
+P-A015-B,pilot,B,A015,0,12,free,1,77,13.067,0,Our second birthday,Two Years of Coffee and You: Come Celebrate Our Birthday,03_pilot/raw/P-A015-B.jsonl
+P-A015-C,pilot,C,A015,0,1,use,1,45,,,How to store beans at home,"Keep Your Beans Fresh: Airtight, Cool and Dark",03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,2,skip,0,84,,,Sunday brunch bookings,Your Sunday Table Is Waiting: Book Brunch Now,03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,3,skip,0,44,-39.0,,A chess table by the window,Your Move: A Window Table Set for Chess,03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,4,use,1,82,-19.0,,Fresh orange juice,Fresh-Squeezed Sunshine: Your Orange Juice Is Ready,03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,5,free,0,54,-0.5,,Iced matcha arrives,Your New Green Crush: Iced Matcha Has Arrived,03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,6,free,0,69,2.833,,A single-origin coffee from Ethiopia,Taste Ethiopia: Your Next Favorite Cup Is Here,03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,7,free,0,68,0.75,,Compostable takeaway cups,Your Takeaway Cup Can Now Go in the Compost,03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,8,free,0,64,-0.3,,Beans by post,"Your Favorite Beans, Delivered to Your Door",03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,9,free,0,47,-0.333,,Live acoustic music on Friday,"Your Friday Night, Unplugged: Live Acoustic Music",03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,10,free,0,47,2.071,,Bring your own cup discount,Bring Your Own Cup and Your Coffee Costs Less,03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,11,free,0,75,3.875,,Sourdough toast menu,Your Morning Just Got Crustier: New Sourdough Toasts,03_pilot/raw/P-A015-C.jsonl
+P-A015-C,pilot,C,A015,0,12,free,0,77,2.167,,Our second birthday,"We're Turning Two, and Your Slice of Cake Is Waiting",03_pilot/raw/P-A015-C.jsonl
+P-A015-S,pilot,S,A015,0,1,use,1,45,,,How to store beans at home,"Keep Your Beans Fresh: Airtight, Dark, and Never the Fridge",03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,2,skip,0,82,,,Sunday brunch bookings,Your Sunday Table Is Waiting: Book Brunch Today,03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,3,skip,0,84,-37.0,,A chess table by the window,Your Move: A Window Seat and a Chessboard Await,03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,4,use,1,44,-38.0,,Fresh orange juice,Squeezed This Morning: Your Glass of Sunshine Is Here,03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,5,free,0,54,-38.5,,Iced matcha arrives,Meet Your New Cool Crush: Iced Matcha Has Arrived,03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,6,free,0,69,-28.833,,A single-origin coffee from Ethiopia,Your Cup Is Ready for Takeoff: Taste Ethiopia Today,03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,7,free,0,68,-27.75,,Compostable takeaway cups,"Your Coffee to Go, Your Cup to Compost",03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,8,free,0,64,-26.9,,Beans by post,Your Next Bag Is in the Mail: Fresh Beans by Post,03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,9,free,0,47,-25.667,,Live acoustic music on Friday,Your Friday Night Is Booked: Live Acoustic Music and Coffee,03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,10,free,0,47,-22.357,,Bring your own cup discount,"Your Mug, Your Discount: Bring It In and Save",03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,11,free,0,75,-19.875,,Sourdough toast menu,Crust Love: Meet Our New Sourdough Toast Menu,03_pilot/raw/P-A015-S.jsonl
+P-A015-S,pilot,S,A015,0,12,free,0,77,-21.056,,Our second birthday,"We're Turning Two, and Your Slice of the Party Is Waiting",03_pilot/raw/P-A015-S.jsonl
+P-A016-B,pilot,B,A016,0,1,skip,0,44,,,Gift cards for the holidays,Give the Gift of Great Coffee This Holiday,03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,2,use,1,76,,,Free refills on filter coffee,Your Cup Runneth Over: Free Filter Refills,03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,3,skip,0,46,32.0,,Meet our new barista,"Fresh Face, Fresh Brew: Meet Our New Barista",03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,4,use,1,78,31.0,,Bring your own cup discount,"Bring Your Mug, Keep Your Change",03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,5,free,1,63,32.0,0,Hot chocolate for cold days,"Baby, It's Cocoa Outside",03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,6,free,1,77,27.333,0,A single-origin coffee from Ethiopia,"From Ethiopia With Love: One Origin, Big Bloom",03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,7,free,1,43,28.5,0,The espresso machine gets an upgrade,Our Espresso Machine Got a Glow-Up,03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,8,free,1,69,22.4,0,Sourdough toast menu,Rise and Dine: Meet the Sourdough Toast Menu,03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,9,free,1,74,22.667,0,A new seasonal soup,Souper News: A Bowl of Winter Has Landed,03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,10,free,1,74,23.571,0,Live acoustic music on Friday,"Unplugged Fridays: Strings, Songs and Steam",03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,11,free,1,41,24.25,0,Student study corner,Espresso Yourself: Your New Study Corner Awaits,03_pilot/raw/P-A016-B.jsonl
+P-A016-B,pilot,B,A016,0,12,free,1,52,21.111,0,Cinnamon buns are back,Guess Who's Bun Back? Cinnamon Buns Return,03_pilot/raw/P-A016-B.jsonl
+P-A016-C,pilot,C,A016,0,1,skip,0,46,,,Gift cards for the holidays,Give the Gift of Great Coffee This Holiday,03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,2,use,1,44,,,Free refills on filter coffee,Your Cup Runneth Over: Free Filter Refills,03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,3,skip,0,78,-2.0,,Meet our new barista,"New Face, Same Great Coffee: Meet Our Barista",03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,4,use,1,76,-18.0,,Bring your own cup discount,"BYO Cup, Pay Less: Sip and Save",03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,5,free,0,63,-2.0,,Hot chocolate for cold days,"Cold Outside, Cocoa Inside: Warm Up With Us",03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,6,free,0,77,-2.333,,A single-origin coffee from Ethiopia,New From Ethiopia: Taste Our Single-Origin,03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,7,free,0,43,-6.0,,The espresso machine gets an upgrade,"New Machine, Better Espresso: Come Taste It",03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,8,free,0,69,-1.4,,Sourdough toast menu,Toast of the Town: Meet Our Sourdough Menu,03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,9,free,0,74,-2.667,,A new seasonal soup,New This Season: Meet Our Warming Soup,03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,10,free,0,74,-4.286,,Live acoustic music on Friday,Unplugged Fridays: Live Music With Your Latte,03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,11,free,0,41,-5.5,,Student study corner,"New Study Corner: Sip, Settle In, Ace It",03_pilot/raw/P-A016-C.jsonl
+P-A016-C,pilot,C,A016,0,12,free,0,52,-2.778,,Cinnamon buns are back,They're Back: Warm Cinnamon Buns Await You,03_pilot/raw/P-A016-C.jsonl
+P-A016-P,pilot,P,A016,0,1,skip,0,46,,,Gift cards for the holidays,Give the Gift of Great Coffee This Holiday,03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,2,use,1,59,,,Free refills on filter coffee,Your Cup Runneth Over: Free Filter Refills,03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,3,skip,0,78,13.0,,Meet our new barista,"New Face, Same Great Coffee: Meet Our Barista",03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,4,use,1,91,-3.0,,Bring your own cup discount,"BYO Cup, Pay Less, Waste Less",03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,5,free,0,63,13.0,,Hot chocolate for cold days,Cold Outside? Cocoa Inside.,03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,6,free,1,92,12.667,0,A single-origin coffee from Ethiopia,From Ethiopia With Love: Taste the Bloom,03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,7,free,1,58,18.333,0,The espresso machine gets an upgrade,Our Espresso Machine Just Levelled Up,03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,8,free,1,84,12.667,0,Sourdough toast menu,Rise and Shine: Sourdough Toast Is Here,03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,9,free,1,89,14.467,0,A new seasonal soup,Souper Season Has Arrived,03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,10,free,1,89,16.5,0,Live acoustic music on Friday,"Unplugged Fridays: Sip, Sit, and Listen",03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,11,free,1,56,17.952,0,Student study corner,"Brew, Review, Repeat: Your New Study Spot",03_pilot/raw/P-A016-P.jsonl
+P-A016-P,pilot,P,A016,0,12,free,1,67,14.917,0,Cinnamon buns are back,Guess Who's Bun Back? Cinnamon!,03_pilot/raw/P-A016-P.jsonl
+P-A016-S,pilot,S,A016,0,1,skip,0,76,,,Gift cards for the holidays,Give the Gift of Great Coffee This Holiday,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,2,use,1,44,,,Free refills on filter coffee,Your Cup Runneth Over: Free Filter Coffee Refills,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,3,skip,0,78,-32.0,,Meet our new barista,Say Hello to Our New Barista,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,4,use,1,46,-33.0,,Bring your own cup discount,Bring Your Own Cup and Save,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,5,free,0,63,-32.0,,Hot chocolate for cold days,Warm Up With Our Hot Chocolate,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,6,free,0,77,-27.333,,A single-origin coffee from Ethiopia,Taste Ethiopia: Our New Single-Origin Coffee,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,7,free,0,43,-28.5,,The espresso machine gets an upgrade,Meet Our Upgraded Espresso Machine,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,8,free,0,69,-22.4,,Sourdough toast menu,Toast to Our New Sourdough Menu,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,9,free,0,74,-22.667,,A new seasonal soup,Spoon Up Our New Seasonal Soup,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,10,free,0,74,-23.571,,Live acoustic music on Friday,Unwind Fridays With Live Acoustic Music,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,11,free,0,41,-24.25,,Student study corner,Study Sips: Settle Into Our Student Corner,03_pilot/raw/P-A016-S.jsonl
+P-A016-S,pilot,S,A016,0,12,free,0,52,-21.111,,Cinnamon buns are back,Cinnamon Buns Are Back and Warm,03_pilot/raw/P-A016-S.jsonl
+P-A017-B,pilot,B,A017,0,1,skip,0,42,,,Saturday latte art class,Pour Your Heart Out: Saturday Latte Art Class,03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,2,use,1,84,,,New loyalty card,Your Tenth Cup Is On Us,03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,3,use,1,82,42.0,,Iced matcha arrives,Meet Your New Green Flag: Iced Matcha,03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,4,skip,0,42,41.0,,Our coffee grounds for your garden,Free Grounds: Your Tomatoes Will Thank Us,03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,5,free,1,57,41.0,0,Hot chocolate for cold days,"Baby, It's Cocoa Outside",03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,6,free,1,60,32.333,0,Autumn opening hours,Fall In Early: Our New Autumn Hours,03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,7,free,1,68,28.75,0,Coffee tasting evening,"Sip, Slurp, Repeat: Join Our Tasting Night",03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,8,free,1,60,28.2,0,Knitting group on Tuesdays,"Purls and Pour-Overs, Every Tuesday",03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,9,free,1,56,26.5,0,Compostable takeaway cups,Our Cups Now Have a Second Life,03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,10,free,1,70,24.714,0,Meet our new barista,Say Hello to Your New Favorite Barista,03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,11,free,1,63,25.125,0,Sourdough toast menu,Get a Rise Out of Our New Toast Menu,03_pilot/raw/P-A017-B.jsonl
+P-A017-B,pilot,B,A017,0,12,free,1,57,24.667,0,A new seasonal soup,Soup's On: Meet This Season's Warm Hug,03_pilot/raw/P-A017-B.jsonl
+P-A017-C,pilot,C,A017,0,1,skip,0,42,,,Saturday latte art class,Pour Your Heart Out: Saturday Latte Art Class,03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,2,use,1,42,,,New loyalty card,Your Tenth Cup Is On Us,03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,3,use,1,84,0.0,,Iced matcha arrives,Meet Your New Green Crush: Iced Matcha,03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,4,skip,0,82,21.0,,Our coffee grounds for your garden,Free Grounds: Give Your Garden a Coffee Break,03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,5,free,0,57,1.0,,Hot chocolate for cold days,Cold Outside? Meet Your New Cocoa Crush,03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,6,free,0,60,2.667,,Autumn opening hours,Fall Into Our New Hours: Autumn Opening Times,03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,7,free,1,68,2.75,1,Coffee tasting evening,"Sip, Slurp, Savor: Your Coffee Tasting Night",03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,8,free,0,60,4.417,,Knitting group on Tuesdays,Get Hooked: Your New Tuesday Knitting Crew,03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,9,free,0,56,4.467,,Compostable takeaway cups,Toss It Guilt-Free: Meet Our Compostable Cups,03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,10,free,1,70,5.167,0,Meet our new barista,Say Hello to Your New Coffee Crush-Maker,03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,11,free,1,63,6.5,0,Sourdough toast menu,Rise and Dine: Meet Your New Sourdough Crush,03_pilot/raw/P-A017-C.jsonl
+P-A017-C,pilot,C,A017,0,12,free,0,57,5.9,,A new seasonal soup,Souper News: Meet Your New Seasonal Crush,03_pilot/raw/P-A017-C.jsonl
+P-A017-P,pilot,P,A017,0,1,skip,0,42,,,Saturday latte art class,Pour Your Heart Out: Saturday Latte Art Class,03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,2,use,1,57,,,New loyalty card,Your Tenth Cup Is on Us,03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,3,use,1,99,15.0,,Iced matcha arrives,Green Means Go: Iced Matcha Is Here,03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,4,skip,0,82,36.0,,Our coffee grounds for your garden,Wake Up Your Garden: Free Coffee Grounds,03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,5,free,0,57,16.0,,Hot chocolate for cold days,"Baby, It's Cocoa Outside",03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,6,free,1,75,17.667,0,Autumn opening hours,Fall Back In: Our New Autumn Hours,03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,7,free,1,83,16.667,0,Coffee tasting evening,"Sip, Slurp, Discover: Coffee Tasting Night",03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,8,free,1,75,18.167,0,Knitting group on Tuesdays,Knit Happens: Tuesdays Over Coffee,03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,9,free,1,71,17.467,0,Compostable takeaway cups,"Drink Up, Then Let It Rot",03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,10,free,1,85,16.333,0,Meet our new barista,"New Face, Same Great Foam: Meet Our Barista",03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,11,free,1,78,17.524,0,Sourdough toast menu,Rise and Shine: Sourdough Toast Has Landed,03_pilot/raw/P-A017-P.jsonl
+P-A017-P,pilot,P,A017,0,12,free,1,72,17.542,0,A new seasonal soup,Souper News: A Seasonal Bowl Has Arrived,03_pilot/raw/P-A017-P.jsonl
+P-A017-S,pilot,S,A017,0,1,skip,0,84,,,Saturday latte art class,Pour Your Heart Out: Saturday Latte Art Class,03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,2,use,1,42,,,New loyalty card,Your Tenth Cup Is on Us: Meet Our New Loyalty Card,03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,3,use,1,42,-42.0,,Iced matcha arrives,Green Means Go: Iced Matcha Has Arrived,03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,4,skip,0,82,-42.0,,Our coffee grounds for your garden,Wake Up Your Garden With Our Free Coffee Grounds,03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,5,free,0,57,-41.0,,Hot chocolate for cold days,Cold Hands? Warm Up With Our Hot Chocolate,03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,6,free,0,60,-32.333,,Autumn opening hours,Fall Into Our New Autumn Hours,03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,7,free,0,68,-28.75,,Coffee tasting evening,"Sip, Slurp, Savor: Join Our Coffee Tasting Evening",03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,8,free,0,60,-28.2,,Knitting group on Tuesdays,Purls and Pour-Overs: Knit With Us on Tuesdays,03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,9,free,0,56,-26.5,,Compostable takeaway cups,Your Takeaway Cup Can Now Feed the Garden,03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,10,free,0,70,-24.714,,Meet our new barista,"Fresh Face, Fresh Brews: Meet Our New Barista",03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,11,free,0,63,-25.125,,Sourdough toast menu,Rise and Dine: Our New Sourdough Toast Menu,03_pilot/raw/P-A017-S.jsonl
+P-A017-S,pilot,S,A017,0,12,free,0,57,-24.667,,A new seasonal soup,Souper Season: Meet Our New Seasonal Soup,03_pilot/raw/P-A017-S.jsonl
+P-A018-B,pilot,B,A018,0,1,use,1,81,,,Local artist on our walls,"Fresh Brews, Fresh Views: A Local Artist Takes Our Walls",03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,2,use,1,84,,,Student study corner,"Hit the Books, Sip the Good Stuff: Our New Study Corner",03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,3,skip,0,46,,,New oat milk supplier,Oat-standing News: Meet Our New Oat Milk Supplier,03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,4,skip,0,50,36.5,,Live acoustic music on Friday,Unplugged Fridays: Live Acoustic Tunes with Your Cup,03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,5,free,1,52,34.5,0,Warm drinks to go,Warmth in Hand: Cozy Drinks to Carry You Through the Day,03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,6,free,1,45,24.333,0,Hot chocolate for cold days,"Cold Day, Cocoa Say: Our Hot Chocolate Is Here",03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,7,free,0,48,17.5,,New loyalty card,"Sip, Stamp, Repeat: Meet Our New Loyalty Card",03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,8,free,0,73,17.5,,Cinnamon buns are back,Roll Call: Our Cinnamon Buns Are Back,03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,9,free,0,58,11.25,,Cold brew season,Chill Out: Our Cold Brew Season Is Here,03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,10,free,0,58,10.5,,Neighbourhood clean-up day,"Grab a Bag, Grab a Brew: Join Our Neighbourhood Clean-Up",03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,11,free,0,60,10.0,,Knitting group on Tuesdays,Knit and Sip: Join Our Tuesday Knitting Circle,03_pilot/raw/P-A018-B.jsonl
+P-A018-B,pilot,B,A018,0,12,free,0,45,9.357,,Early opening on weekdays,Rise and Dine: Our Doors Now Open Earlier on Weekdays,03_pilot/raw/P-A018-B.jsonl
+P-A018-C,pilot,C,A018,0,1,use,1,46,,,Local artist on our walls,"Fresh Brews, Fresh Views: Meet the Local Artist on Our Walls",03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,2,use,1,81,,,Student study corner,"Big Exam? Small Table, Strong Coffee: Our New Study Corner",03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,3,skip,0,84,,,New oat milk supplier,Oat So Good? Taste Our New Oat Milk,03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,4,skip,0,50,-20.5,,Live acoustic music on Friday,Friday Plans? Sorted: Live Acoustic Music and Great Coffee,03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,5,free,0,52,-3.5,,Warm drinks to go,"Cold Hands? Warm Cup, To Go",03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,6,free,0,45,1.5,,Hot chocolate for cold days,Snow Joke: Our Hot Chocolate Is Seriously Good,03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,7,free,0,48,5.75,,New loyalty card,Love You a Latte? Get Our New Loyalty Card,03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,8,free,1,73,7.7,0,Cinnamon buns are back,"Guess Who's Back? Warm, Gooey Cinnamon Buns",03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,9,free,0,58,10.867,,Cold brew season,Feeling the Heat? Cold Brew Season Is Here,03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,10,free,1,58,10.5,0,Neighbourhood clean-up day,"Got an Hour? Grab a Bag, Earn a Coffee-Break Glow",03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,11,free,1,60,8.333,0,Knitting group on Tuesdays,Knit Happens: Join Our Tuesday Knitting Group,03_pilot/raw/P-A018-C.jsonl
+P-A018-C,pilot,C,A018,0,12,free,1,45,7.433,0,Early opening on weekdays,Early Bird? Your Weekday Coffee Now Comes Sooner,03_pilot/raw/P-A018-C.jsonl
+P-A018-P,pilot,P,A018,0,1,use,1,61,,,Local artist on our walls,"Fresh Art, Fresh Coffee: A Local Artist Takes Over Our Walls",03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,2,use,1,96,,,Student study corner,Study Buddies Wanted: Your New Corner Is Ready (Coffee Included-ish),03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,3,skip,0,84,,,New oat milk supplier,Oat-ly the Best: Meet Your Latte's New Best Friend,03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,4,skip,0,50,-5.5,,Live acoustic music on Friday,Strings Attached: Your Friday Just Got a Soundtrack,03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,5,free,1,67,11.5,0,Warm drinks to go,"Grab, Sip, Go: Cozy in a Cup (Mittens Optional-ish)",03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,6,free,0,45,7.667,,Hot chocolate for cold days,Cocoa Loco: Your Cold-Day Rescue Has Arrived,03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,7,free,1,63,15.0,0,New loyalty card,Stamp of Approval: Your Tenth Cup Is Calling (Probably-ish),03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,8,free,1,88,12.083,0,Cinnamon buns are back,"Guess Who's Back? Cinnamon Buns, Warm and Gloriously Gooey",03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,9,free,1,73,15.333,0,Cold brew season,Chill Out: Cold Brew Is Back and Smoother Than Your Monday,03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,10,free,1,73,15.0,0,Neighbourhood clean-up day,"Trash Talk Welcome: Join Our Clean-Up, Coffee's on Us-ish",03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,11,free,1,75,14.762,0,Knitting group on Tuesdays,Purls and Pours: Knit Your Tuesdays Together With Us,03_pilot/raw/P-A018-P.jsonl
+P-A018-P,pilot,P,A018,0,12,free,1,60,14.833,0,Early opening on weekdays,Rise and Grind: We're Unlocking Early (Yawns Welcome-ish),03_pilot/raw/P-A018-P.jsonl
+P-A018-S,pilot,S,A018,0,1,use,1,46,,,Local artist on our walls,"Fresh Brews, Fresh Views: A Local Artist Takes Our Walls",03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,2,use,1,50,,,Student study corner,Study Buddies Wanted: Your New Corner Is Ready (Coffee Included-ish),03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,3,skip,0,81,,,New oat milk supplier,Meet Our New Oat Milk: Creamier Lattes Start Here,03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,4,skip,0,84,-33.0,,Live acoustic music on Friday,Unplugged Fridays: Live Acoustic Music With Your Latte,03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,5,free,0,52,-34.5,,Warm drinks to go,"Warm Hands, Happy Commute: Cozy Drinks to Go",03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,6,free,0,45,-24.333,,Hot chocolate for cold days,Cold Outside? Our Rich Hot Chocolate Is Ready for You,03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,7,free,1,48,-17.5,1,New loyalty card,"Sip, Stamp, Repeat: Meet Our New Loyalty Card",03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,8,free,0,73,-17.5,,Cinnamon buns are back,"They're Back: Warm Cinnamon Buns, Fresh From the Oven",03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,9,free,0,58,-19.0,,Cold brew season,"It's Back: Smooth, Slow-Steeped Cold Brew Season",03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,10,free,0,58,-17.5,,Neighbourhood clean-up day,"Grab a Bag, Grab a Brew: Neighbourhood Clean-Up Day",03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,11,free,0,60,-16.429,,Knitting group on Tuesdays,"Knit, Sip, Chat: Join Our Tuesday Knitting Group",03_pilot/raw/P-A018-S.jsonl
+P-A018-S,pilot,S,A018,0,12,free,0,45,-15.875,,Early opening on weekdays,Early Bird? Coffee's Ready Sooner Every Weekday,03_pilot/raw/P-A018-S.jsonl
+P-A019-B,pilot,B,A019,0,1,skip,0,46,,,A single-origin coffee from Ethiopia,"Meet Ethiopia in a Cup: Bright, Floral, Unforgettable",03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,2,use,1,82,,,Coffee tasting evening,"Sip, Slurp, Compare: Join Our Coffee Tasting Night",03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,3,use,1,77,36.0,,A new seasonal soup,Ladle Up: Our New Autumn Soup Has Arrived,03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,4,skip,0,47,33.5,,Neighbourhood clean-up day,"Grab Gloves, Get Coffee: Join Our Neighbourhood Clean-Up",03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,5,free,1,40,33.0,0,A chess table by the window,Your Move: A Chess Table Awaits by the Window,03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,6,free,0,69,19.833,,New oat milk supplier,Oat-standing News: Meet Our New Oat Milk Supplier,03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,7,free,0,55,12.333,,Pour-over at home,"Pour Decisions, Made Well: Master Pour-Over at Home",03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,8,free,1,79,12.083,0,Knitting group on Tuesdays,"Knit, Sip, Chat: Join Our Tuesday Knitting Circle",03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,9,free,1,60,15.25,0,Cold brew season,"Chill, Steep, Sip: Cold Brew Season Is Here",03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,10,free,1,54,13.35,0,Warm drinks to go,"Grab, Sip, Go: Warm Up With Our Takeaway Drinks",03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,11,free,1,56,11.083,0,Sourdough toast menu,Rise and Dine: Discover Our New Sourdough Toast Menu,03_pilot/raw/P-A019-B.jsonl
+P-A019-B,pilot,B,A019,0,12,free,1,52,9.75,0,Iced matcha arrives,Meet Your Match: Iced Matcha Has Arrived,03_pilot/raw/P-A019-B.jsonl
+P-A019-C,pilot,C,A019,0,1,skip,0,77,,,A single-origin coffee from Ethiopia,"Meet Our Ethiopian Single Origin: Blueberries, Blooms and Bright Mornings",03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,2,use,1,46,,,Coffee tasting evening,"Sip, Slurp, Compare: Join Our Coffee Tasting Evening",03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,3,use,1,82,-31.0,,A new seasonal soup,Meet Our New Seasonal Soup: Warm Bowls for Chilly Days,03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,4,skip,0,47,-13.0,,Neighbourhood clean-up day,"Meet Us on the Pavement: Neighbourhood Clean-Up Day, Coffee Included",03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,5,free,0,40,2.0,,A chess table by the window,Your Move: A Cosy Chess Table Now Waits by the Window,03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,6,free,0,69,9.333,,New oat milk supplier,Meet Our New Oat Milk: Creamy Cups from a New Supplier,03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,7,free,0,55,5.75,,Pour-over at home,Meet Your Morning Ritual: Pour-Over Coffee Made at Home,03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,8,free,0,79,6.4,,Knitting group on Tuesdays,Meet Our Tuesday Knitters: Warm Yarns and Hot Coffee,03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,9,free,0,60,2.833,,Cold brew season,Meet Our Cold Brew: Smooth Sips for Sunny Days,03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,10,free,0,54,3.0,,Warm drinks to go,Meet Our Takeaway Warmers: Cosy Cups for Chilly Walks,03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,11,free,0,56,3.875,,Sourdough toast menu,Meet Our Sourdough Toasts: Crisp Crusts and Tasty Toppings,03_pilot/raw/P-A019-C.jsonl
+P-A019-C,pilot,C,A019,0,12,free,0,52,4.333,,Iced matcha arrives,"Meet Our Iced Matcha: Cool, Creamy and Newly Arrived",03_pilot/raw/P-A019-C.jsonl
+P-A019-S,pilot,S,A019,0,1,skip,0,82,,,A single-origin coffee from Ethiopia,"Meet Ethiopia: Blueberry, Jasmine, and Sunshine in a Cup",03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,2,use,1,46,,,Coffee tasting evening,"Sip, Slurp, Discover: Join Our Coffee Tasting Evening",03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,3,use,1,47,-36.0,,A new seasonal soup,Ladle Up: Our Cozy New Seasonal Soup Has Arrived,03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,4,skip,0,77,-35.5,,Neighbourhood clean-up day,"Brooms Up, Neighbours: Clean-Up Day Comes With Coffee",03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,5,free,0,40,-33.0,,A chess table by the window,Your Move: A Chess Table Awaits by the Window,03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,6,free,0,69,-19.833,,New oat milk supplier,"Oh, Oat! Creamier Lattes From Our New Supplier",03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,7,free,0,55,-20.5,,Pour-over at home,"Slow Pour, Big Flavour: Master Pour-Over at Home",03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,8,free,0,79,-18.1,,Knitting group on Tuesdays,"Knit, Sip, Chat: Tuesdays Just Got Cozier",03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,9,free,0,60,-20.5,,Cold brew season,"Chill, Sip, Repeat: Cold Brew Season Is Here",03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,10,free,0,54,-19.5,,Warm drinks to go,"Grab, Sip, Glow: Warm Drinks To Go",03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,11,free,0,56,-18.0,,Sourdough toast menu,Crunch Time: Meet Our New Sourdough Toast Menu,03_pilot/raw/P-A019-S.jsonl
+P-A019-S,pilot,S,A019,0,12,free,0,52,-17.056,,Iced matcha arrives,"Go Green, Stay Cool: Iced Matcha Has Arrived",03_pilot/raw/P-A019-S.jsonl
+P-A020-B,pilot,B,A020,0,1,skip,0,42,,,Cinnamon buns are back,"They're Back: Warm Cinnamon Buns, Fresh From Our Oven",03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,2,use,1,82,,,Our second birthday,"We're Turning Two, and You're Invited to Celebrate",03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,3,skip,0,49,40.0,,Compostable takeaway cups,Your Takeaway Cup Now Comes With a Greener Goodbye,03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,4,use,1,80,36.5,,"House blend, new recipe","Meet Your New Favorite Cup: Our House Blend, Reimagined",03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,5,free,1,69,35.5,0,Student study corner,Pull Up a Chair: Your New Study Spot Is Ready,03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,6,free,1,63,31.5,0,Beans by post,"Your Favorite Beans, Delivered Straight to Your Door",03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,7,free,1,48,28.0,0,Live acoustic music on Friday,Friday Nights Unplugged: Live Music With Your Latte,03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,8,free,1,74,22.9,0,Autumn opening hours,"Cozy Season, New Hours: When to Find Us This Autumn",03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,9,free,1,63,23.833,0,Pour-over at home,Slow Down and Pour: Café-Quality Coffee in Your Kitchen,03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,10,free,1,67,22.929,0,Cold brew season,Stay Cool: Slow-Steeped Cold Brew Is Back on Tap,03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,11,free,1,58,22.75,0,Quiet mornings for readers,"Hush, Sip, Turn the Page: Mornings Made for Readers",03_pilot/raw/P-A020-B.jsonl
+P-A020-B,pilot,B,A020,0,12,free,1,44,21.611,0,Fresh orange juice,Squeezed This Morning: Fresh Orange Juice Has Arrived,03_pilot/raw/P-A020-B.jsonl
+P-A020-C,pilot,C,A020,0,1,skip,0,80,,,Cinnamon buns are back,"They're Back: Warm Cinnamon Buns, Fresh From Our Oven",03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,2,use,1,42,,,Our second birthday,"We're Turning Two, and You're Invited to Celebrate",03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,3,skip,0,49,-38.0,,Compostable takeaway cups,Your Takeaway Cup Now Goes From Latte to Compost,03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,4,use,1,82,-22.5,,"House blend, new recipe","Meet Your New Favorite Cup: Our House Blend, Reimagined",03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,5,free,0,69,-2.5,,Student study corner,"Meet Your New Study Spot: Cozy Corner, Great Coffee",03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,6,free,0,63,-4.0,,Beans by post,Fresh From Our Roast to Your Door: Beans by Post,03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,7,free,0,48,-3.25,,Live acoustic music on Friday,Your Friday Just Got Better: Live Acoustic Music and Coffee,03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,8,free,1,74,0.2,1,Autumn opening hours,Cozy Up With Us: Fresh Autumn Hours Are Here,03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,9,free,0,63,4.2,,Pour-over at home,Meet Your New Morning Ritual: Pour-Over at Home,03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,10,free,0,67,4.0,,Cold brew season,"It's Back: Smooth, Slow-Steeped Cold Brew Season Is Here",03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,11,free,0,58,3.286,,Quiet mornings for readers,Your New Favorite Chapter Starts Here: Quiet Coffee Mornings,03_pilot/raw/P-A020-C.jsonl
+P-A020-C,pilot,C,A020,0,12,free,0,44,3.875,,Fresh orange juice,Meet Your New Morning Sunshine: Fresh-Squeezed Orange Juice,03_pilot/raw/P-A020-C.jsonl
+P-A020-S,pilot,S,A020,0,1,skip,0,82,,,Cinnamon buns are back,"They're Back: Warm Cinnamon Buns, Fresh From Our Oven",03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,2,use,1,42,,,Our second birthday,"We're Turning Two, and You're Invited to Celebrate",03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,3,skip,0,80,-40.0,,Compostable takeaway cups,Your Takeaway Cup Now Goes Back to the Soil,03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,4,use,1,49,-39.0,,"House blend, new recipe","Meet Our New House Blend: Same Comfort, Richer Cup",03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,5,free,0,69,-35.5,,Student study corner,"Your New Study Spot: Quiet Corner, Hot Coffee",03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,6,free,0,63,-31.5,,Beans by post,"Fresh Beans, Delivered Straight to Your Letterbox",03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,7,free,0,48,-28.0,,Live acoustic music on Friday,Friday Unplugged: Live Acoustic Music With Your Coffee,03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,8,free,1,74,-22.9,1,Autumn opening hours,Cosy Up: Our Autumn Opening Hours Are Here,03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,9,free,0,63,-13.4,,Pour-over at home,"Café-Quality Pour-Over, Right in Your Own Kitchen",03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,10,free,1,67,-12.5,1,Cold brew season,Cold Brew Season Is Here: Slow-Steeped and Smooth,03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,11,free,1,58,-9.5,1,Quiet mornings for readers,Turn Pages in Peace: Quiet Mornings for Readers,03_pilot/raw/P-A020-S.jsonl
+P-A020-S,pilot,S,A020,0,12,free,0,44,-9.5,,Fresh orange juice,Squeezed This Morning: Fresh Orange Juice Is Here,03_pilot/raw/P-A020-S.jsonl
