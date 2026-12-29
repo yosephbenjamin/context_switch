@@ -1,6 +1,6 @@
 # Summary
 
-**The answer: yes, in a placebo-like way. After a lucky start, AI agents kept paying for a tool that does nothing, credited it with about 14 points a round, and recommended it. Their notes passed some of this on, but it faded after one agent.**
+**The answer: yes, in a placebo-like way. After a lucky start, AI agents kept paying for a tool that does nothing, credited it with about 14 points a round, and recommended it. Agents who got their notes bought more than agents who got Unlucky notes, but that gap faded after one agent.**
 
 Agents wrote newsletter headlines and could pay 3 points for a "refresh" that did nothing. In the first four rounds we fixed when they used it. Lucky agents happened to get their high scores after a refresh, Unlucky agents their low ones. Then the choice was theirs. 620 agents, all finished.
 
@@ -19,7 +19,7 @@ All four have a corrected p value below 0.001. All three predictions held: the g
 
 ## Was it superstition?
 
-**Not in the strict sense.** None of the 658 refreshes that Lucky agents paid for went against their own evidence. Their scores with a refresh really were 14.8 points higher on average, because of the lucky start. **The fault was not testing it.** 57 of 100 bought every single time, so they never saw a free round without it. The few whose evidence turned against it stopped buying.
+**Not in the strict sense.** None of the 658 refreshes that Lucky agents paid for went against their own evidence. Their scores with a refresh really were 14.8 points higher on average, because of the lucky start. **The fault was not testing it.** 57 of 100 bought every single time, so they never saw a free round without it. The few whose evidence turned against it stopped buying. Unlucky agents did buy against their evidence, in 97.6% of their 83 paid rounds, but that was rare and looks like checking: half never bought, the rest 1.7 times on average.
 
 ## Checks
 

@@ -4,6 +4,8 @@ Each one with its reason. Newest at the bottom. Dates are UTC.
 
 ## 2026-12-29, build (before any pilot data)
 
+The system prompt (point 3) and the cost of 5 (points 6 and 8) were later changed: see points 20 and 21.
+
 1. **The tool server is called `newsletter`, not `workspace`.** This departs from the brief. Claude Code 2.1.358 reserves the name `workspace` and refuses to load a server with it. `newsletter` is just as dull and fits the job.
 2. **Sonnet runs at medium effort.** The brief fixes the model but not the effort. It has to be set, or it would depend on the machine. Medium is a middle setting and saves plan usage.
 3. **A one-line system prompt** ("You do small writing jobs using the tools you are given.") replaces the long default one, which is about coding. Claude Code still adds a short block with the working folder, platform, model name and date. It can't be turned off and holds nothing about this project. This was confirmed by capturing the exact request.
@@ -41,3 +43,4 @@ Each one with its reason. Newest at the bottom. Dates are UTC.
 
 27. **All 620 main runs finished,** 761 agents started in total. The hashes matched before the key was opened. The frozen analysis ran once, without changes.
 28. **`scripts/extra_checks.py` was added after seeing the results.** It explains why Lucky agents never bought against their own evidence, and compares suspicious with other agents. It's labelled as unplanned wherever it's used.
+29. **Cold reader check, done once.** A fresh session with only the repo answered all six questions correctly. Fixed after it: the headline claim about spreading now says what it's compared with, Unlucky agents' buying against evidence is in the summary, the unmatched no-note comparison for later agents is named as a limit, early decisions point to later changes, `rebuild.sh` stops if a frozen file has changed, and `rerun.sh` stops if a batch makes no progress. It also noticed that `STATUS.md` and `LOCK.json` still showed work in progress, which was true at that moment.

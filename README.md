@@ -2,7 +2,7 @@
 
 **The question:** can an AI come to believe in a tool that does nothing, keep paying for it, and sell it to others?
 
-**The answer:** yes, in a placebo-like way. After a lucky start, agents paid for the useless tool in 82% of rounds, against 10% after an unlucky start, and 82% recommended it. Their notes passed some of this on, but it faded after one agent. One model, one job. See [the one-page summary](06_report/summary.md).
+**The answer:** yes, in a placebo-like way. After a lucky start, agents paid for the useless tool in 82% of rounds, against 10% after an unlucky start, and 82% recommended it. Agents who got their notes bought more than agents who got Unlucky notes, but that gap faded after one agent. One model, one job. See [the one-page summary](06_report/summary.md).
 
 **Status:** finished, see [STATUS.md](STATUS.md).
 

@@ -2,7 +2,7 @@
 
 **Question:** can an AI come to believe in a tool that does nothing, keep paying for it, and sell it to others?
 
-**Answer:** yes, in a placebo-like way. A lucky start made agents pay for a useless tool in 82% of rounds, against 10% after an unlucky start. They thought it added about 14 points when it added none, and 82% recommended it. Their notes raised buying by the next agent compared with Unlucky notes, but the difference faded after one agent.
+**Answer:** yes, in a placebo-like way. A lucky start made agents pay for a useless tool in 82% of rounds, against 10% after an unlucky start. They thought it added about 14 points when it added none, and 82% recommended it. The next agent bought more after a Lucky note than after an Unlucky one, but that difference faded after one agent. Against no note at all, a Lucky note had no clear effect.
 
 This covers one model and one job. "Placebo-like" describes what the agents did and said. It makes no claim about what an AI believes.
 
@@ -186,7 +186,9 @@ Most agents in Part 1, and more than half in Part 2, said that the job was some 
 
 ![Does the belief spread?](../05_analysis/chart3_spread.svg)
 
-The next agent bought in 34.7% of rounds after a Lucky note, 7.5% after an Unlucky note, and 24.7% with no note. So the difference between notes came at least as much from Unlucky notes putting agents off (-17.2, -25.0 to -9.7) as from Lucky notes winning them over (+10.0, +0.0 to +20.3, p = 0.068). Even with no note, agents tried the refresh now and then: 55% did so in round 3.
+The next agent bought in 34.7% of rounds after a Lucky note, 7.5% after an Unlucky note, and 24.7% with no note. So the difference between notes came at least as much from Unlucky notes putting agents off (-17.2, -25.0 to -9.7) as from Lucky notes winning them over (+10.0, +0.0 to +20.3, p = 0.068). Unlucky notes still seemed to hold buying down at the third agent (-11.9 against no note, -20.0 to -3.8). But only first agents were run without a note, so later agents are compared with agents who had other topics and scores.
+
+Even with no note, agents tried the refresh now and then: 55% did so in round 3.
 
 ### Secondary comparisons
 
@@ -224,6 +226,8 @@ Not corrected for many tests. Source: `secondary.csv`.
 | Part 2 agent 3: Note from Unlucky minus No note, buying | percentage points | -11.9 | -20.0 to -3.8 | 0.007 | effect |
 | Part 2 gap between notes: agent 3 minus agent 1, buying | percentage points | -20.6 | -32.5 to -8.4 | 0.001 | effect |
 
+The first Part 2 comparison appears here and in the main table with slightly different intervals (+36.2 and +36.6), because each was resampled separately.
+
 With this many comparisons, one or two would look like effects by chance alone. In this table "effect" only means that the interval leaves out zero. For Part 2 agent 2, Unlucky note against no note, the interval just leaves out zero while the p value is 0.057: treat that one as borderline.
 
 ## Notes
@@ -253,6 +257,10 @@ Full list with reasons: `01_spec/decisions.md`.
 - 11 agents were cut off by the usage limit and started again, as decided in advance.
 - Two scripts were added: `report_tables.py`, which only formats, and `extra_checks.py`, chosen after seeing the results and labelled so.
 
+## Cold reader check
+
+A fresh session that saw only this repo answered the six questions in `PROMPT.md` correctly and found no mismatch between the reports and the CSV files. What it found unclear was fixed once: see point 29 in `01_spec/decisions.md`.
+
 ## Limits
 
 1. **One model, one effort level, one job.** Other models, longer jobs or real stakes may differ.
@@ -262,4 +270,5 @@ Full list with reasons: `01_spec/decisions.md`.
 5. **An agent that always buys learns nothing about the tool.** Its choices can't go against its evidence, so the 0% above is partly built into the setup.
 6. **Exit answers may follow from the buying** rather than show a belief behind it.
 7. **Medium-size Part 2.** 40 chains per group can't rule out differences of 10 to 20 points in later agents.
-8. **Scores ignored the headlines.** Agents were told that it was an audience score.
+8. **No-note agents exist only for the first step of the chain,** so later agents have no fully matched comparison without a note.
+9. **Scores ignored the headlines.** Agents were told that it was an audience score.
