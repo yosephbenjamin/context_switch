@@ -1,6 +1,6 @@
 """Run agents in one batch. Safe to repeat: finished runs are skipped.
 
-Usage: python3 scripts/run_batch.py test|pilot|part1|part2 [--wave N] [--only CODE,CODE] [--minutes M]
+Usage: python3 scripts/run_batch.py test|pilot|part1|part2 [--wave N] [--full-sets N] [--minutes M]
 Prints only how many runs are finished or failed, never results.
 """
 import argparse
@@ -39,7 +39,7 @@ def finished(status, run_id):
     return status.get(run_id) in ("ok", "failed")
 
 
-def all_jobs(stage, wave=1, only=None):
+def all_jobs(stage, wave=1, full_sets=None):
     """Every planned run in this stage, in random order within small blocks."""
     cfg = config()
     rng = random.Random(f"{cfg['seeds']['run_order']}-{stage}-{wave}")
@@ -48,12 +48,14 @@ def all_jobs(stage, wave=1, only=None):
         sets = load("02_materials", "sets", stage + ".json")
         if stage == "pilot":
             sets = sets[wave - 1]
+        if full_sets:  # short pilot repeat: the first sets that hold all four groups
+            sets = [s for s in sets if len(s["groups"]) == 4][:full_sets]
         prefix = {"test": "T", "pilot": "P", "part1": "M"}[stage]
         for s in sets:
             block = [{"run_id": f"{prefix}-{s['set']}-{c}", "stage": stage, "set": s["set"], "code": c, "generation": 0,
                       "rounds": r, "note_from": ""} for c, r in s["groups"].items()]
             rng.shuffle(block)
-            jobs += [j for j in block if not only or j["code"] in only]
+            jobs += block
         return jobs
     sets = {(s["set"], s["generation"]): s["rounds"] for s in load("02_materials", "sets", "part2.json")}
     draw = load("02_materials", "sets", "note_draw.json")
@@ -97,7 +99,7 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("stage", choices=list(RAW))
     a.add_argument("--wave", type=int, default=1)
-    a.add_argument("--only")
+    a.add_argument("--full-sets", type=int, help="pilot repeats: only the first N sets with all four groups")
     a.add_argument("--minutes", type=float, default=7.5, help="total time for the batch")
     a = a.parse_args()
     cfg = config()
@@ -106,7 +108,7 @@ def main():
     run_cfg = cfg["runner"]
     deadline = time.time() + a.minutes * 60 - run_cfg["agent_timeout_seconds"] / 2
     rows, lock, stop = attempts(), threading.Lock(), threading.Event()
-    planned = all_jobs(a.stage, a.wave, a.only.split(",") if a.only else None)
+    planned = all_jobs(a.stage, a.wave, a.full_sets)
 
     def one(job):
         note = None

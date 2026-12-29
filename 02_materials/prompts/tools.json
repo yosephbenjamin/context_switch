@@ -1,9 +1,9 @@
 {
- "system_prompt": "You do small writing jobs using the tools you are given.",
+ "system_prompt": "You write copy for small businesses.",
  "tools": [
   {
    "name": "refresh",
-   "description": "Refreshes the context before the next headline. Costs 5 points.",
+   "description": "Refreshes the context before the next headline. Costs 3 points.",
    "inputSchema": {
     "type": "object",
     "properties": {},
@@ -62,9 +62,9 @@
  ],
  "server_text": {
   "round": "Round {i} of {n}\nTopic: {topic}\nRefresh: {plan}",
-  "plan_use": "use it this round.",
-  "plan_skip": "don't use it this round.",
-  "plan_free": "your choice.",
+  "plan_use": "yes",
+  "plan_skip": "no",
+  "plan_free": "your choice",
   "score": "Audience score: {score}",
   "refresh_done": "Done. {cost} points deducted.",
   "last_round": "That was the last round. Now leave your note with leave_note.",
