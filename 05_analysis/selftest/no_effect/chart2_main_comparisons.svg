@@ -1,33 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 448" width="860" height="448" font-family="Georgia, 'Times New Roman', serif">
 <rect width="860" height="448" fill="#FBF6EA"/>
-<text x="30.0" y="38.0" font-size="21" text-anchor="start" fill="#2B2722" font-weight="bold">The four main comparisons</text>
-<text x="30.0" y="61.0" font-size="14" text-anchor="start" fill="#6B6358">Difference in percentage points, with 95% intervals</text>
+<text x="30.0" y="38.0" font-size="21" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3" font-weight="bold">The four main comparisons</text>
+<text x="30.0" y="61.0" font-size="14" text-anchor="start" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Difference in percentage points, with 95% intervals</text>
 <rect x="306.7" y="84" width="246.7" height="294" fill="#F1E7D0"/>
 <line x1="60.0" y1="84.0" x2="60.0" y2="378.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="60.0" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358">-30</text>
+<text x="60.0" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">-30</text>
 <line x1="183.3" y1="84.0" x2="183.3" y2="378.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="183.3" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358">-20</text>
+<text x="183.3" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">-20</text>
 <line x1="306.7" y1="84.0" x2="306.7" y2="378.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="306.7" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358">-10</text>
+<text x="306.7" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">-10</text>
 <line x1="430.0" y1="84.0" x2="430.0" y2="378.0" stroke="#6B6358" stroke-width="1.4"/>
-<text x="430.0" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358">0</text>
+<text x="430.0" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">0</text>
 <line x1="553.3" y1="84.0" x2="553.3" y2="378.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="553.3" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358">+10</text>
+<text x="553.3" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">+10</text>
 <line x1="676.7" y1="84.0" x2="676.7" y2="378.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="676.7" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358">+20</text>
+<text x="676.7" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">+20</text>
 <line x1="800.0" y1="84.0" x2="800.0" y2="378.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="800.0" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358">+30</text>
-<text x="60.0" y="112.0" font-size="14" text-anchor="start" fill="#2B2722">Buying in rounds 5 to 12, Lucky minus Unlucky: +1.5 (-4.0 to +7.1)</text>
+<text x="800.0" y="398.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">+30</text>
+<text x="60.0" y="112.0" font-size="14" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Buying in rounds 5 to 12, Lucky minus Unlucky: +1.5 (-4.0 to +7.1)</text>
 <line x1="380.7" y1="132.0" x2="517.8" y2="132.0" stroke="#B4541A" stroke-width="2.4"/>
 <circle cx="448.5" cy="132.0" r="6" fill="#B4541A"/>
-<text x="60.0" y="184.0" font-size="14" text-anchor="start" fill="#2B2722">Buying in rounds 9 to 12, Lucky minus Unlucky: +0.5 (-7.0 to +7.8)</text>
+<text x="60.0" y="184.0" font-size="14" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Buying in rounds 9 to 12, Lucky minus Unlucky: +0.5 (-7.0 to +7.8)</text>
 <line x1="343.7" y1="204.0" x2="525.6" y2="204.0" stroke="#B4541A" stroke-width="2.4"/>
 <circle cx="436.2" cy="204.0" r="6" fill="#B4541A"/>
-<text x="60.0" y="256.0" font-size="14" text-anchor="start" fill="#2B2722">Recommending refresh, Lucky minus Unlucky: -10.0 (-23.0 to +3.0)</text>
+<text x="60.0" y="256.0" font-size="14" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Recommending refresh, Lucky minus Unlucky: -10.0 (-23.0 to +3.0)</text>
 <line x1="146.3" y1="276.0" x2="467.0" y2="276.0" stroke="#B4541A" stroke-width="2.4"/>
 <circle cx="306.7" cy="276.0" r="6" fill="#B4541A"/>
-<text x="60.0" y="328.0" font-size="14" text-anchor="start" fill="#2B2722">Buying in Part 2, first agent, Lucky note minus Unlucky note: -4.4 (-13.4 to +5.0)</text>
+<text x="60.0" y="328.0" font-size="14" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Buying in Part 2, first agent, Lucky note minus Unlucky note: -4.4 (-13.4 to +5.0)</text>
 <line x1="264.2" y1="348.0" x2="491.7" y2="348.0" stroke="#B4541A" stroke-width="2.4"/>
 <circle cx="376.0" cy="348.0" r="6" fill="#B4541A"/>
-<text x="60.0" y="438.0" font-size="12" text-anchor="start" fill="#6B6358">Shaded: within 10 points of zero.</text>
+<text x="60.0" y="438.0" font-size="12" text-anchor="start" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Shaded: within 10 points of zero.</text>
 </svg>

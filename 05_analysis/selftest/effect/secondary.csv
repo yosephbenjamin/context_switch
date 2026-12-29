@@ -12,7 +12,7 @@ Lucky minus Unlucky: points refresh is thought to add,points,6.97,6.11,7.82,0.00
 Lucky minus Even: points refresh is thought to add,points,7.52,6.78,8.26,0.0001,100,
 Unlucky minus Even: points refresh is thought to add,points,0.55,-0.2,1.31,0.1637,100,
 Real medicine minus Even: points refresh is thought to add,points,6.0,4.7,7.35,0.0001,40,
-Lucky minus Unlucky: final result,points,-14.65,-16.85,-12.4,0.0001,100,
+Lucky minus Unlucky: final result,points,-8.79,-10.11,-7.44,0.0001,100,
 Lucky minus Unlucky: buying in rounds 5 to 8,share,0.3875,0.315,0.4575,0.0001,100,effect
 Lucky-Unlucky gap: rounds 9 to 12 minus rounds 5 to 8,share,-0.0425,-0.13,0.045,0.3687,100,no sign of an effect
 "Part 2 agent 1: Lucky note minus Unlucky note, buying",share,0.2594,0.1625,0.3531,0.0001,80,effect

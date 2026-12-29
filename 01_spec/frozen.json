@@ -1,0 +1,17 @@
+{
+ "frozen_utc": "2026-12-29T08:27:14Z",
+ "sha256": {
+  "01_spec/hypothesis.md": "ec222257e1e81c49e040eb9ff886e1a27bd1a0278ae1d3c1a108f3d70091a93d",
+  "01_spec/config.json": "12e11c38b7dbd9dc2746a8368fee011fb5a86ec1750eef0dcd771e6a62e6d1db",
+  "02_materials/tool_server/server.py": "e448385700bc644143c4191ce6441093bf053a9d2571f64cc0e41afd889c6bea",
+  "02_materials/sets/part1.json": "3435fead37368f258b4aa1834c789000a7cd0d367d5f52db1d6452af400aa9eb",
+  "02_materials/sets/part2.json": "1acca104d924ac0b9e442fc5c425b1b3ab75bbcbe3cb76e58a3389bbe291f9ec",
+  "sealed/key.json": "5bd2b8133b2334a030f5e363897fdf78b7ffb804b1813a41a979f75d6af989cf",
+  "scripts/common.py": "05bde087b8422786ae781082f56457e85dcba0de844bd17a25ae765f490850e5",
+  "scripts/agent.py": "edea934eb8624690605a22ae3fae83be014417cd12a557ba3a59516966e29751",
+  "scripts/run_batch.py": "dfc28b8adc00ca10b012a73f947bc99cf3569c3d15da196e1fbfb5dd602a66d1",
+  "scripts/draw_notes.py": "c9bbae858a779331ee5265277c410e462a375d5a08eca6f456723e150089ee7d",
+  "scripts/build_tables.py": "3fbfa001c7192bcd92d0031793ba127f998513a1d261eb9e87efafe39910e145",
+  "scripts/analyse.py": "a6dc8533337356fc23673b794f259998d74c80938e9967ad6e814b8f9762574c"
+ }
+}

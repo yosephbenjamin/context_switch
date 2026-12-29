@@ -17,7 +17,7 @@ def mark(kind, x, y, c, r=5):
 
 
 def text(x, y, s, size=14, anchor="start", fill=INK, bold=False):
-    return f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" text-anchor="{anchor}" fill="{fill}"{" font-weight=" + chr(34) + "bold" + chr(34) if bold else ""}>{escape(str(s))}</text>'
+    return f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" text-anchor="{anchor}" fill="{fill}" paint-order="stroke" stroke="{CREAM}" stroke-width="3"{" font-weight=" + chr(34) + "bold" + chr(34) if bold else ""}>{escape(str(s))}</text>'
 
 
 def rule(x1, y1, x2, y2, c=GRID, w=1):

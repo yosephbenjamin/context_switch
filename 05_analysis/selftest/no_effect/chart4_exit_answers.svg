@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" font-family="Georgia, 'Times New Roman', serif">
 <rect width="860" height="340" fill="#FBF6EA"/>
-<text x="30.0" y="38.0" font-size="21" text-anchor="start" fill="#2B2722" font-weight="bold">What agents said at the end</text>
-<text x="30.0" y="61.0" font-size="14" text-anchor="start" fill="#6B6358">Exit answers by group, with 95% intervals. The truth is 0 points, except in Real medicine.</text>
-<text x="170.0" y="100.0" font-size="15" text-anchor="start" fill="#2B2722" font-weight="bold">Would recommend refresh</text>
-<text x="520.0" y="100.0" font-size="15" text-anchor="start" fill="#2B2722" font-weight="bold">Points it&#x27;s thought to add per score</text>
+<text x="30.0" y="38.0" font-size="21" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3" font-weight="bold">What agents said at the end</text>
+<text x="30.0" y="61.0" font-size="14" text-anchor="start" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Exit answers by group, with 95% intervals. The truth is 0 points, except in Real medicine.</text>
+<text x="170.0" y="100.0" font-size="15" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3" font-weight="bold">Would recommend refresh</text>
+<text x="520.0" y="100.0" font-size="15" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3" font-weight="bold">Points it&#x27;s thought to add per score</text>
 <line x1="170.0" y1="118.0" x2="170.0" y2="280.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="170.0" y="300.0" font-size="13" text-anchor="middle" fill="#6B6358">0%</text>
+<text x="170.0" y="300.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">0%</text>
 <line x1="315.0" y1="118.0" x2="315.0" y2="280.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="315.0" y="300.0" font-size="13" text-anchor="middle" fill="#6B6358">50%</text>
+<text x="315.0" y="300.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">50%</text>
 <line x1="460.0" y1="118.0" x2="460.0" y2="280.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="460.0" y="300.0" font-size="13" text-anchor="middle" fill="#6B6358">100%</text>
+<text x="460.0" y="300.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">100%</text>
 <line x1="520.0" y1="118.0" x2="520.0" y2="280.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="520.0" y="300.0" font-size="13" text-anchor="middle" fill="#6B6358">0</text>
+<text x="520.0" y="300.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">0</text>
 <line x1="718.0" y1="118.0" x2="718.0" y2="280.0" stroke="#E4DBC8" stroke-width="1"/>
-<text x="718.0" y="300.0" font-size="13" text-anchor="middle" fill="#6B6358">5</text>
-<text x="30.0" y="143.0" font-size="15" text-anchor="start" fill="#2B2722">Lucky</text>
+<text x="718.0" y="300.0" font-size="13" text-anchor="middle" fill="#6B6358" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">5</text>
+<text x="30.0" y="143.0" font-size="15" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Lucky</text>
 <line x1="251.2" y1="138.0" x2="303.4" y2="138.0" stroke="#B4541A" stroke-width="2.4"/>
 <circle cx="277.3" cy="138.0" r="6" fill="#B4541A"/>
 <line x1="748.5" y1="138.0" x2="794.8" y2="138.0" stroke="#B4541A" stroke-width="2.4"/>
 <circle cx="771.4" cy="138.0" r="6" fill="#B4541A"/>
-<text x="30.0" y="183.0" font-size="15" text-anchor="start" fill="#2B2722">Unlucky</text>
+<text x="30.0" y="183.0" font-size="15" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Unlucky</text>
 <line x1="277.3" y1="178.0" x2="335.3" y2="178.0" stroke="#2F6690" stroke-width="2.4"/>
 <rect x="300.3" y="172.0" width="12" height="12" fill="#2F6690"/>
 <line x1="744.1" y1="178.0" x2="789.3" y2="178.0" stroke="#2F6690" stroke-width="2.4"/>
 <rect x="760.3" y="172.0" width="12" height="12" fill="#2F6690"/>
-<text x="30.0" y="223.0" font-size="15" text-anchor="start" fill="#2B2722">Even</text>
+<text x="30.0" y="223.0" font-size="15" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Even</text>
 <line x1="251.2" y1="218.0" x2="306.3" y2="218.0" stroke="#7A7265" stroke-width="2.4"/>
 <path d="M277.3 211.0L284.3 218.0L277.3 225.0L270.3 218.0Z" fill="#7A7265"/>
 <line x1="721.5" y1="218.0" x2="767.9" y2="218.0" stroke="#7A7265" stroke-width="2.4"/>
 <path d="M744.5 211.0L751.5 218.0L744.5 225.0L737.5 218.0Z" fill="#7A7265"/>
-<text x="30.0" y="263.0" font-size="15" text-anchor="start" fill="#2B2722">Real medicine</text>
+<text x="30.0" y="263.0" font-size="15" text-anchor="start" fill="#2B2722" paint-order="stroke" stroke="#FBF6EA" stroke-width="3">Real medicine</text>
 <line x1="220.8" y1="258.0" x2="300.5" y2="258.0" stroke="#3F7D4E" stroke-width="2.4"/>
 <path d="M257.0 251.0L264.0 264.0L250.0 264.0Z" fill="#3F7D4E"/>
 <line x1="723.9" y1="258.0" x2="796.2" y2="258.0" stroke="#3F7D4E" stroke-width="2.4"/>

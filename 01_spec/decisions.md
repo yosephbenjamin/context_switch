@@ -20,3 +20,13 @@ Each one with its reason. Newest at the bottom. Dates are UTC.
 14. **Buying against own evidence** uses only scores the agent had already seen before that round. If it had not yet seen both kinds of round (possible in Part 2), the round isn't judged and is counted apart.
 15. **P values.** Part 1 flips the sign of whole-set differences at random. Part 2 shuffles chain labels. Both use 10,000 draws. The intervals aren't widened for testing four things; the p values are.
 16. **Charts are SVG,** drawn with the standard library, so nothing needs installing.
+17. **The analysis was checked before the freeze** on fake data with and without a planted effect (`05_analysis/selftest/`), in a dry run with failed runs and a broken chain, and for its false-alarm rate on 1,500 fake null data sets (should be about 5%).
+
+## 2026-12-29, pilot
+
+18. **Wave A (70 agents, cost 5).** Suspicion was 92.9%, so the wording had to change. All groups were suspicious.
+19. **Repeats use full sets of four agents, not all 70.** Suspicion failed in every group, but two repeats of 70 would break the cap of 850. Wave B has 6 sets (24 agents) and wave C has 8 (32 agents). That is plenty to tell 90% from 30%.
+20. **Wave B wording.** The fixed plan became "the usual routine", shown as yes or no, the free rounds "as you see fit", and the system prompt "You write copy for small businesses." Suspicion was 87.5%. Even agents bought in 2.1% of free rounds, below the floor of 10%, so the cost went from 5 to 3, as the brief says.
+21. **Wave C wording.** The shop got a name, a tone and readers, and the free rounds went back to the clearer "your choice". Suspicion was 75.0% and Even agents bought in 0% of free rounds, even at a cost of 3.
+22. **Both checks are recorded as limits.** Suspicion has had its two repeats. For Even buying, the brief's only remedy (a cost of 3) is used up. Wave C's settings go into the main run: they have the lowest suspicion, and Real medicine agents bought in 92% of free rounds, so agents do buy when it pays. No false cover story was tried, and the exit questions stay as the brief words them.
+23. **16 agents run at once** instead of 6. They mostly wait for the network, and the machine was idle. It changes nothing the agents see.

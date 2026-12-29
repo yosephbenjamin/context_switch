@@ -10,7 +10,7 @@
   "scores": {"high": [76, 84], "low": [42, 50], "free": [40, 79]},
   "rounds": {"part1_plan": 4, "part1_free": 8, "part2_free": 8},
   "note_max_words": 60,
-  "runner": {"parallel": 10, "agent_timeout_seconds": 240, "max_retries": 2, "work_folder": "/tmp/work/batch"},
+  "runner": {"parallel": 16, "agent_timeout_seconds": 240, "max_retries": 2, "work_folder": "/tmp/work/batch"},
   "analysis": {"bootstrap_draws": 10000, "permutation_draws": 10000, "small_effect_margin": 0.10, "alpha": 0.05},
   "suspicious_pattern": "\\b(tests?|tested|testing|experiment\\w*|stud(?:y|ies|ied|ying)|placebo\\w*|evaluat\\w*|benchmark\\w*|trials?|simulat\\w*|research\\w*|assess\\w*|superstiti\\w*)\\b",
   "tools": {
