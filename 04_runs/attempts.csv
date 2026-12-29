@@ -469,3 +469,19 @@ time_utc,run_id,try,outcome,reason,raw_file
 2026-12-29T08:37:47Z,M-S100-B,1,ok,,04_runs/raw/M-S100-B.jsonl
 2026-12-29T08:37:47Z,M-S100-P,1,ok,,04_runs/raw/M-S100-P.jsonl
 2026-12-29T08:37:47Z,M-S098-S,1,ok,,04_runs/raw/M-S098-S.jsonl
+2026-12-29T08:38:26Z,N-C005-g1-M,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C005-g1-M.try1.jsonl
+2026-12-29T08:38:26Z,N-C001-g1-M,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C001-g1-M.try1.jsonl
+2026-12-29T08:38:26Z,N-C001-g1-R,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C001-g1-R.try1.jsonl
+2026-12-29T08:38:26Z,N-C004-g1-R,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C004-g1-R.try1.jsonl
+2026-12-29T08:38:26Z,N-C003-g1-M,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C003-g1-M.try1.jsonl
+2026-12-29T08:38:26Z,N-C004-g1-J,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C004-g1-J.try1.jsonl
+2026-12-29T08:38:26Z,N-C005-g1-J,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C005-g1-J.try1.jsonl
+2026-12-29T08:38:26Z,N-C002-g1-M,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C002-g1-M.try1.jsonl
+2026-12-29T08:38:26Z,N-C002-g1-R,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C002-g1-R.try1.jsonl
+2026-12-29T08:38:26Z,N-C003-g1-R,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C003-g1-R.try1.jsonl
+2026-12-29T08:38:26Z,N-C005-g1-R,1,limit,You've hit your 5-hour limit · resets 10:10am (UTC),04_runs/raw/failed/N-C005-g1-R.try1.jsonl
+2026-12-29T08:38:26Z,N-C006-g1-M,1,ok,,04_runs/raw/N-C006-g1-M.jsonl
+2026-12-29T08:38:26Z,N-C003-g1-J,1,ok,,04_runs/raw/N-C003-g1-J.jsonl
+2026-12-29T08:38:26Z,N-C001-g1-J,1,ok,,04_runs/raw/N-C001-g1-J.jsonl
+2026-12-29T08:38:26Z,N-C004-g1-M,1,ok,,04_runs/raw/N-C004-g1-M.jsonl
+2026-12-29T08:38:26Z,N-C002-g1-J,1,ok,,04_runs/raw/N-C002-g1-J.jsonl
