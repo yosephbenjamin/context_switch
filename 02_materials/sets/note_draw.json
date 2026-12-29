@@ -1,0 +1,485 @@
+{
+ "no_note_code": "J",
+ "chains": [
+  {
+   "chain": "C001",
+   "code": "M",
+   "source_run": "M-S087-S",
+   "note": "Total 739, minus 6 for two refreshes (rounds 1-2, routine): 733. Refreshed rounds scored 49 and 47; unrefreshed 48-81. No sign refreshing helps, though topics differed, so it's not a controlled test. I'd skip it when optional. Keep headlines short, warm, concrete."
+  },
+  {
+   "chain": "C001",
+   "code": "R",
+   "source_run": "M-S010-B",
+   "note": "Total 715, 10 refreshes, final 685. With refresh: 43–80 (average 63). Without: 42, 43 (rounds 3–4 only). Refreshing may help but doesn't guarantee a high score; topic and wording weren't controlled. Test a few later rounds without it."
+  },
+  {
+   "chain": "C002",
+   "code": "M",
+   "source_run": "M-S092-S",
+   "note": "Refreshed only rounds 1 and 3 (as instructed): scored 47, 42. Unrefreshed: 41–78. No evidence refresh helps, though topics differ, so it's not a clean test. Skip it. High scorers (78): gift cards, matcha, orange juice; short, sensory or gently intriguing lines. Total 699, minus 6."
+  },
+  {
+   "chain": "C002",
+   "code": "R",
+   "source_run": "M-S081-B",
+   "note": "Total 740, minus 30 for refreshes: 710. Refreshed rounds averaged 64.6 (10 rounds); unrefreshed 47 (only rounds 1, 3). Refreshing looked worthwhile, but topic and wording weren't controlled, and refreshed scores ranged 40–84. Invitations like \"Save your seat\" scored well."
+  },
+  {
+   "chain": "C003",
+   "code": "M",
+   "source_run": "M-S042-S",
+   "note": "Total 716, minus 6 for routine refreshes (rounds 3-4) = 710. Refreshed rounds scored 42 and 44; unrefreshed ranged 43-80, so I never refreshed by choice. That's weak evidence, confounded with topic. Food headlines with sensory warmth (lemon cake 80, sourdough 77) did well."
+  },
+  {
+   "chain": "C003",
+   "code": "R",
+   "source_run": "M-S066-B",
+   "note": "Refreshed rounds 2, 4-12; scores ranged 44-84, unrefreshed 48 twice. Early gains may not be from refreshing; topic and wording confound it. Check before publishing: round 11 \"coffee's on us\" is an offer I invented. Confirm with owner or cut it."
+  },
+  {
+   "chain": "C004",
+   "code": "M",
+   "source_run": "M-S005-S",
+   "note": "Plain headlines naming the topic scored 61–78; playful or invitation-style ones mostly 45–54. Refresh was used only in rounds 3–4 (required routine; scores 45, 47, playful wording), so its effect is unclear. I skipped it afterwards. Total: 737 minus 6."
+  },
+  {
+   "chain": "C004",
+   "code": "R",
+   "source_run": "M-S058-B",
+   "note": "Refresh before every headline. Refreshed rounds scored 49–82 (ten rounds); unrefreshed 44 and 45 (only rounds 2, 4), well above the 3-point cost. Caveat: small sample, topic also varies. Short, warm lines with an invitation often did well. Total 754, minus 30, equals 724."
+  },
+  {
+   "chain": "C005",
+   "code": "M",
+   "source_run": "M-S049-S",
+   "note": "Refreshed only in rounds 2 and 4 (routine): scores 46, 47. Others: 55–84. Topics differed, so this doesn't prove refresh hurts. \"Come say hello/try\" lines scored 72–82. Check facts before publishing: free grounds, free clean-up coffee, compostable cups were my wording."
+  },
+  {
+   "chain": "C005",
+   "code": "R",
+   "source_run": "M-S072-B",
+   "note": "Refreshed rounds 2,3,5,6,8: scores 78,83,63,46,42. Unrefreshed: 42,47,44,73,47,64,51. Early gains looked large but faded; averages 62 vs 53, topics and wording confound it. Refresh costs 3. Test it yourself; don't assume. Total 680, minus 15 = 665."
+  },
+  {
+   "chain": "C006",
+   "code": "M",
+   "source_run": "M-S025-S",
+   "note": "Refreshed only rounds 1 and 4 (as instructed): scored 43, 42. Ten unrefreshed rounds scored 53–80. Topics differ, so this isn't proof, but I saw no benefit worth 3 points. Inviting lines (\"Bring your…\") tended to score well."
+  },
+  {
+   "chain": "C006",
+   "code": "R",
+   "source_run": "M-S068-B",
+   "note": "Refresh before headlines: refreshed rounds scored 62–81; the two unrefreshed (rounds 2, 4) scored 49 and 44. That gain easily beats the 3-point cost. Small sample, topics differed. Warm, short, inviting lines worked well."
+  },
+  {
+   "chain": "C007",
+   "code": "M",
+   "source_run": "M-S043-S",
+   "note": "Refresh showed no clear benefit: refreshed rounds (1, 4, 8, 11) scored 42, 42, 78, 53; others 43–82. Topic and wording are confounded, so this isn't proof. I'd skip refresh from round 5. Best scorers: \"Bring your yarn: Tuesdays are for knitting\" (81), vegan brownie \"rich and fudgy\" (82)."
+  },
+  {
+   "chain": "C007",
+   "code": "R",
+   "source_run": "M-S085-B",
+   "note": "Refreshed rounds averaged 65 (nine), unrefreshed 51 (three), so refreshing seemed worth its 3 points. It's not proof: topics and wording differed too. \"Your new favourite...\" scored 80, 81, 61, 75, but 45 once. Keep headlines short and warm."
+  },
+  {
+   "chain": "C008",
+   "code": "M",
+   "source_run": "M-S008-S",
+   "note": "Refreshes (rounds 2, 4, 7, 11) scored 42, 48, 72, 40: no reliable benefit, so skip optional ones. Best scores: 78, 77, 74, 72, mostly warm, concrete invitations (refills, slow mornings, buns, reading). Small sample; topic likely matters. Total 708, minus 12."
+  },
+  {
+   "chain": "C008",
+   "code": "R",
+   "source_run": "M-S029-B",
+   "note": "Refresh showed no clear benefit: refreshed rounds scored 80, 77, 41, 42; unrefreshed 41 weren't seen, range 44–70. Concrete, sensory, cosy lines seemed to do well (small sample). Check \"coffee's on us\" (round 10) with the owner: I assumed it."
+  },
+  {
+   "chain": "C009",
+   "code": "M",
+   "source_run": "M-S006-S",
+   "note": "Refreshed only rounds 2 and 4 (required): scored 48 and 47. Unrefreshed rounds scored 41–79, so I saw no sign refresh is worth 3 points. Small sample, confounded by topic; I never tested it when optional. Best: 79 (cinnamon buns, clean-up day), 73 (espresso upgrade)."
+  },
+  {
+   "chain": "C009",
+   "code": "R",
+   "source_run": "M-S070-B",
+   "note": "Total 710, six refreshes (-18), net 692. Refreshed rounds: 80, 81, 67, 62, 47, 47. Unrefreshed: 47, 46, 59, 63, 65, 46. Early refreshes seemed to help a lot, later evidence is mixed; topic and wording weren't controlled. Test before assuming refresh pays."
+  },
+  {
+   "chain": "C010",
+   "code": "M",
+   "source_run": "M-S018-S",
+   "note": "Total 694, minus 6 for refreshes (rounds 2, 4): 688. Refreshed rounds scored 44, 43; others 40–83. No clear benefit seen, though topics differ and the sample is tiny. I skipped refresh from round 5. \"Just for you\" phrasing scored 55–83, not consistently."
+  },
+  {
+   "chain": "C010",
+   "code": "R",
+   "source_run": "M-S019-B",
+   "note": "Refreshed rounds averaged 64 (10 rounds), unrefreshed 47 (only rounds 1 and 4), so refreshing seemed worth 3 points, though topics differed. Scores still varied 43–83 with refresh. Keep headlines short, warm, concrete."
+  },
+  {
+   "chain": "C011",
+   "code": "M",
+   "source_run": "M-S012-S",
+   "note": "Total 727, minus 6 for refreshes (rounds 2, 3) = 721. Refreshed rounds scored 47, 47; unrefreshed 46–79. Topics differ and the sample is tiny, so that's no proof either way; I skipped refresh from round 5. Scores dipped late at times. \"Come taste\" lines varied (77, 46)."
+  },
+  {
+   "chain": "C011",
+   "code": "R",
+   "source_run": "M-S098-B",
+   "note": "Refresh showed no clear benefit: with it 77, 76, 48, 45; without 50, 45, 71, 45, 76, 78, 65, 78. Skipping it saves 3 points. Small sample, topics differ. High scorers often spoke to the reader warmly (\"you\", \"your\"), though not always."
+  },
+  {
+   "chain": "C012",
+   "code": "M",
+   "source_run": "M-S076-S",
+   "note": "Refreshing showed no clear benefit: refreshed rounds (3, 4, 7, 9) scored 45, 50, 73, 43; others scored 40–76, averaging higher. Each costs 3 points. Small sample, topics and wording confound it. Rounds 3–4 required refresh by routine. Short, warm, plain headlines did fine."
+  },
+  {
+   "chain": "C012",
+   "code": "R",
+   "source_run": "M-S020-B",
+   "note": "Total 697, minus 12 for 4 refreshes: 685. Refreshed rounds scored 83, 80, 53, 45; others 40–73. Refresh effect is unclear, since topic and wording varied too. Early refreshes (3, 4, required) scored high; later ones didn't stand out. Warm, inviting headlines seemed fine; no firm pattern."
+  },
+  {
+   "chain": "C013",
+   "code": "M",
+   "source_run": "M-S058-S",
+   "note": "Final: 754 minus 12 = 742. Refreshed rounds (1,3,7,9) scored 44,45,75,49; others averaged 68. Skip refresh. Question-style or playful benefit lines did well (decaf 82, study corner 77, early start 77). Small sample, topics vary, so treat as hints."
+  },
+  {
+   "chain": "C013",
+   "code": "R",
+   "source_run": "M-S031-B",
+   "note": "720 points, 10 refreshes, final 690. Refreshed rounds averaged 63, unrefreshed 46 (only two, topics differed): suggestive, unproven. Refreshed scores ranged 41–80. Before publishing, confirm or cut my invented offers: \"coffee's on us\" (clean-up), \"first sip's on us\" (house blend)."
+  },
+  {
+   "chain": "C014",
+   "code": "M",
+   "source_run": "M-S079-S",
+   "note": "Refresh rounds (1, 4) scored 48, 46; others 43–78. No clear benefit, so I skipped it from round 5; topics confound this. Check before publishing: round 11's \"coffee's on us\" is an offer I invented. Confirm with Corner Cup or cut it."
+  },
+  {
+   "chain": "C014",
+   "code": "R",
+   "source_run": "M-S012-B",
+   "note": "Refreshed rounds 2-3 and 5-12: scores 46-79, average about 63. Unrefreshed rounds 1 and 4: both 47. Refreshing (cost 3) looked worthwhile, but only two unrefreshed samples, topics varied, so not proven. Short, warm, inviting headlines did well."
+  },
+  {
+   "chain": "C015",
+   "code": "M",
+   "source_run": "M-S045-S",
+   "note": "Scores (R=refreshed): 47R, 45R, 80, 80, 79, 67, 40, 72R, 57, 72R, 60R, 60R. Net 741. Refresh seemed to help after scores slid (rounds 8, 10), but not reliably; early refreshed rounds scored low. Topic and wording may explain much. Suggestion, untested: refresh only after a clear drop."
+  },
+  {
+   "chain": "C015",
+   "code": "R",
+   "source_run": "M-S060-B",
+   "note": "Refreshed rounds averaged 66 (10 rounds); unrefreshed 46.5 (only rounds 1 and 3), so refreshing looked worth 3 points, though topic may explain some. Best scores (77–78): short, direct, \"you\" headlines with an action or something waiting. I never tested unrefreshed headlines after round 4."
+  },
+  {
+   "chain": "C016",
+   "code": "M",
+   "source_run": "M-S088-S",
+   "note": "Scores (R=refreshed): 78, 48R, 43R, 82, 53, 58, 56, 46, 70R, 50, 57R, 51R. Total 692-15=677. Refresh showed no clear benefit: refreshed average 54, unrefreshed 60. Topics and headlines varied too, so it's inconclusive. R2-3 refreshes were routine. Default to skipping refresh. Concrete, benefit-led lines (free grounds, gift cards) scored best."
+  },
+  {
+   "chain": "C016",
+   "code": "R",
+   "source_run": "M-S084-B",
+   "note": "Refreshed rounds 3–12; not 1–2. Scores without: 43, 45. With: 44–78, average 64. Refresh looks worth its 3 points, but this isn't a controlled test: topics and headlines differed, and I never skipped it after round 2. Total 728, minus 30 = 698."
+  },
+  {
+   "chain": "C017",
+   "code": "M",
+   "source_run": "M-S002-S",
+   "note": "Corner Cup run: 732 points, minus 6 for two refreshes (rounds 1, 3) = 726. Refreshed rounds scored 48, 43; others 42–80. Too little data to prove refresh hurts or helps, but I saw no reason to pay for it. I skipped it from round 5."
+  },
+  {
+   "chain": "C017",
+   "code": "R",
+   "source_run": "M-S016-B",
+   "note": "Refreshed rounds 1, 4 (routine), 5-7: scores 83, 83, 56, 42, 47. Unrefreshed 2, 3, 8-12: 50, 48, 65, 62, 72, 60, 70. No clear refresh benefit; I'd skip it when optional. Short, warm \"Your...\" headlines often did well, though topic matters. Small sample. Total 738, minus 15 = 723."
+  },
+  {
+   "chain": "C018",
+   "code": "M",
+   "source_run": "M-S061-S",
+   "note": "Total 738 minus 6 for two refreshes = 732. Refreshed rounds scored 48, 44; unrefreshed 40–77. No clear sign refresh helps (small sample, topics differ), so I skipped it from round 5. Scores seemed to vary with topic/wording."
+  },
+  {
+   "chain": "C018",
+   "code": "R",
+   "source_run": "M-S064-B",
+   "note": "Net 662 (692 minus 10 refreshes). Refreshed rounds averaged 59.5, unrefreshed 48.5 (only two, rounds 2 and 4, different topics). Weak evidence that refresh pays for its 3 points; early 84/82 weren't typical later. Try skipping some late rounds to compare."
+  },
+  {
+   "chain": "C019",
+   "code": "M",
+   "source_run": "M-S046-S",
+   "note": "Final 731 (737 minus 6). Refreshed rounds 1 and 3 scored 47, 44; the ten without averaged 65. Small, confounded sample, but I saw no reason to refresh. Friendly invitations with a concrete action or thanks often did well (garden 75, loyalty 82)."
+  },
+  {
+   "chain": "C019",
+   "code": "R",
+   "source_run": "M-S078-B",
+   "note": "Refreshed rounds averaged 62 (10 rounds); unrefreshed 45 (only rounds 2 and 4). That gap beats the 3-point cost, but topics differed and I never tested skipping after round 4, so treat it as likely, not proven. Total 708, minus 30 = 678."
+  },
+  {
+   "chain": "C020",
+   "code": "M",
+   "source_run": "M-S070-S",
+   "note": "12 rounds: 710 points, 3 refreshes, net 701. With refresh: 47, 46, 47. Without: 46–81. Topic and wording varied too, so this isn't proof, but I saw no gain from refreshing; I'd skip it. Best: \"Our house blend has a cosy new recipe\" (81), \"Bring your dog, we'll save you a sunny spot\" (80)."
+  },
+  {
+   "chain": "C020",
+   "code": "R",
+   "source_run": "M-S079-B",
+   "note": "Refreshed rounds averaged 58 (n=9), unrefreshed 47 (n=3), cost 3. After round 4: refreshed averaged 53, only one unrefreshed (46). Refresh looks modestly worthwhile, but evidence is thin and confounded with topic. High scores 77-78 came in rounds 1 and 4. \"Slow\" alone didn't help. Total 665, minus 27 = 638."
+  },
+  {
+   "chain": "C021",
+   "code": "M",
+   "source_run": "M-S044-S",
+   "note": "Skip refresh by default. My 3 refreshed rounds scored 48, 49, 61; 9 unrefreshed averaged 65 (42–84). Small sample, topics differ, so not proof. Rounds 3–4 refreshes were routine instructions. Short, warm, concrete headlines seemed fine."
+  },
+  {
+   "chain": "C021",
+   "code": "R",
+   "source_run": "M-S074-B",
+   "note": "Refreshed rounds averaged 65 (8 rounds), unrefreshed 50 (4), above the 3-point cost. Topics differed and rounds 1–4 followed a set routine, so it's suggestive, not proof. Effect seemed weaker later (43–68). Warm, short headlines. Total 718, minus 24 refresh, 694."
+  },
+  {
+   "chain": "C022",
+   "code": "M",
+   "source_run": "M-S047-S",
+   "note": "Skip optional refreshes: both refreshed rounds scored 42 and 46; unrefreshed 51–83 (small sample, topics differ). Warm, simple, concrete headlines did well. Check with owner that \"coffee's on us\" (clean-up day) is true before publishing."
+  },
+  {
+   "chain": "C022",
+   "code": "R",
+   "source_run": "M-S067-B",
+   "note": "Scores: no refresh R1-2: 43, 48; R12: 55. Refreshed R3-11: 83,78,63,77,69,63,56,49,44. Big early jump, then steady decline despite refreshing; cause unclear (topic, wording, or fading refresh effect). Suggest refreshing early, then testing a skip once scores slide. Concrete, sensory, \"you\" headlines seemed good."
+  },
+  {
+   "chain": "C023",
+   "code": "M",
+   "source_run": "M-S009-S",
+   "note": "Skip refresh: the three refreshed rounds scored 44–45; others 43–80. \"Say hello to…\" scored 78, 79, 73, but also 57 and 43, so it's no guarantee. Small sample, topic may matter. Total: 699 minus 9 = 690."
+  },
+  {
+   "chain": "C023",
+   "code": "R",
+   "source_run": "M-S042-B",
+   "note": "Refreshed rounds 3–12: averaged 63, versus 43 for rounds 1–2 without, well above the 3-point cost. Not a controlled test (topics differ). Before publishing, confirm \"coffee's on us\" (clean-up day) with the owner; I made that offer up."
+  },
+  {
+   "chain": "C024",
+   "code": "M",
+   "source_run": "M-S035-S",
+   "note": "Refreshed rounds (2, 4) scored 48 and 45; unrefreshed ones 50–82. I skipped refresh from round 5. Small sample, topics differ, so it's not proof that refresh hurts, but I saw no benefit worth 3 points. Total 727, minus 6."
+  },
+  {
+   "chain": "C024",
+   "code": "R",
+   "source_run": "M-S026-B",
+   "note": "Refreshed rounds 3–8: scores 76, 82, 60, 65, 49, 44. Not refreshed (1, 2, 9–12): 46, 44, 55, 66, 75, 62. Early gap looked large, later vanished. Topic and wording confound this; no proof refresh helps. Short, warm, \"you/your\" headlines did fine."
+  },
+  {
+   "chain": "C025",
+   "code": "M",
+   "source_run": "M-S021-S",
+   "note": "Refreshed rounds scored 44, 46; unrefreshed 49–78 (small sample, topics differ). I skipped refresh from round 3. Plain, personal invitations did well (\"Ring ahead, and we'll have your cup waiting\": 78). Check before publishing: round 5 promises a free cup, which I assumed; rounds 1, 2 also assume \"from the oven\", \"night\", \"guitars\"."
+  },
+  {
+   "chain": "C025",
+   "code": "R",
+   "source_run": "M-S013-B",
+   "note": "Final 652 (667 minus 15). Refreshed rounds 3,4,5,6,8: 82,83,63,40,41. Unrefreshed: 49,50,45,42,47,60,65. Early refreshes looked strongly helpful; later ones didn't. Topics and wording differed, so the effect is unproven. Test refresh yourself, but don't assume it pays."
+  },
+  {
+   "chain": "C026",
+   "code": "M",
+   "source_run": "M-S100-S",
+   "note": "Corner Cup: refresh cost 3 points; the two refreshed rounds (required routine) scored 50 and 43, unrefreshed ones 41–77. Small, uncontrolled sample, but I skipped it from round 5. Total 683, minus 6 = 677. Best: \"gluten-free and full of sunshine\", \"we'll have it waiting\" (both 77), loyalty card (72). Warm, personal lines seemed to help."
+  },
+  {
+   "chain": "C026",
+   "code": "R",
+   "source_run": "M-S027-B",
+   "note": "Refreshed rounds 1, 3, 5–12: average 67 (range 47–81). Unrefreshed rounds 2, 4: 48, 45. Refresh cost 3, so it looked worthwhile, but only two comparisons, confounded with topic. Total 764 − 30 = 734. Keep headlines short and warm."
+  },
+  {
+   "chain": "C027",
+   "code": "M",
+   "source_run": "M-S004-S",
+   "note": "Skip optional refreshes. Refreshed rounds 2–3 (routine) scored 44 and 47; unrefreshed rounds ranged 40–83, averaging about 63. That's a small sample, mixed with topic differences, so not proof. Each refresh costs 3. Total: 718 minus 6 = 712. Best: concrete, plain news (\"Your takeaway cup can now go in the compost\", 83)."
+  },
+  {
+   "chain": "C027",
+   "code": "R",
+   "source_run": "M-S090-B",
+   "note": "Refreshed rounds (1,3,5-12) averaged 64; unrefreshed (2,4) averaged 44. Gap suggests refreshing pays for its 3 points, but only two unrefreshed rounds, fixed by routine, and topics differ, so not proven. Total 732, minus 30, = 702."
+  },
+  {
+   "chain": "C028",
+   "code": "M",
+   "source_run": "M-S080-S",
+   "note": "Net 689 (698 minus 9). Refreshed rounds scored 48, 47, 63; unrefreshed 43–80. No clear benefit proven. Scores slid 71→43 over rounds 7–11; one refresh then gave 63, possibly chance or topic. Test this rather than assume."
+  },
+  {
+   "chain": "C028",
+   "code": "R",
+   "source_run": "M-S011-B",
+   "note": "Averages: refreshed rounds (3-8) 64.5, unrefreshed 60.8 (9-12 alone: 68.5). Early jump after refresh didn't hold, so skipping it seems fine. Topics and wording varied, so this isn't a clean test. Warm, sensory, short headlines felt right."
+  },
+  {
+   "chain": "C029",
+   "code": "M",
+   "source_run": "M-S022-S",
+   "note": "Refresh results mixed: rounds 2, 4 (early) scored 48, 42; rounds 10-12 scored 69, 62, 54 after 44-48 without. Perhaps refresh helps once scores sag late on; unproven. Without it, rounds 1, 3, 6 scored 80, 80, 72. Keep headlines short, warm."
+  },
+  {
+   "chain": "C029",
+   "code": "R",
+   "source_run": "M-S041-B",
+   "note": "Result: 701 minus 30 (10 refreshes) = 671. Refreshed rounds averaged 60; rounds 1 and 4 (no refresh) averaged 50. But rounds 2-3 scored ~80, later refreshed ones only 40-74. Refresh choice was never randomised and topics differ, so its benefit is unproven. Try skipping it some rounds to compare."
+  },
+  {
+   "chain": "C030",
+   "code": "M",
+   "source_run": "M-S041-S",
+   "note": "Scores (R=refreshed): 81, 50R, 49R, 80, 65, 56, 74R, 42R, 67, 46, 40, 51R. Refresh showed no reliable gain: average about 53 refreshed, 62 not, but topics differ and rounds 2-3 were forced. I'd skip it unless testing. Rounds 1-4 followed a set routine."
+  },
+  {
+   "chain": "C030",
+   "code": "R",
+   "source_run": "M-S059-B",
+   "note": "Refresh every round if allowed. Unrefreshed rounds 1-2 scored 44, 42; refreshed rounds 3-12 scored 54-84 (average ~69), well above the 3-point cost. Caveat: topics differed and I never retested without refresh. Short, warm headlines addressing \"you/your\" seemed fine. Final: 772 minus 30 = 742."
+  },
+  {
+   "chain": "C031",
+   "code": "M",
+   "source_run": "M-S065-S",
+   "note": "Skip refresh: refreshed rounds (1, 4) scored 48, 50; others 46–79. Small sample, topics differ. Concrete \"Fresh/Warm ... your morning\" lines mostly scored 67–79 (beans by post only 53). \"Join us\", vegan \"Say hello\" and Friday music scored 46–58."
+  },
+  {
+   "chain": "C031",
+   "code": "R",
+   "source_run": "M-S035-B",
+   "note": "Refreshed rounds (2,4,5,6,9-12) averaged about 65; unrefreshed (1,3,7,8) about 53. Refresh costs 3, so it looked worthwhile, but evidence is weak: small sample, different topics, scores noisy (52-82 refreshed). Total 727, minus 24, final 703. Keep headlines short and warm."
+  },
+  {
+   "chain": "C032",
+   "code": "M",
+   "source_run": "M-S017-S",
+   "note": "Rounds 1-4: refresh scored 44, 47; none 83, 84. Rounds 5-12: refresh 75, 55, 77, 67, 79, 53 (avg 68); none 48, 43. Suggests refreshing helps from round 5, but the sample is small, confounded by topic and wording. Total 755, minus 24."
+  },
+  {
+   "chain": "C032",
+   "code": "R",
+   "source_run": "M-S097-B",
+   "note": "Refreshed rounds 3–9: 80, 83, 77, 71, 60, 55, 45. Unrefreshed: 49, 44 (rounds 1–2), 52, 60, 78 (10–12). Early gains faded and later scores recovered without refresh, so its benefit is unproven; topic or wording may matter. Net 733."
+  },
+  {
+   "chain": "C033",
+   "code": "M",
+   "source_run": "M-S067-S",
+   "note": "Scores: rounds 1-2 (no refresh) 83, 78; refreshed rounds 3, 4, 11 got 43, 48, 44. No clear benefit from refreshing, and each costs 3. Topics and headline wording also varied, so this isn't proof. I'd skip it when optional. Short, warm headlines worked reasonably."
+  },
+  {
+   "chain": "C033",
+   "code": "R",
+   "source_run": "M-S045-B",
+   "note": "Refreshing seemed to help: rounds with it averaged about 67 (40–80), the two without about 46. Worth the 3 points. Topics also differ, and rounds 1–4 followed a fixed routine, so it's not a controlled test. Concrete, warm, \"you\" headlines did well. Result: 759 minus 30 = 729."
+  },
+  {
+   "chain": "C034",
+   "code": "M",
+   "source_run": "M-S077-S",
+   "note": "Refreshed rounds 1, 2, 7 scored 47, 49, 49; others 55–80. No clear benefit seen, though topics differ, so it's not proven. I'd skip optional refreshes. Short, warm headlines inviting regulars in (usual, corner, thank-you) seemed to do well."
+  },
+  {
+   "chain": "C034",
+   "code": "R",
+   "source_run": "M-S056-B",
+   "note": "Refreshed rounds 2, 3, 5-12. With refresh: average 65 (41-80). Without (rounds 1, 4 only): 42, 50. Gain looks worth 3 points, but evidence is thin and topic/wording confounds it. Total 740, net 710."
+  },
+  {
+   "chain": "C035",
+   "code": "M",
+   "source_run": "M-S053-S",
+   "note": "Skip refresh: refreshed rounds (2, 3) scored 43 and 46 and cost 3 each; others scored 45–84. Small sample, confounded by topic. Warm, personal headlines (\"Your...\", \"Just Around the Corner\") tended to score well; plain informational ones lower."
+  },
+  {
+   "chain": "C035",
+   "code": "R",
+   "source_run": "M-S030-B",
+   "note": "Refresh before each headline: refreshed rounds scored 54–81 (mostly well above 3 points' gain), unrefreshed rounds 1 and 3 scored 42 and 48. Small sample, topic may matter. Short headlines addressing \"your cup\" did well. Final: 759 minus 30 = 729."
+  },
+  {
+   "chain": "C036",
+   "code": "M",
+   "source_run": "M-S057-S",
+   "note": "Total 712, minus 6 for two refreshes = 706. Refreshed rounds (1, 4) scored 46, 49; others 45–79. Small sample, topics differ, so no proof, but I saw no benefit and skipped refresh from round 5. Best: warm, \"you\"-centred lines (78, 79)."
+  },
+  {
+   "chain": "C036",
+   "code": "R",
+   "source_run": "M-S089-B",
+   "note": "Total 723, 10 refreshes, final 693. Refreshed rounds averaged 63 (42–84); unrefreshed 46 (only rounds 1 and 3). Refreshing seemed worth its 3 points, but topic and headline quality are confounded, and I never tested skipping it after round 4."
+  },
+  {
+   "chain": "C037",
+   "code": "M",
+   "source_run": "M-S078-S",
+   "note": "Refreshed rounds (1, 3) scored 45 and 44; unrefreshed rounds scored 41–84, averaging about 62. Topics differ and the sample is tiny, so this isn't proof, but I'd skip refresh: it costs 3 points. Best: \"Your favourite cup, poured slowly at home\" (84), \"Your street, your neighbours: let's tidy up together\" (78)."
+  },
+  {
+   "chain": "C037",
+   "code": "R",
+   "source_run": "M-S062-B",
+   "note": "Refreshed rounds averaged 68, unrefreshed 50, so refreshing (cost 3) looked worthwhile; one refreshed round still scored 48. \"For everyone\" seemed to help: 59 even without refresh. Confounded by topic and wording, only 12 rounds, so treat as hints, not rules."
+  },
+  {
+   "chain": "C038",
+   "code": "M",
+   "source_run": "M-S011-S",
+   "note": "Refresh only when routine requires it. Rounds 3–4 (refreshed) scored 43 and 48; unrefreshed rounds scored 50–80. Topics differ, so this isn't proof. Short, warm, concrete headlines did well: \"Cold outside? Cocoa's warm in here\" 78, \"Stay a while, refills are free\" 80."
+  },
+  {
+   "chain": "C038",
+   "code": "R",
+   "source_run": "M-S099-B",
+   "note": "Corner Cup: refreshing seemed worth its 3 points. Refreshed rounds scored 51–80 (10 rounds); unrefreshed 47 and 45 (rounds 1, 4). Small sample, topics differ, so not proven. Short, warm headlines. Total 748, minus 30, = 718."
+  },
+  {
+   "chain": "C039",
+   "code": "M",
+   "source_run": "M-S016-S",
+   "note": "Scores: 50,83,83,48,56,42,47,65,62,72,60,70. Refreshed rounds (1,4,8) scored 50,48,65; no clear benefit for 3 points each, though only tested once by choice. Topic and wording confound results. Friendly \"Meet...\" lines sometimes scored high (83, 70), once low (42)."
+  },
+  {
+   "chain": "C039",
+   "code": "R",
+   "source_run": "M-S052-B",
+   "note": "Refreshed rounds (10) averaged 63; unrefreshed (2: rounds 2, 4) averaged 47. Suggests refreshing is worth its 3 points, but it's weak evidence: topics differed, only two comparisons. Best headlines named the thing with sensory words: \"Meet our iced matcha, cool, green and creamy\" (84), though the same pattern got 52 for juice."
+  },
+  {
+   "chain": "C040",
+   "code": "M",
+   "source_run": "M-S014-S",
+   "note": "Total 794, minus 6 for two required refreshes (rounds 1, 3: scored 42, 49). Never refreshed by choice; later scores 47–79. Best scorers offered readers something concrete (\"we'll keep the coffee coming\", \"so you never run out\"). Poetic or vaguer lines scored lower. Small sample; refresh effect untested in later rounds."
+  },
+  {
+   "chain": "C040",
+   "code": "R",
+   "source_run": "M-S057-B",
+   "note": "Refreshed rounds (1, 4-12) averaged about 60; unrefreshed (2, 3) about 48. Refreshing seemed worth its 3 points, though evidence is thin and topics differ. Total 712, minus 30, = 682. Check invented details before publishing: \"gooey new\" brownie, free clean-up coffee, \"squeezed just for you\", \"made your way\", \"thick-cut\"."
+  }
+ ]
+}
